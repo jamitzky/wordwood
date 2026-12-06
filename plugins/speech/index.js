@@ -17,7 +17,7 @@ PluginHost.register({id:'speech',apiVersion:1,install(api){
  let active=null,lastStory=null,error='',listeners=new Set();
  const preferences=()=>{const p=api.storage.get();return {enabled:p.enabled!==false,auto:p.auto===true,story:p.story===true,rate:Math.max(.5,Math.min(1.5,Number(p.rate)||.9)),voice:typeof p.voice==='string'?p.voice:''}};
  const norm=s=>String(s||'').replace(/_/g,'-').toLowerCase();
- function voices(){try{return (engine()?.getVoices()||[]).filter(v=>{if(v.localService!==true)return false;let l=norm(v.lang);return api.language==='zh'?/^(zh(-cn|-sg|-tw|-hans|-hant)?|cmn)(-|$)/.test(l)&&!/^zh-(hk|mo)/.test(l):l===api.language||l.startsWith(api.language+'-')}).sort((a,b)=>(norm(b.lang)===norm(locale))-(norm(a.lang)===norm(locale))||Number(b.default)-Number(a.default))}catch{return []}}
+ function voices(){try{return (engine()?.getVoices()||[]).filter(v=>{if(v.localService!==true)return false;let l=norm(v.lang);return api.language==='zh'?(/^(?:zh(?:-(?:hans|hant))?(?:-(?:cn|sg|tw))?|cmn(?:-(?:hans|hant))?(?:-(?:cn|sg|tw))?)$/.test(l)):l===api.language||l.startsWith(api.language+'-')}).sort((a,b)=>(norm(b.lang)===norm(locale))-(norm(a.lang)===norm(locale))||Number(b.default)-Number(a.default))}catch{return []}}
  function voice(){let list=voices();return list.find(v=>v.voiceURI===preferences().voice)||list[0]}
  function available(){return !!(preferences().enabled&&engine()&&typeof window.SpeechSynthesisUtterance==='function'&&voice())}
  function status(){return !preferences().enabled?t(15):!available()?t(10):error||t(14)}
@@ -44,7 +44,7 @@ PluginHost.register({id:'speech',apiVersion:1,install(api){
  function afterPage(root,view){refresh();let scene=root.querySelector('[data-ww-story]');if(!scene){lastStory=null;return}const key=scene.dataset.wwStoryKey||scene.dataset.wwStory;if(lastStory!==key){lastStory=key;if(preferences().story)speak(scene.dataset.wwStory)}}
  function accepted(text){
   if(!text.trim())return;
-  const root=document.getElementById('app'),target=root?.querySelector('#feedback,.wwtask,.wwstory,.plugin-content');
+  const root=document.getElementById('app'),target=root?.querySelector('#feedback')||root?.querySelector('.wwtask')||root?.querySelector('.wwstory')||root?.querySelector('.plugin-content');
   if(target){root.querySelector('[data-ww-last-answer]')?.remove();const line=element('div');line.dataset.wwLastAnswer='1';line.className='ww-audio-last';line.append(element('small',t(12)+': '+text),button(text),button(text,{slow:true}));target.append(line)}
   if(preferences().auto)speak(text)
  }
