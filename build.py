@@ -20,7 +20,14 @@ def make_pack(code):
     for plugin_id in edition['plugins']:
         spec=manifest['plugins'][plugin_id]
         if spec['apiVersion']!=manifest['pluginApiVersion']: raise ValueError(f'Incompatible plugin: {plugin_id}')
-        if spec.get('data'): p['pluginData'][plugin_id]=json.loads((root/spec['data'].format(code=code)).read_text(encoding='utf-8'))
+        if spec.get('data'):
+            data=json.loads((root/spec['data'].format(code=code)).read_text(encoding='utf-8'))
+            if data.get('language')!=code: raise ValueError(f'Wrong plugin data language: {plugin_id}')
+            if plugin_id=='script-trainer':
+                assert data['format']=='wordwood-script-decks/1'
+                ids=[e['id'] for d in data['decks'] for e in d['entries']]
+                if len(set(ids))!=len(ids) or any('|' in x for x in ids): raise ValueError('Invalid script item IDs')
+            p['pluginData'][plugin_id]=data
     if edition['profile']=='script-preview':
         p['levels']=[];p['mini']={'episodes':{},'aliases':{},'roomClues':{},'specific':{}}
         return p
@@ -41,7 +48,8 @@ def make_pack(code):
     ids=[c['id'] for c in p['core']['cards']]
     if len(set(ids))!=len(ids) or any(c['language']!=code for c in p['core']['cards']):raise ValueError('Duplicate IDs or wrong language in course')
     for e in p['core']['exercises']:
-        if e['kind']=='gap' and e['prompt'].count('___')!=len(e['answer'].split()):raise ValueError(f'Gap mismatch {e["id"]}')
+        if e.get('tokens') and (('' if code in ('ja','zh') else ' ').join(e['tokens']).rstrip('.!?。！？')!=e['answer'].rstrip('.!?。！？')): raise ValueError(f'Token mismatch {e["id"]}')
+        if e['kind']=='gap' and e['prompt'].count('___')!=len(e.get('tokens') or e['answer'].split()):raise ValueError(f'Gap mismatch {e["id"]}')
     return p
 
 if __name__=='__main__':
