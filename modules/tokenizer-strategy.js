@@ -10,7 +10,7 @@ const TokenizerStrategy=(()=>{
   if(!cjk()||config.language==='de')return s.split(/\s+/).filter(Boolean);
   if(config.card&&!config.card.generated)return [s.replace(/\s+/g,'')];
   if(/\s/.test(s))return s.split(/\s+/).filter(Boolean);
-  if(typeof Intl.Segmenter==='function'){const parts=[...new Intl.Segmenter(Language.code,{granularity:'word'}).segment(s)].map(x=>x.segment).filter(x=>x.trim());return parts.length?parts:[s]}
+  if(typeof Intl.Segmenter==='function'){const parts=[];for(const x of new Intl.Segmenter(Language.code,{granularity:'word'}).segment(s)){if(!x.segment.trim())continue;if(!x.isWordLike&&parts.length&&/^[、，,。！？!?；;：:]+$/u.test(x.segment))parts[parts.length-1]+=x.segment;else parts.push(x.segment)}return parts.length?parts:[s]}
   return [s];
  }
  return {split,joiner};
