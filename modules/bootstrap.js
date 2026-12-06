@@ -4,6 +4,7 @@ PluginHost.start({
  language:()=>Language.code,locale:()=>uiLang,
  data:id=>PACK.pluginData?.[id]||{},
  view:page,home:pluginHome,shuffle,
+ courseCards:()=>Vocabulary.cards(),
  getState:id=>S().plugins?.[id],
  setState:(id,value)=>{(S().plugins??={})[id]=value;save()},
  learning:{get:Learning.record,due:Learning.due,priority:Learning.priority,record:Learning.update},

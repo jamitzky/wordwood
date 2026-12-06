@@ -1,4 +1,4 @@
-# Wordwood 7.0 — Extensible Language Worlds
+# Wordwood 7.1 — The Speaking Forest
 
 Wordwood ist ein offline spielbares Sprachlern-Textadventure für Kinder und Jugendliche. Die Distribution besteht pro Zielsprache aus **einer HTML-Datei**. Die Entwicklungsversion ist dagegen modular aufgebaut. Deutsch ist die Stützsprache.
 
@@ -14,7 +14,7 @@ Die Entwicklungsversion 7.0 wird vor Freigabe über die Regressionstests geprüf
 
 ## Spielen
 
-Eine der sieben Editionen (`Wordwood-7.0-English.html`, `Wordwood-7.0-French.html`, `Wordwood-7.0-Spanish.html`, `Wordwood-7.0-Italian.html`, `Wordwood-7.0-Turkish.html`, `Wordwood-7.0-Japanese.html`, `Wordwood-7.0-Chinese.html`) im Browser öffnen. Keine Installation, kein Server, keine Internetverbindung erforderlich. Die aktuelle Kampagne umfasst 44 Hauptorte, sechs Mini-Adventures mit 18 Räumen und 14 wiederholbare Nebenaufträge. Über Settings/Réglages lassen sich Spielmodus, automatische Hochstufung, GUI-Sprache und Kursniveau unabhängig einstellen.
+Eine der sieben Editionen (`Wordwood-7.1-English.html`, `Wordwood-7.1-French.html`, `Wordwood-7.1-Spanish.html`, `Wordwood-7.1-Italian.html`, `Wordwood-7.1-Turkish.html`, `Wordwood-7.1-Japanese.html`, `Wordwood-7.1-Chinese.html`) im Browser öffnen. Keine Installation, kein Server, keine Internetverbindung erforderlich. Die aktuelle Kampagne umfasst 44 Hauptorte, sechs Mini-Adventures mit 18 Räumen und 14 wiederholbare Nebenaufträge. Über Settings/Réglages lassen sich Spielmodus, automatische Hochstufung, GUI-Sprache und Kursniveau unabhängig einstellen.
 
 ## Online spielen (GitHub Pages)
 
@@ -97,3 +97,10 @@ Türkisch ergänzt die gemeinsame Welt mit 44 Hauptorten und sechs Mini-Adventur
 ```sh
 python build.py --language tr
 ```
+
+## The Speaking Forest (7.1)
+
+Alle sieben Editionen enthalten die optionalen Plugins `speech` und `listening`. Lautsprecher und Langsam-Modus lesen sichtbare Szenentexte, ausgewählte Wortbausteine, Lösungen, bestätigte Antworten und Schriftkarten vor. Im Hörwald wird ein Wort vorgelesen, danach wählt man die deutsche Bedeutung. Hörverständnis (`listening`) wird als separater Skill der Kurskarte gespeichert. Einstellungen: lokale Stimme, Geschwindigkeit, automatische richtige Antworten und Adventure-Texte (beide standardmäßig aus). Es werden nur passende, vom Browser als lokal gemeldete Stimmen verwendet. Keine Cloud-TTS, kein Mikrofon, keine Spracherkennung und kein Download im Spiel. Ohne passende Stimme sind Audiofunktionen deaktiviert; der restliche Wald funktioniert offline unverändert. Die Audioqualität hängt vom Betriebssystem ab; bei Kanji nutzt der Schrifttrainer die hinterlegte Kana-Lesung. Die tatsächliche Aussprache von Hanzi und einzelnen Zeichen ist kontextabhängig.
+
+- [Speech-Plugin](plugins/speech/README.md)
+- `python tests/speech-test.py`: simulierte Browserstimmen für lokale/falsche/remote Stimmen, fehlende Stimmen, Synthesefehler, Hörquiz und Speicherung. Keine akustische Qualitätsprüfung.

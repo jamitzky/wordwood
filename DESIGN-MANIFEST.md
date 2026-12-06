@@ -17,6 +17,10 @@ Wordwood ist ein freies, offline spielbares Lernabenteuer. Der Wald wächst mit 
 9. **Lokale Datenhoheit.** Spielstände bleiben lokal; kein Tracking. Ein Reset ist ausdrücklich bestätigt und auf die Edition begrenzt. Versionierte Zustände, Migrationen und Export/Import dürfen bestehende Lernfortschritte nicht stillschweigend zerstören. Bei gesperrtem Browserspeicher muss das Spiel mit Sitzungsspeicher weiterlaufen.
 10. **Offen und reproduzierbar.** GPL-3.0-only; nachvollziehbare Herkunft und kompatible Lizenz aller eingebetteten Materialien. Der Build ist aus dem Quellcode reproduzierbar. Datenpakete werden nicht als zertifizierte GER-, JLPT- oder HSK-Kurse ausgegeben, solange sie nicht fachlich validiert sind.
 
+## Optionaler Medienvertrag (ab 7.1)
+
+Sprachausgabe ist eine optionale, lokale Gerätefähigkeit, kein Laufzeit-Download. Ausschließlich explizit ausgewählte Stimmen mit `localService === true` und passender Zielsprache sind erlaubt. Keine automatische Cloud-Stimme, kein Netzwerk-Fallback, keine Audio- oder Mikrofonpflicht. Das Betriebssystem stellt die Stimmen bereit; die HTML-Datei enthält keine Stimmmodelle. Bei fehlender Stimme oder Synthesefehler bleiben sämtliche bestehenden Lern- und Adventure-Funktionen nutzbar. Audioabhängige Zusatzaufgaben werden deaktiviert. Sprachpräferenzen bleiben lokal. Die tatsächliche Offlinefähigkeit und Aussprache hängen vom Browser und den installierten Systemstimmen ab. Hörverständnis ist eine separate Lernfähigkeit; eine fehlgeschlagene Wiedergabe darf keinen Lernerfolg erzeugen.
+
 ## SHOULD – technische Umsetzung
 
 - Abstract Factory und Strategy für Sprachprovider, Normalisierung und Distraktoren.
