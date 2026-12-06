@@ -1,5 +1,7 @@
 # Wordwood 7.1 — The Speaking Forest
 
+**[Deutsch](README.md) · [English](readme_en.md) · [Français](readme_fr.md) · [Español](readme_es.md) · [Italiano](readme_it.md) · [Türkçe](readme_tr.md) · [日本語](readme_ja.md) · [中文](readme_zh.md)**
+
 Wordwood ist ein offline spielbares Sprachlern-Textadventure für Kinder und Jugendliche. Die Distribution besteht pro Zielsprache aus **einer HTML-Datei**. Die Entwicklungsversion ist dagegen modular aufgebaut. Deutsch ist die Stützsprache.
 
 ## Architekturvertrag
