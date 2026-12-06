@@ -1,0 +1,63 @@
+{
+  "schema": "wordwood-editions/1",
+  "pluginApiVersion": 1,
+  "editions": [
+    {
+      "code": "en",
+      "name": "English",
+      "brand": "Wordwood",
+      "title": "Wordwood 6.0 – Universal Language Engine",
+      "profile": "campaign",
+      "provider": "en.json",
+      "file": "Wordwood-6.0-English.html",
+      "plugins": []
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "brand": "La Forêt des Mots",
+      "title": "La Forêt des Mots 6.0 – Moteur de langues",
+      "profile": "campaign",
+      "provider": "fr.json",
+      "file": "Wordwood-6.0-French.html",
+      "plugins": []
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "brand": "Bosque de Palabras",
+      "title": "Bosque de Palabras 6.0",
+      "profile": "campaign",
+      "provider": "es.json",
+      "file": "Wordwood-6.0-Spanish.html",
+      "plugins": []
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "brand": "Foresta delle Parole",
+      "title": "Foresta delle Parole 6.0",
+      "profile": "campaign",
+      "provider": "it.json",
+      "file": "Wordwood-6.0-Italian.html",
+      "plugins": []
+    },
+    {
+      "code": "tr",
+      "name": "Turkish",
+      "brand": "Kelime Ormanı",
+      "title": "Kelime Ormanı 6.0",
+      "profile": "campaign",
+      "provider": "tr.json",
+      "file": "Wordwood-6.0-Turkish.html",
+      "plugins": []
+    }
+  ],
+  "plugins": {
+    "script-trainer": {
+      "apiVersion": 1,
+      "entry": "plugins/script-trainer/index.js",
+      "data": "plugins/script-trainer/data/{code}.json"
+    }
+  }
+}
