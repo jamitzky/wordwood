@@ -1,0 +1,266 @@
+{
+  "decks": [
+    {
+      "id": "hanzi",
+      "icon": "🏮",
+      "title": {
+        "de": "Hanzi-Garten",
+        "zh": "汉字花园"
+      },
+      "entries": [
+        {
+          "id": "hanzi:山",
+          "glyph": "山",
+          "reading": "shān",
+          "meaning": "Berg"
+        },
+        {
+          "id": "hanzi:水",
+          "glyph": "水",
+          "reading": "shuǐ",
+          "meaning": "Wasser"
+        },
+        {
+          "id": "hanzi:火",
+          "glyph": "火",
+          "reading": "huǒ",
+          "meaning": "Feuer"
+        },
+        {
+          "id": "hanzi:木",
+          "glyph": "木",
+          "reading": "mù",
+          "meaning": "Holz"
+        },
+        {
+          "id": "hanzi:月",
+          "glyph": "月",
+          "reading": "yuè",
+          "meaning": "Mond"
+        },
+        {
+          "id": "hanzi:日",
+          "glyph": "日",
+          "reading": "rì",
+          "meaning": "Sonne / Tag"
+        },
+        {
+          "id": "hanzi:人",
+          "glyph": "人",
+          "reading": "rén",
+          "meaning": "Mensch"
+        },
+        {
+          "id": "hanzi:口",
+          "glyph": "口",
+          "reading": "kǒu",
+          "meaning": "Mund"
+        },
+        {
+          "id": "hanzi:手",
+          "glyph": "手",
+          "reading": "shǒu",
+          "meaning": "Hand"
+        },
+        {
+          "id": "hanzi:目",
+          "glyph": "目",
+          "reading": "mù",
+          "meaning": "Auge"
+        },
+        {
+          "id": "hanzi:耳",
+          "glyph": "耳",
+          "reading": "ěr",
+          "meaning": "Ohr"
+        },
+        {
+          "id": "hanzi:心",
+          "glyph": "心",
+          "reading": "xīn",
+          "meaning": "Herz"
+        },
+        {
+          "id": "hanzi:田",
+          "glyph": "田",
+          "reading": "tián",
+          "meaning": "Feld"
+        },
+        {
+          "id": "hanzi:土",
+          "glyph": "土",
+          "reading": "tǔ",
+          "meaning": "Erde"
+        },
+        {
+          "id": "hanzi:雨",
+          "glyph": "雨",
+          "reading": "yǔ",
+          "meaning": "Regen"
+        },
+        {
+          "id": "hanzi:鱼",
+          "glyph": "鱼",
+          "reading": "yú",
+          "meaning": "Fisch"
+        },
+        {
+          "id": "hanzi:鸟",
+          "glyph": "鸟",
+          "reading": "niǎo",
+          "meaning": "Vogel"
+        },
+        {
+          "id": "hanzi:猫",
+          "glyph": "猫",
+          "reading": "māo",
+          "meaning": "Katze"
+        },
+        {
+          "id": "hanzi:狗",
+          "glyph": "狗",
+          "reading": "gǒu",
+          "meaning": "Hund"
+        },
+        {
+          "id": "hanzi:书",
+          "glyph": "书",
+          "reading": "shū",
+          "meaning": "Buch"
+        },
+        {
+          "id": "hanzi:花",
+          "glyph": "花",
+          "reading": "huā",
+          "meaning": "Blume"
+        },
+        {
+          "id": "hanzi:树",
+          "glyph": "树",
+          "reading": "shù",
+          "meaning": "Baum"
+        },
+        {
+          "id": "hanzi:海",
+          "glyph": "海",
+          "reading": "hǎi",
+          "meaning": "Meer"
+        },
+        {
+          "id": "hanzi:雪",
+          "glyph": "雪",
+          "reading": "xuě",
+          "meaning": "Schnee"
+        },
+        {
+          "id": "hanzi:星",
+          "glyph": "星",
+          "reading": "xīng",
+          "meaning": "Stern"
+        },
+        {
+          "id": "hanzi:车",
+          "glyph": "车",
+          "reading": "chē",
+          "meaning": "Fahrzeug"
+        },
+        {
+          "id": "hanzi:门",
+          "glyph": "门",
+          "reading": "mén",
+          "meaning": "Tür"
+        },
+        {
+          "id": "hanzi:石",
+          "glyph": "石",
+          "reading": "shí",
+          "meaning": "Stein"
+        }
+      ]
+    },
+    {
+      "id": "radicals",
+      "icon": "🎋",
+      "title": {
+        "de": "Radikale-Bambuswald",
+        "zh": "部首竹林"
+      },
+      "entries": [
+        {
+          "id": "radicals:亻",
+          "glyph": "亻",
+          "notes": "人 rén",
+          "meaning": "Mensch"
+        },
+        {
+          "id": "radicals:氵",
+          "glyph": "氵",
+          "notes": "水 shuǐ",
+          "meaning": "Wasser"
+        },
+        {
+          "id": "radicals:忄",
+          "glyph": "忄",
+          "notes": "心 xīn",
+          "meaning": "Herz"
+        },
+        {
+          "id": "radicals:扌",
+          "glyph": "扌",
+          "notes": "手 shǒu",
+          "meaning": "Hand"
+        },
+        {
+          "id": "radicals:艹",
+          "glyph": "艹",
+          "notes": "草 cǎo",
+          "meaning": "Gras"
+        },
+        {
+          "id": "radicals:讠",
+          "glyph": "讠",
+          "notes": "言 yán",
+          "meaning": "Sprache"
+        },
+        {
+          "id": "radicals:钅",
+          "glyph": "钅",
+          "notes": "金 jīn",
+          "meaning": "Metall"
+        },
+        {
+          "id": "radicals:犭",
+          "glyph": "犭",
+          "notes": "犬 quǎn",
+          "meaning": "Hund / Tier"
+        },
+        {
+          "id": "radicals:灬",
+          "glyph": "灬",
+          "notes": "火 huǒ",
+          "meaning": "Feuer"
+        },
+        {
+          "id": "radicals:宀",
+          "glyph": "宀",
+          "notes": "mián",
+          "meaning": "Dach"
+        },
+        {
+          "id": "radicals:辶",
+          "glyph": "辶",
+          "notes": "chuò",
+          "meaning": "Gehen"
+        },
+        {
+          "id": "radicals:纟",
+          "glyph": "纟",
+          "notes": "丝 sī",
+          "meaning": "Seide"
+        }
+      ]
+    }
+  ],
+  "format": "wordwood-script-decks/1",
+  "language": "zh"
+}

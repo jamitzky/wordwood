@@ -1,0 +1,692 @@
+{
+  "decks": [
+    {
+      "id": "hiragana",
+      "icon": "🌸",
+      "title": {
+        "de": "Hiragana-Garten",
+        "ja": "ひらがな庭園"
+      },
+      "entries": [
+        {
+          "id": "hiragana:あ",
+          "glyph": "あ",
+          "reading": "a"
+        },
+        {
+          "id": "hiragana:い",
+          "glyph": "い",
+          "reading": "i"
+        },
+        {
+          "id": "hiragana:う",
+          "glyph": "う",
+          "reading": "u"
+        },
+        {
+          "id": "hiragana:え",
+          "glyph": "え",
+          "reading": "e"
+        },
+        {
+          "id": "hiragana:お",
+          "glyph": "お",
+          "reading": "o"
+        },
+        {
+          "id": "hiragana:か",
+          "glyph": "か",
+          "reading": "ka"
+        },
+        {
+          "id": "hiragana:き",
+          "glyph": "き",
+          "reading": "ki"
+        },
+        {
+          "id": "hiragana:く",
+          "glyph": "く",
+          "reading": "ku"
+        },
+        {
+          "id": "hiragana:け",
+          "glyph": "け",
+          "reading": "ke"
+        },
+        {
+          "id": "hiragana:こ",
+          "glyph": "こ",
+          "reading": "ko"
+        },
+        {
+          "id": "hiragana:さ",
+          "glyph": "さ",
+          "reading": "sa"
+        },
+        {
+          "id": "hiragana:し",
+          "glyph": "し",
+          "reading": "shi"
+        },
+        {
+          "id": "hiragana:す",
+          "glyph": "す",
+          "reading": "su"
+        },
+        {
+          "id": "hiragana:せ",
+          "glyph": "せ",
+          "reading": "se"
+        },
+        {
+          "id": "hiragana:そ",
+          "glyph": "そ",
+          "reading": "so"
+        },
+        {
+          "id": "hiragana:た",
+          "glyph": "た",
+          "reading": "ta"
+        },
+        {
+          "id": "hiragana:ち",
+          "glyph": "ち",
+          "reading": "chi"
+        },
+        {
+          "id": "hiragana:つ",
+          "glyph": "つ",
+          "reading": "tsu"
+        },
+        {
+          "id": "hiragana:て",
+          "glyph": "て",
+          "reading": "te"
+        },
+        {
+          "id": "hiragana:と",
+          "glyph": "と",
+          "reading": "to"
+        },
+        {
+          "id": "hiragana:な",
+          "glyph": "な",
+          "reading": "na"
+        },
+        {
+          "id": "hiragana:に",
+          "glyph": "に",
+          "reading": "ni"
+        },
+        {
+          "id": "hiragana:ぬ",
+          "glyph": "ぬ",
+          "reading": "nu"
+        },
+        {
+          "id": "hiragana:ね",
+          "glyph": "ね",
+          "reading": "ne"
+        },
+        {
+          "id": "hiragana:の",
+          "glyph": "の",
+          "reading": "no"
+        },
+        {
+          "id": "hiragana:は",
+          "glyph": "は",
+          "reading": "ha"
+        },
+        {
+          "id": "hiragana:ひ",
+          "glyph": "ひ",
+          "reading": "hi"
+        },
+        {
+          "id": "hiragana:ふ",
+          "glyph": "ふ",
+          "reading": "fu"
+        },
+        {
+          "id": "hiragana:へ",
+          "glyph": "へ",
+          "reading": "he"
+        },
+        {
+          "id": "hiragana:ほ",
+          "glyph": "ほ",
+          "reading": "ho"
+        },
+        {
+          "id": "hiragana:ま",
+          "glyph": "ま",
+          "reading": "ma"
+        },
+        {
+          "id": "hiragana:み",
+          "glyph": "み",
+          "reading": "mi"
+        },
+        {
+          "id": "hiragana:む",
+          "glyph": "む",
+          "reading": "mu"
+        },
+        {
+          "id": "hiragana:め",
+          "glyph": "め",
+          "reading": "me"
+        },
+        {
+          "id": "hiragana:も",
+          "glyph": "も",
+          "reading": "mo"
+        },
+        {
+          "id": "hiragana:や",
+          "glyph": "や",
+          "reading": "ya"
+        },
+        {
+          "id": "hiragana:ゆ",
+          "glyph": "ゆ",
+          "reading": "yu"
+        },
+        {
+          "id": "hiragana:よ",
+          "glyph": "よ",
+          "reading": "yo"
+        },
+        {
+          "id": "hiragana:ら",
+          "glyph": "ら",
+          "reading": "ra"
+        },
+        {
+          "id": "hiragana:り",
+          "glyph": "り",
+          "reading": "ri"
+        },
+        {
+          "id": "hiragana:る",
+          "glyph": "る",
+          "reading": "ru"
+        },
+        {
+          "id": "hiragana:れ",
+          "glyph": "れ",
+          "reading": "re"
+        },
+        {
+          "id": "hiragana:ろ",
+          "glyph": "ろ",
+          "reading": "ro"
+        },
+        {
+          "id": "hiragana:わ",
+          "glyph": "わ",
+          "reading": "wa"
+        },
+        {
+          "id": "hiragana:を",
+          "glyph": "を",
+          "reading": "wo"
+        },
+        {
+          "id": "hiragana:ん",
+          "glyph": "ん",
+          "reading": "n"
+        }
+      ]
+    },
+    {
+      "id": "katakana",
+      "icon": "🎋",
+      "title": {
+        "de": "Katakana-Wald",
+        "ja": "カタカナの森"
+      },
+      "entries": [
+        {
+          "id": "katakana:ア",
+          "glyph": "ア",
+          "reading": "a"
+        },
+        {
+          "id": "katakana:イ",
+          "glyph": "イ",
+          "reading": "i"
+        },
+        {
+          "id": "katakana:ウ",
+          "glyph": "ウ",
+          "reading": "u"
+        },
+        {
+          "id": "katakana:エ",
+          "glyph": "エ",
+          "reading": "e"
+        },
+        {
+          "id": "katakana:オ",
+          "glyph": "オ",
+          "reading": "o"
+        },
+        {
+          "id": "katakana:カ",
+          "glyph": "カ",
+          "reading": "ka"
+        },
+        {
+          "id": "katakana:キ",
+          "glyph": "キ",
+          "reading": "ki"
+        },
+        {
+          "id": "katakana:ク",
+          "glyph": "ク",
+          "reading": "ku"
+        },
+        {
+          "id": "katakana:ケ",
+          "glyph": "ケ",
+          "reading": "ke"
+        },
+        {
+          "id": "katakana:コ",
+          "glyph": "コ",
+          "reading": "ko"
+        },
+        {
+          "id": "katakana:サ",
+          "glyph": "サ",
+          "reading": "sa"
+        },
+        {
+          "id": "katakana:シ",
+          "glyph": "シ",
+          "reading": "shi"
+        },
+        {
+          "id": "katakana:ス",
+          "glyph": "ス",
+          "reading": "su"
+        },
+        {
+          "id": "katakana:セ",
+          "glyph": "セ",
+          "reading": "se"
+        },
+        {
+          "id": "katakana:ソ",
+          "glyph": "ソ",
+          "reading": "so"
+        },
+        {
+          "id": "katakana:タ",
+          "glyph": "タ",
+          "reading": "ta"
+        },
+        {
+          "id": "katakana:チ",
+          "glyph": "チ",
+          "reading": "chi"
+        },
+        {
+          "id": "katakana:ツ",
+          "glyph": "ツ",
+          "reading": "tsu"
+        },
+        {
+          "id": "katakana:テ",
+          "glyph": "テ",
+          "reading": "te"
+        },
+        {
+          "id": "katakana:ト",
+          "glyph": "ト",
+          "reading": "to"
+        },
+        {
+          "id": "katakana:ナ",
+          "glyph": "ナ",
+          "reading": "na"
+        },
+        {
+          "id": "katakana:ニ",
+          "glyph": "ニ",
+          "reading": "ni"
+        },
+        {
+          "id": "katakana:ヌ",
+          "glyph": "ヌ",
+          "reading": "nu"
+        },
+        {
+          "id": "katakana:ネ",
+          "glyph": "ネ",
+          "reading": "ne"
+        },
+        {
+          "id": "katakana:ノ",
+          "glyph": "ノ",
+          "reading": "no"
+        },
+        {
+          "id": "katakana:ハ",
+          "glyph": "ハ",
+          "reading": "ha"
+        },
+        {
+          "id": "katakana:ヒ",
+          "glyph": "ヒ",
+          "reading": "hi"
+        },
+        {
+          "id": "katakana:フ",
+          "glyph": "フ",
+          "reading": "fu"
+        },
+        {
+          "id": "katakana:ヘ",
+          "glyph": "ヘ",
+          "reading": "he"
+        },
+        {
+          "id": "katakana:ホ",
+          "glyph": "ホ",
+          "reading": "ho"
+        },
+        {
+          "id": "katakana:マ",
+          "glyph": "マ",
+          "reading": "ma"
+        },
+        {
+          "id": "katakana:ミ",
+          "glyph": "ミ",
+          "reading": "mi"
+        },
+        {
+          "id": "katakana:ム",
+          "glyph": "ム",
+          "reading": "mu"
+        },
+        {
+          "id": "katakana:メ",
+          "glyph": "メ",
+          "reading": "me"
+        },
+        {
+          "id": "katakana:モ",
+          "glyph": "モ",
+          "reading": "mo"
+        },
+        {
+          "id": "katakana:ヤ",
+          "glyph": "ヤ",
+          "reading": "ya"
+        },
+        {
+          "id": "katakana:ユ",
+          "glyph": "ユ",
+          "reading": "yu"
+        },
+        {
+          "id": "katakana:ヨ",
+          "glyph": "ヨ",
+          "reading": "yo"
+        },
+        {
+          "id": "katakana:ラ",
+          "glyph": "ラ",
+          "reading": "ra"
+        },
+        {
+          "id": "katakana:リ",
+          "glyph": "リ",
+          "reading": "ri"
+        },
+        {
+          "id": "katakana:ル",
+          "glyph": "ル",
+          "reading": "ru"
+        },
+        {
+          "id": "katakana:レ",
+          "glyph": "レ",
+          "reading": "re"
+        },
+        {
+          "id": "katakana:ロ",
+          "glyph": "ロ",
+          "reading": "ro"
+        },
+        {
+          "id": "katakana:ワ",
+          "glyph": "ワ",
+          "reading": "wa"
+        },
+        {
+          "id": "katakana:ヲ",
+          "glyph": "ヲ",
+          "reading": "wo"
+        },
+        {
+          "id": "katakana:ン",
+          "glyph": "ン",
+          "reading": "n"
+        }
+      ]
+    },
+    {
+      "id": "kanji",
+      "icon": "🏯",
+      "title": {
+        "de": "Kanji-Tempel",
+        "ja": "漢字の寺"
+      },
+      "entries": [
+        {
+          "id": "kanji:山",
+          "glyph": "山",
+          "kana": "やま",
+          "reading": "yama",
+          "meaning": "Berg"
+        },
+        {
+          "id": "kanji:川",
+          "glyph": "川",
+          "kana": "かわ",
+          "reading": "kawa",
+          "meaning": "Fluss"
+        },
+        {
+          "id": "kanji:水",
+          "glyph": "水",
+          "kana": "みず",
+          "reading": "mizu",
+          "meaning": "Wasser"
+        },
+        {
+          "id": "kanji:火",
+          "glyph": "火",
+          "kana": "ひ",
+          "reading": "hi",
+          "meaning": "Feuer"
+        },
+        {
+          "id": "kanji:木",
+          "glyph": "木",
+          "kana": "き",
+          "reading": "ki",
+          "meaning": "Baum"
+        },
+        {
+          "id": "kanji:月",
+          "glyph": "月",
+          "kana": "つき",
+          "reading": "tsuki",
+          "meaning": "Mond"
+        },
+        {
+          "id": "kanji:日",
+          "glyph": "日",
+          "kana": "ひ",
+          "reading": "hi",
+          "meaning": "Tag / Sonne"
+        },
+        {
+          "id": "kanji:人",
+          "glyph": "人",
+          "kana": "ひと",
+          "reading": "hito",
+          "meaning": "Mensch"
+        },
+        {
+          "id": "kanji:犬",
+          "glyph": "犬",
+          "kana": "いぬ",
+          "reading": "inu",
+          "meaning": "Hund"
+        },
+        {
+          "id": "kanji:猫",
+          "glyph": "猫",
+          "kana": "ねこ",
+          "reading": "neko",
+          "meaning": "Katze"
+        },
+        {
+          "id": "kanji:本",
+          "glyph": "本",
+          "kana": "ほん",
+          "reading": "hon",
+          "meaning": "Buch"
+        },
+        {
+          "id": "kanji:花",
+          "glyph": "花",
+          "kana": "はな",
+          "reading": "hana",
+          "meaning": "Blume"
+        },
+        {
+          "id": "kanji:雨",
+          "glyph": "雨",
+          "kana": "あめ",
+          "reading": "ame",
+          "meaning": "Regen"
+        },
+        {
+          "id": "kanji:空",
+          "glyph": "空",
+          "kana": "そら",
+          "reading": "sora",
+          "meaning": "Himmel"
+        },
+        {
+          "id": "kanji:海",
+          "glyph": "海",
+          "kana": "うみ",
+          "reading": "umi",
+          "meaning": "Meer"
+        },
+        {
+          "id": "kanji:森",
+          "glyph": "森",
+          "kana": "もり",
+          "reading": "mori",
+          "meaning": "Wald"
+        },
+        {
+          "id": "kanji:魚",
+          "glyph": "魚",
+          "kana": "さかな",
+          "reading": "sakana",
+          "meaning": "Fisch"
+        },
+        {
+          "id": "kanji:鳥",
+          "glyph": "鳥",
+          "kana": "とり",
+          "reading": "tori",
+          "meaning": "Vogel"
+        },
+        {
+          "id": "kanji:車",
+          "glyph": "車",
+          "kana": "くるま",
+          "reading": "kuruma",
+          "meaning": "Auto"
+        },
+        {
+          "id": "kanji:手",
+          "glyph": "手",
+          "kana": "て",
+          "reading": "te",
+          "meaning": "Hand"
+        },
+        {
+          "id": "kanji:目",
+          "glyph": "目",
+          "kana": "め",
+          "reading": "me",
+          "meaning": "Auge"
+        },
+        {
+          "id": "kanji:耳",
+          "glyph": "耳",
+          "kana": "みみ",
+          "reading": "mimi",
+          "meaning": "Ohr"
+        },
+        {
+          "id": "kanji:口",
+          "glyph": "口",
+          "kana": "くち",
+          "reading": "kuchi",
+          "meaning": "Mund"
+        },
+        {
+          "id": "kanji:石",
+          "glyph": "石",
+          "kana": "いし",
+          "reading": "ishi",
+          "meaning": "Stein"
+        },
+        {
+          "id": "kanji:星",
+          "glyph": "星",
+          "kana": "ほし",
+          "reading": "hoshi",
+          "meaning": "Stern"
+        },
+        {
+          "id": "kanji:雪",
+          "glyph": "雪",
+          "kana": "ゆき",
+          "reading": "yuki",
+          "meaning": "Schnee"
+        },
+        {
+          "id": "kanji:道",
+          "glyph": "道",
+          "kana": "みち",
+          "reading": "michi",
+          "meaning": "Weg"
+        },
+        {
+          "id": "kanji:山川",
+          "glyph": "山川",
+          "kana": "やまかわ",
+          "reading": "yamakawa",
+          "meaning": "Berge und Flüsse"
+        }
+      ]
+    }
+  ],
+  "format": "wordwood-script-decks/1",
+  "language": "ja"
+}

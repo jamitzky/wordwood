@@ -23,8 +23,10 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Build all five offline editions
+      - name: Build every edition in the manifest
         run: python build.py
+      - name: Single HTML file contract
+        run: python tests/single-file-audit.py
       - name: Install browser test dependencies
         run: |
           python -m pip install playwright==1.56.0
@@ -34,6 +36,7 @@ jobs:
           export CHROMIUM_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
           python tests/campaign-test.py
           python tests/mobile-test.py
+          python tests/offline-plugin-test.py
       - name: Assemble public site and matching GPL source
         run: |
           cp site/index.html dist/index.html
@@ -42,6 +45,7 @@ jobs:
           touch dist/.nojekyll
           python - <<'PY'
           from pathlib import Path
+          import json
           from html.parser import HTMLParser
           class Links(HTMLParser):
               def handle_starttag(self, tag, attrs):
@@ -49,9 +53,10 @@ jobs:
                       href = dict(attrs).get('href', '')
                       if href and '://' not in href and not href.startswith('#'):
                           assert (Path('dist') / href).is_file(), f'Missing site file: {href}'
-          names = {'English', 'French', 'Spanish', 'Italian', 'Turkish'}
-          for name in names:
-              p = Path('dist') / f'Wordwood-6.0-{name}.html'
+          editions = json.loads(Path('editions.json').read_text(encoding='utf-8'))['editions']
+          for edition in editions:
+              name = edition['name']
+              p = Path('dist') / edition['file']
               assert p.is_file() and p.stat().st_size > 10000, f'Missing edition: {name}'
               assert 'SPDX-License-Identifier: GPL-3.0-only' in p.read_text(encoding='utf-8')
           Links().feed(Path('dist/index.html').read_text(encoding='utf-8'))
