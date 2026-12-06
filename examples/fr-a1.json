@@ -1,0 +1,140 @@
+{
+  "format": "wordwood-language-pack/1",
+  "id": "fr-example-a1",
+  "name": "Français · Example A1",
+  "target": "fr",
+  "support": "de",
+  "entries": [
+    {
+      "topic": "Sich vorstellen",
+      "target": "Comment tu t'appelles ?",
+      "translation": "Wie heißt du?",
+      "level": "A1"
+    },
+    {
+      "topic": "Sich vorstellen",
+      "target": "Quel âge as-tu ?",
+      "translation": "Wie alt bist du?",
+      "level": "A1"
+    },
+    {
+      "topic": "Länder",
+      "target": "France",
+      "translation": "Frankreich",
+      "level": "A1"
+    },
+    {
+      "topic": "Länder",
+      "target": "Allemagne",
+      "translation": "Deutschland",
+      "level": "A1"
+    },
+    {
+      "topic": "Länder",
+      "target": "Espagne",
+      "translation": "Spanien",
+      "level": "A1"
+    },
+    {
+      "topic": "Länder",
+      "target": "Italie",
+      "translation": "Italien",
+      "level": "A1"
+    },
+    {
+      "topic": "Länder",
+      "target": "Angleterre",
+      "translation": "England",
+      "level": "A1"
+    },
+    {
+      "topic": "Länder",
+      "target": "Suisse",
+      "translation": "Schweiz",
+      "level": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "level": "A1",
+      "kind": "sentence",
+      "prompt": "Traduis la phrase en français.",
+      "translation": "Ich wohne in Berlin.",
+      "answer": "J’habite à Berlin.",
+      "distractors": [
+        "le",
+        "la",
+        "les",
+        "un",
+        "une",
+        "dans",
+        "sur",
+        "de",
+        "à",
+        "est",
+        "sont",
+        "avoir",
+        "être",
+        "va",
+        "allait",
+        "a",
+        "ne",
+        "pas"
+      ]
+    },
+    {
+      "level": "A1",
+      "kind": "sentence",
+      "prompt": "Traduis la phrase en français.",
+      "translation": "Meine Schwester mag Musik.",
+      "answer": "Ma sœur aime la musique.",
+      "distractors": [
+        "le",
+        "la",
+        "les",
+        "un",
+        "une",
+        "dans",
+        "sur",
+        "de",
+        "à",
+        "est",
+        "sont",
+        "avoir",
+        "être",
+        "va",
+        "allait",
+        "a",
+        "ne",
+        "pas"
+      ]
+    },
+    {
+      "level": "A1",
+      "kind": "sentence",
+      "prompt": "Traduis la phrase en français.",
+      "translation": "Wir gehen zur Schule.",
+      "answer": "Nous allons à l’école.",
+      "distractors": [
+        "le",
+        "la",
+        "les",
+        "un",
+        "une",
+        "dans",
+        "sur",
+        "de",
+        "à",
+        "est",
+        "sont",
+        "avoir",
+        "être",
+        "va",
+        "allait",
+        "a",
+        "ne",
+        "pas"
+      ]
+    }
+  ]
+}

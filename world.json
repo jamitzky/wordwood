@@ -1,0 +1,1026 @@
+{
+  "format": "wordwood-world/1",
+  "levels": [
+    {
+      "id": "post",
+      "icon": "🏡",
+      "branch": false,
+      "rooms": [
+        {
+          "art": "✉️🦊",
+          "kind": "dialogue",
+          "id": "post-0",
+          "index": 0,
+          "level": 0,
+          "requires": [],
+          "lootIcon": "✉️"
+        },
+        {
+          "art": "🐦‍⬛📮",
+          "kind": "dialogue",
+          "id": "post-1",
+          "index": 1,
+          "level": 0,
+          "requires": [
+            "post-0"
+          ],
+          "lootIcon": "🪶"
+        },
+        {
+          "art": "🐭🫙",
+          "kind": "dialogue",
+          "id": "post-2",
+          "index": 2,
+          "level": 0,
+          "requires": [
+            "post-1"
+          ],
+          "lootIcon": "🫙"
+        },
+        {
+          "art": "🦉🌙",
+          "kind": "dialogue",
+          "id": "post-3",
+          "index": 3,
+          "level": 0,
+          "requires": [
+            "post-2"
+          ],
+          "lootIcon": "🗺️"
+        }
+      ]
+    },
+    {
+      "id": "acorn",
+      "icon": "🌳",
+      "branch": false,
+      "rooms": [
+        {
+          "art": "🌲🦊🦉",
+          "kind": "dialogue",
+          "id": "acorn-0",
+          "index": 0,
+          "level": 1,
+          "requires": [],
+          "lootIcon": "🗝️"
+        },
+        {
+          "art": "🥖🦊🏘️",
+          "kind": "dialogue",
+          "id": "acorn-1",
+          "index": 1,
+          "level": 1,
+          "requires": [
+            "acorn-0"
+          ],
+          "lootIcon": "🥖"
+        },
+        {
+          "art": "🌉🦊🐸",
+          "kind": "dialogue",
+          "id": "acorn-2",
+          "index": 2,
+          "level": 1,
+          "requires": [
+            "acorn-1"
+          ],
+          "lootIcon": "🧭"
+        },
+        {
+          "art": "🏰🦊✨",
+          "kind": "dialogue",
+          "id": "acorn-3",
+          "index": 3,
+          "level": 1,
+          "requires": [
+            "acorn-2"
+          ],
+          "lootIcon": "🏆"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "icon": "🌙",
+      "branch": false,
+      "rooms": [
+        {
+          "art": "🌲🦊🪶",
+          "kind": "dialogue",
+          "id": "night-0",
+          "index": 0,
+          "level": 2,
+          "requires": [],
+          "lootIcon": "🪶"
+        },
+        {
+          "art": "🌉🐸🌫️",
+          "kind": "dialogue",
+          "id": "night-1",
+          "index": 1,
+          "level": 2,
+          "requires": [
+            "night-0"
+          ],
+          "lootIcon": "🏮"
+        },
+        {
+          "art": "🏚️🦊🐦‍⬛",
+          "kind": "dialogue",
+          "id": "night-2",
+          "index": 2,
+          "level": 2,
+          "requires": [
+            "night-1"
+          ],
+          "lootIcon": "⚙️"
+        },
+        {
+          "art": "🌑🔭✨",
+          "kind": "dialogue",
+          "id": "night-3",
+          "index": 3,
+          "level": 2,
+          "requires": [
+            "night-2"
+          ],
+          "lootIcon": "🔮"
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "icon": "🚂",
+      "branch": false,
+      "rooms": [
+        {
+          "art": "🚂🌙🦊",
+          "kind": "dialogue",
+          "id": "train-0",
+          "index": 0,
+          "level": 3,
+          "requires": [],
+          "lootIcon": "🎫"
+        },
+        {
+          "art": "🐭🕰️🚃",
+          "kind": "dialogue",
+          "id": "train-1",
+          "index": 1,
+          "level": 3,
+          "requires": [
+            "train-0"
+          ],
+          "lootIcon": "⌚"
+        },
+        {
+          "art": "🏙️🦊🪞",
+          "kind": "dialogue",
+          "id": "train-2",
+          "index": 2,
+          "level": 3,
+          "requires": [
+            "train-1"
+          ],
+          "lootIcon": "🪞"
+        },
+        {
+          "art": "🚂⚡🌄",
+          "kind": "dialogue",
+          "id": "train-3",
+          "index": 3,
+          "level": 3,
+          "requires": [
+            "train-2"
+          ],
+          "lootIcon": "🧭"
+        }
+      ]
+    },
+    {
+      "id": "word",
+      "icon": "🐉",
+      "branch": false,
+      "rooms": [
+        {
+          "art": "🐉🏔️🦊",
+          "kind": "dialogue",
+          "id": "word-0",
+          "index": 0,
+          "level": 4,
+          "requires": [],
+          "lootIcon": "🐉"
+        },
+        {
+          "art": "📚🕯️🦉",
+          "kind": "dialogue",
+          "id": "word-1",
+          "index": 1,
+          "level": 4,
+          "requires": [
+            "word-0"
+          ],
+          "lootIcon": "📘"
+        },
+        {
+          "art": "🪞🌳🔑",
+          "kind": "dialogue",
+          "id": "word-2",
+          "index": 2,
+          "level": 4,
+          "requires": [
+            "word-1"
+          ],
+          "lootIcon": "🗝️"
+        },
+        {
+          "art": "🌄🐉🦊",
+          "kind": "dialogue",
+          "id": "word-3",
+          "index": 3,
+          "level": 4,
+          "requires": [
+            "word-2"
+          ],
+          "lootIcon": "🌱"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow0",
+      "icon": "🌙",
+      "branch": true,
+      "rooms": [
+        {
+          "art": "🦉 · 🦊 · 🏮",
+          "kind": "dialogue",
+          "id": "tomorrow0-0",
+          "index": 0,
+          "level": 5,
+          "requires": [],
+          "lootIcon": "🏮"
+        },
+        {
+          "art": "🐸 · 🦊 · 🧭",
+          "kind": "dialogue",
+          "id": "tomorrow0-1",
+          "index": 1,
+          "level": 5,
+          "requires": [],
+          "lootIcon": "🧭"
+        },
+        {
+          "art": "🥐 · 🦊 · 🎫",
+          "kind": "dialogue",
+          "id": "tomorrow0-2",
+          "index": 2,
+          "level": 5,
+          "requires": [],
+          "lootIcon": "🎫"
+        },
+        {
+          "art": "🚂 · 🦊 · ⌚",
+          "kind": "dialogue",
+          "id": "tomorrow0-3",
+          "index": 3,
+          "level": 5,
+          "requires": [
+            "tomorrow0-0",
+            "tomorrow0-1",
+            "tomorrow0-2"
+          ],
+          "lootIcon": "⌚"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow1",
+      "icon": "🏙️",
+      "branch": true,
+      "rooms": [
+        {
+          "art": "🛍️ · 🦊 · 🍎",
+          "kind": "dialogue",
+          "id": "tomorrow1-0",
+          "index": 0,
+          "level": 6,
+          "requires": [],
+          "lootIcon": "🍎"
+        },
+        {
+          "art": "📚 · 🦊 · 📘",
+          "kind": "dialogue",
+          "id": "tomorrow1-1",
+          "index": 1,
+          "level": 6,
+          "requires": [],
+          "lootIcon": "📘"
+        },
+        {
+          "art": "🌻 · 🦊 · 💛",
+          "kind": "dialogue",
+          "id": "tomorrow1-2",
+          "index": 2,
+          "level": 6,
+          "requires": [],
+          "lootIcon": "💛"
+        },
+        {
+          "art": "🚪 · 🦊 · 🗺️",
+          "kind": "dialogue",
+          "id": "tomorrow1-3",
+          "index": 3,
+          "level": 6,
+          "requires": [
+            "tomorrow1-0",
+            "tomorrow1-1",
+            "tomorrow1-2"
+          ],
+          "lootIcon": "🗺️"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow2",
+      "icon": "🐉",
+      "branch": true,
+      "rooms": [
+        {
+          "art": "🦇 · 🦊 · 💎",
+          "kind": "dialogue",
+          "id": "tomorrow2-0",
+          "index": 0,
+          "level": 7,
+          "requires": [],
+          "lootIcon": "💎"
+        },
+        {
+          "art": "🌊 · 🦊 · 🎀",
+          "kind": "dialogue",
+          "id": "tomorrow2-1",
+          "index": 1,
+          "level": 7,
+          "requires": [],
+          "lootIcon": "🎀"
+        },
+        {
+          "art": "⭐ · 🦊 · 🌟",
+          "kind": "dialogue",
+          "id": "tomorrow2-2",
+          "index": 2,
+          "level": 7,
+          "requires": [],
+          "lootIcon": "🌟"
+        },
+        {
+          "art": "🐲 · 🦊 · 🌅",
+          "kind": "dialogue",
+          "id": "tomorrow2-3",
+          "index": 3,
+          "level": 7,
+          "requires": [
+            "tomorrow2-0",
+            "tomorrow2-1",
+            "tomorrow2-2"
+          ],
+          "lootIcon": "🌅"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "icon": "🏠",
+      "branch": true,
+      "rooms": [
+        {
+          "art": "🏠📫🌲",
+          "kind": "action",
+          "id": "house-0",
+          "index": 0,
+          "level": 8,
+          "requires": [],
+          "lootIcon": "📜"
+        },
+        {
+          "art": "🪵🏮🧰",
+          "kind": "action",
+          "id": "house-1",
+          "index": 1,
+          "level": 8,
+          "requires": [
+            "house-0"
+          ],
+          "lootIcon": "🏮"
+        },
+        {
+          "art": "🪟🪑🧶",
+          "kind": "action",
+          "id": "house-2",
+          "index": 2,
+          "level": 8,
+          "requires": [
+            "house-0"
+          ],
+          "lootIcon": "🚪"
+        },
+        {
+          "art": "🕳️🦊🕯️",
+          "kind": "action",
+          "id": "house-3",
+          "index": 3,
+          "level": 8,
+          "requires": [
+            "house-0",
+            "house-1",
+            "house-2"
+          ],
+          "lootIcon": "🔥"
+        }
+      ]
+    },
+    {
+      "id": "below",
+      "icon": "🏰",
+      "branch": true,
+      "rooms": [
+        {
+          "art": "🌊🌉🪢",
+          "kind": "action",
+          "id": "below-0",
+          "index": 0,
+          "level": 9,
+          "requires": [],
+          "lootIcon": "🪙"
+        },
+        {
+          "art": "📚🪞🕯️",
+          "kind": "action",
+          "id": "below-1",
+          "index": 1,
+          "level": 9,
+          "requires": [],
+          "lootIcon": "🗝️"
+        },
+        {
+          "art": "⚙️🛠️🔢",
+          "kind": "action",
+          "id": "below-2",
+          "index": 2,
+          "level": 9,
+          "requires": [],
+          "lootIcon": "🎟️"
+        },
+        {
+          "art": "🚪🗝️🪙",
+          "kind": "action",
+          "id": "below-3",
+          "index": 3,
+          "level": 9,
+          "requires": [
+            "below-0",
+            "below-1",
+            "below-2"
+          ],
+          "lootIcon": "🏛️"
+        }
+      ]
+    },
+    {
+      "id": "keeper",
+      "icon": "👑",
+      "branch": false,
+      "rooms": [
+        {
+          "art": "🫧📚🦊",
+          "kind": "action",
+          "id": "keeper-0",
+          "index": 0,
+          "level": 10,
+          "requires": [],
+          "lootIcon": "📖"
+        },
+        {
+          "art": "🔔🔔✨",
+          "kind": "action",
+          "id": "keeper-1",
+          "index": 1,
+          "level": 10,
+          "requires": [
+            "keeper-0"
+          ],
+          "lootIcon": "🔔"
+        },
+        {
+          "art": "🧙💬🦊",
+          "kind": "action",
+          "id": "keeper-2",
+          "index": 2,
+          "level": 10,
+          "requires": [
+            "keeper-1"
+          ],
+          "lootIcon": "🗝️"
+        },
+        {
+          "art": "🌳💎🌈",
+          "kind": "action",
+          "id": "keeper-3",
+          "index": 3,
+          "level": 10,
+          "requires": [
+            "keeper-2"
+          ],
+          "lootIcon": "💎"
+        }
+      ]
+    }
+  ],
+  "mini": {
+    "episodes": {
+      "0": {
+        "rooms": [
+          {
+            "art": "🕰️ 🧺",
+            "exits": {
+              "north": 1
+            },
+            "words": [
+              "lantern",
+              "basket",
+              "clock",
+              "stairs"
+            ],
+            "actions": [
+              {
+                "id": "lamp",
+                "cmd": "take lantern",
+                "needs": []
+              }
+            ]
+          },
+          {
+            "art": "📦 🕯️",
+            "exits": {
+              "south": 0,
+              "east": 2
+            },
+            "words": [
+              "box",
+              "bench",
+              "key",
+              "wooden"
+            ],
+            "actions": [
+              {
+                "id": "key",
+                "cmd": "open box",
+                "needs": [
+                  "lamp"
+                ]
+              }
+            ]
+          },
+          {
+            "art": "🚪 ⚙️",
+            "exits": {
+              "west": 1
+            },
+            "words": [
+              "chest",
+              "key",
+              "sun",
+              "bird"
+            ],
+            "actions": [
+              {
+                "id": "finish",
+                "cmd": "unlock chest",
+                "needs": [
+                  "key"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "2": {
+        "rooms": [
+          {
+            "art": "🌙 🪣",
+            "exits": {
+              "east": 2,
+              "north": 1
+            },
+            "words": [
+              "bucket",
+              "well",
+              "mill",
+              "path"
+            ],
+            "actions": [
+              {
+                "id": "bucket",
+                "cmd": "take bucket",
+                "needs": []
+              }
+            ]
+          },
+          {
+            "art": "💧 🌿",
+            "exits": {
+              "south": 0
+            },
+            "words": [
+              "bucket",
+              "water",
+              "stream",
+              "stones"
+            ],
+            "actions": [
+              {
+                "id": "water",
+                "cmd": "fill bucket",
+                "needs": [
+                  "bucket"
+                ]
+              }
+            ]
+          },
+          {
+            "art": "⚙️ 🌾",
+            "exits": {
+              "west": 0
+            },
+            "words": [
+              "water",
+              "wheel",
+              "channel",
+              "door"
+            ],
+            "actions": [
+              {
+                "id": "finish",
+                "cmd": "pour water",
+                "needs": [
+                  "water"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "4": {
+        "rooms": [
+          {
+            "art": "🚂 🎫",
+            "exits": {
+              "east": 1,
+              "north": 2
+            },
+            "words": [
+              "ticket",
+              "seat",
+              "sign",
+              "train"
+            ],
+            "actions": [
+              {
+                "id": "ticket",
+                "cmd": "take ticket",
+                "needs": []
+              }
+            ]
+          },
+          {
+            "art": "🧳 📦",
+            "exits": {
+              "west": 0
+            },
+            "words": [
+              "suitcase",
+              "label",
+              "ticket",
+              "number"
+            ],
+            "actions": [
+              {
+                "id": "case",
+                "cmd": "take suitcase",
+                "needs": [
+                  "ticket"
+                ]
+              }
+            ]
+          },
+          {
+            "art": "🦉 🧳",
+            "exits": {
+              "south": 0
+            },
+            "words": [
+              "suitcase",
+              "guard",
+              "form",
+              "map"
+            ],
+            "actions": [
+              {
+                "id": "finish",
+                "cmd": "give suitcase",
+                "needs": [
+                  "case"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "6": {
+        "rooms": [
+          {
+            "art": "🌳 🪢",
+            "exits": {
+              "north": 1,
+              "east": 2
+            },
+            "words": [
+              "rope",
+              "hook",
+              "bridge",
+              "tower"
+            ],
+            "actions": [
+              {
+                "id": "rope",
+                "cmd": "take rope",
+                "needs": []
+              }
+            ]
+          },
+          {
+            "art": "🌉 🔔",
+            "exits": {
+              "south": 0
+            },
+            "words": [
+              "rope",
+              "post",
+              "bridge",
+              "bell"
+            ],
+            "actions": [
+              {
+                "id": "bell",
+                "cmd": "tie rope",
+                "needs": [
+                  "rope"
+                ]
+              }
+            ]
+          },
+          {
+            "art": "🏰 🌬️",
+            "exits": {
+              "west": 0
+            },
+            "words": [
+              "bell",
+              "bird",
+              "tower",
+              "sound"
+            ],
+            "actions": [
+              {
+                "id": "finish",
+                "cmd": "ring bell",
+                "needs": [
+                  "bell"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "8": {
+        "rooms": [
+          {
+            "art": "💎 🔦",
+            "exits": {
+              "north": 1,
+              "east": 2
+            },
+            "words": [
+              "torch",
+              "rock",
+              "cave",
+              "path"
+            ],
+            "actions": [
+              {
+                "id": "torch",
+                "cmd": "take torch",
+                "needs": []
+              }
+            ]
+          },
+          {
+            "art": "💧 🪞",
+            "exits": {
+              "south": 0
+            },
+            "words": [
+              "mirror",
+              "pool",
+              "torch",
+              "light"
+            ],
+            "actions": [
+              {
+                "id": "mirror",
+                "cmd": "take mirror",
+                "needs": [
+                  "torch"
+                ]
+              }
+            ]
+          },
+          {
+            "art": "🔮 🚪",
+            "exits": {
+              "west": 0
+            },
+            "words": [
+              "mirror",
+              "crystal",
+              "beam",
+              "door"
+            ],
+            "actions": [
+              {
+                "id": "finish",
+                "cmd": "use mirror",
+                "needs": [
+                  "mirror"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "10": {
+        "rooms": [
+          {
+            "art": "🌊 🧭",
+            "exits": {
+              "north": 1,
+              "east": 2
+            },
+            "words": [
+              "compass",
+              "crate",
+              "island",
+              "stairs"
+            ],
+            "actions": [
+              {
+                "id": "compass",
+                "cmd": "take compass",
+                "needs": []
+              }
+            ]
+          },
+          {
+            "art": "🗺️ 🕯️",
+            "exits": {
+              "south": 0
+            },
+            "words": [
+              "map",
+              "arrow",
+              "compass",
+              "route"
+            ],
+            "actions": [
+              {
+                "id": "route",
+                "cmd": "read map",
+                "needs": [
+                  "compass"
+                ]
+              }
+            ]
+          },
+          {
+            "art": "🗼 💡",
+            "exits": {
+              "west": 0
+            },
+            "words": [
+              "lamp",
+              "switch",
+              "light",
+              "ships"
+            ],
+            "actions": [
+              {
+                "id": "finish",
+                "cmd": "turn on lamp",
+                "needs": [
+                  "route"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "aliases": {
+      "take lantern": [
+        "get lantern",
+        "pick up lantern"
+      ],
+      "open box": [
+        "look inside box",
+        "search box",
+        "examine box"
+      ],
+      "unlock chest": [
+        "open chest",
+        "use key on chest",
+        "unlock chest with key",
+        "open chest with key"
+      ],
+      "take bucket": [
+        "get bucket",
+        "pick up bucket"
+      ],
+      "fill bucket": [
+        "fill bucket with water",
+        "collect water",
+        "take water"
+      ],
+      "pour water": [
+        "pour water into channel",
+        "pour water on wheel",
+        "use water on wheel"
+      ],
+      "take ticket": [
+        "get ticket",
+        "pick up ticket"
+      ],
+      "take suitcase": [
+        "get suitcase",
+        "pick up suitcase",
+        "take suitcase seven"
+      ],
+      "give suitcase": [
+        "give suitcase to guard",
+        "return suitcase",
+        "give guard suitcase"
+      ],
+      "take rope": [
+        "get rope",
+        "pick up rope"
+      ],
+      "tie rope": [
+        "tie rope to post",
+        "use rope on bridge",
+        "tie rope to bridge"
+      ],
+      "ring bell": [
+        "ring the bell",
+        "use bell",
+        "shake bell"
+      ],
+      "take torch": [
+        "get torch",
+        "pick up torch"
+      ],
+      "take mirror": [
+        "get mirror",
+        "pick up mirror"
+      ],
+      "use mirror": [
+        "use mirror on crystal",
+        "reflect light",
+        "move mirror",
+        "turn mirror"
+      ],
+      "take compass": [
+        "get compass",
+        "pick up compass"
+      ],
+      "read map": [
+        "examine map",
+        "look at map",
+        "use compass"
+      ],
+      "turn on lamp": [
+        "switch on lamp",
+        "turn lamp on",
+        "light lamp",
+        "use switch"
+      ]
+    }
+  }
+}

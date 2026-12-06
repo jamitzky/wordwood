@@ -1,0 +1,99 @@
+{
+  "format": "wordwood-language-pack/1",
+  "id": "en-example-a1",
+  "name": "English · Example A1",
+  "target": "en",
+  "support": "de",
+  "entries": [
+    {
+      "topic": "Sich vorstellen",
+      "target": "What's your name?",
+      "translation": "Wie heißt du?",
+      "level": "A1"
+    },
+    {
+      "topic": "Sich vorstellen",
+      "target": "How old are you?",
+      "translation": "Wie alt bist du?",
+      "level": "A1"
+    },
+    {
+      "topic": "Länder",
+      "target": "England",
+      "translation": "England",
+      "level": "A1"
+    },
+    {
+      "topic": "Länder",
+      "target": "Germany",
+      "translation": "Deutschland",
+      "level": "A1"
+    },
+    {
+      "topic": "Länder",
+      "target": "France",
+      "translation": "Frankreich",
+      "level": "A1"
+    },
+    {
+      "topic": "Länder",
+      "target": "Spain",
+      "translation": "Spanien",
+      "level": "A1"
+    },
+    {
+      "topic": "Länder",
+      "target": "Italy",
+      "translation": "Italien",
+      "level": "A1"
+    },
+    {
+      "topic": "Länder",
+      "target": "Switzerland",
+      "translation": "die Schweiz",
+      "level": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "level": "A1",
+      "kind": "sentence",
+      "prompt": "Translate the sentence into English.",
+      "translation": "Ich gehe jeden Tag zur Schule.",
+      "answer": "I go to school every day.",
+      "distractors": [
+        "goes",
+        "at",
+        "each",
+        "home",
+        "yesterday"
+      ]
+    },
+    {
+      "level": "A1",
+      "kind": "sentence",
+      "prompt": "Translate the sentence into English.",
+      "translation": "Meine Schwester mag Musik.",
+      "answer": "My sister likes music.",
+      "distractors": [
+        "like",
+        "brother",
+        "your",
+        "books"
+      ]
+    },
+    {
+      "level": "A1",
+      "kind": "sentence",
+      "prompt": "Translate the sentence into English.",
+      "translation": "Die Bücher sind auf dem Tisch.",
+      "answer": "The books are on the table.",
+      "distractors": [
+        "is",
+        "under",
+        "desk",
+        "a"
+      ]
+    }
+  ]
+}

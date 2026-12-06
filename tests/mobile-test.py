@@ -1,0 +1,12 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+with sync_playwright() as pw:
+ b=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--disable-dev-shm-usage']);
+ for f in (Path(__file__).resolve().parents[1]/'dist').glob('Wordwood-6.0-*.html'):
+  p=b.new_page(viewport={'width':360,'height':640});err=[];p.on('pageerror',lambda e:err.append(str(e)));p.evaluate("Object.defineProperty(window,'localStorage',{value:{data:{},getItem(k){return this.data[k]??null},setItem(k,v){this.data[k]=String(v)}}})");p.set_content(f.read_text())
+  p.evaluate('''()=>{prefs.fireworks=false;let r=Campaign.levels()[0].rooms[0];Campaign.go(r.id);Campaign.begin(r);WordTiles.reveal('campaign');WordTiles.continueSkip('campaign');if(Campaign.state().progress[r.id].skipped!==1)throw Error('skip');for(let r of Campaign.levels()[0].rooms)Campaign.state().progress[r.id]={solved:true};for(let r of Campaign.levels()[1].rooms)Campaign.state().progress[r.id]={solved:true};Campaign.state().mini[0]={room:2,flags:['lamp','key','finish'],visited:[0,1,2],history:[]};Living.visit('animals');Living.startJob(1);for(let i=0;i<mem.cards.length;i++){let pos=mem.tiles.map((t,k)=>t.i===i?k:-1).filter(k=>k>=0);flip(pos[0]);flip(pos[1])}if(!S().living.quests['animals:1'])throw Error('memory award');Campaign.state().mini[0]={room:0,flags:[],visited:[0],history:[]};Mini.open(0)}''')
+  y=p.locator('#miniExecute').bounding_box()['y'];p.evaluate("Mini.execute(Language.code==='fr'?'prends la lanterne':'take lantern')");assert abs(p.locator('#miniExecute').bounding_box()['y']-y)<2;p.evaluate("Mini.execute(Language.code==='fr'?'va au nord':'go north')");assert abs(p.locator('#miniExecute').bounding_box()['y']-y)<2;assert p.evaluate('Campaign.state().mini[0].room')==1
+  p.locator('.mini-top button').first.click();p.locator('.mini-top button').last.click();assert abs(p.locator('#miniExecute').bounding_box()['y']-y)<2
+  p.evaluate("Mini.execute(Language.code==='fr'?'ouvre la boîte':'open box')");assert p.evaluate("Campaign.state().mini[0].flags.includes('key')")
+  print('MEMORY SKIP MOBILE AND ALIASES',f.name,err,p.evaluate('storageOK'),flush=True);p.close()
+ b.close()
