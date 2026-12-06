@@ -13,3 +13,11 @@ Read [DESIGN-MANIFEST.md](../DESIGN-MANIFEST.md). Plugins are trusted, build-tim
 - `api.events.on(type, listener)` subscribes to `learning:result`, `navigation:open`, `navigation:close`; returns unsubscribe. Event observers receive data copies. Runtime errors in observers are logged.
 
 Registration IDs are lowercase kebab-case; page/activity IDs are namespaced automatically. No plugin code in importable JSON. API v1 is a mediation boundary, not a capability/security sandbox: only reviewed code belongs in the build. API compatibility changes require a version bump.
+
+## Optionale Medien- und Kursdienste (7.1, abwärtskompatibel)
+
+- `api.settings.register(id, mount)` ergänzt die Einstellungen um einen eigenen DOM-Abschnitt.
+- `api.audio.register(adapter)` registriert genau einen Audio-Adapter. `api.audio.available()`, `speak(text,{slow,rate})` (Promise<boolean>, true erst nach abgeschlossener Wiedergabe), `stop()`, `busy()`, `subscribe(fn)` (liefert unsubscribe), `button(text,{slow})` (DOM-Button oder null) und `accepted(text)` stehen optional zur Verfügung. Ohne Adapter liefern Abfragen false, Buttons null und speak ein mit false erfülltes Promise. Keine Antworttexte vor ihrer Freigabe übergeben.
+- `api.course.cards()` kopiert Karten des aktiven Kurses, `api.course.priority(id,skill)` und `api.course.record(id,skill,correct)` verwenden die gemeinsame Lernstatistik einer vorhandenen Kurskarte. Skill `listening` bleibt von Produktion/Erkennung getrennt. Nur echte, abgeschlossene Höraufgaben bewerten.
+
+Der Speech-Adapter verwendet lokale Web-Speech-Stimmen; siehe [speech/README.md](speech/README.md). Andere Plugins greifen nicht direkt auf die Browser-Sprachsynthese zu.
