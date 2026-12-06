@@ -21746,9 +21746,698 @@
       }
     ]
   },
-  "mini": {},
-  "commands": {},
-  "commandForms": {},
+  "mini": {
+    "episodesText": {
+      "0": {
+        "title": [
+          "发条地下室",
+          "Der Uhrwerkkeller"
+        ],
+        "rooms": [
+          {
+            "name": [
+              "旧厨房",
+              "Alte Küche"
+            ],
+            "desc": [
+              "篮子里有一只滴答响的钟。北面有通道，楼梯旁挂着灯笼。",
+              "Eine kleine Uhr tickt in einem Korb. Ein Gang führt nach Norden. Der Keller ist dunkel, aber neben der Treppe hängt eine Laterne."
+            ],
+            "actions": {
+              "lamp": {
+                "loot": [
+                  "灯笼",
+                  "Laterne"
+                ],
+                "reply": [
+                  "你拿起灯笼，房间亮了。",
+                  "Du nimmst die Laterne. Warmes Licht erfüllt den Raum."
+                ]
+              }
+            }
+          },
+          {
+            "name": [
+              "积灰的地下室",
+              "Staubiger Keller"
+            ],
+            "desc": [
+              "长凳下有木盒，里面有金属响声。东面有门。",
+              "Unter einer Bank steht eine Holzkiste. Darin klappert etwas Metallisches. Eine Tür führt nach Osten."
+            ],
+            "actions": {
+              "key": {
+                "loot": [
+                  "黄铜钥匙",
+                  "Messingschlüssel"
+                ],
+                "reply": [
+                  "盒子里有一把黄铜钥匙。",
+                  "In der Kiste liegt ein Messingschlüssel."
+                ]
+              }
+            }
+          },
+          {
+            "name": [
+              "钟表房",
+              "Uhrenkammer"
+            ],
+            "desc": [
+              "锁着的发条箱发出声音，钥匙孔像太阳。",
+              "Eine verschlossene Uhrwerktruhe summt. Ihr Schlüsselloch sieht aus wie eine kleine Sonne."
+            ],
+            "actions": {
+              "finish": {
+                "loot": [
+                  "发条印章",
+                  "Uhrwerksiegel"
+                ],
+                "reply": [
+                  "箱子打开了，机械小鸟唱起歌。",
+                  "Die Truhe öffnet sich! Ein kleiner mechanischer Vogel singt ein Dankeswort."
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "2": {
+        "title": [
+          "月亮磨坊",
+          "Die Mondmühle"
+        ],
+        "rooms": [
+          {
+            "name": [
+              "磨坊院子",
+              "Mühlenhof"
+            ],
+            "desc": [
+              "井旁有空水桶。磨坊在东边，小路通往北面。",
+              "Ein trockener Eimer steht am Brunnen. Im Osten liegt die Mühle. Ein schmaler Pfad führt nach Norden."
+            ],
+            "actions": {
+              "bucket": {
+                "loot": [
+                  "水桶",
+                  "Eimer"
+                ],
+                "reply": [
+                  "你拿起水桶。",
+                  "Du hebst den Eimer auf."
+                ]
+              }
+            }
+          },
+          {
+            "name": [
+              "银色小溪",
+              "Silberbach"
+            ],
+            "desc": [
+              "冷水流过石头，水轮停止了。",
+              "Kaltes Wasser fließt über glatte Steine. Das Mühlrad steht still."
+            ],
+            "actions": {
+              "water": {
+                "loot": [
+                  "水",
+                  "Wasser"
+                ],
+                "reply": [
+                  "水桶装满了水。",
+                  "Der Eimer ist voll mit silbernem Wasser."
+                ]
+              }
+            }
+          },
+          {
+            "name": [
+              "安静磨坊",
+              "Stille Mühle"
+            ],
+            "desc": [
+              "水轮上面有干水槽，花园门连着水轮。",
+              "Über dem Rad verläuft eine trockene Rinne. Die Tür zum Mondgarten ist mit dem Rad verbunden."
+            ],
+            "actions": {
+              "finish": {
+                "loot": [
+                  "月亮印章",
+                  "Mondsiegel"
+                ],
+                "reply": [
+                  "水轮转动，花园门开了。",
+                  "Wasser dreht das Rad; der Mondgarten öffnet sich."
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "4": {
+        "title": [
+          "失落的行李",
+          "Das verlorene Gepäck"
+        ],
+        "rooms": [
+          {
+            "name": [
+              "站台",
+              "Bahnsteig"
+            ],
+            "desc": [
+              "座位上有车票，行李室在东面，工作人员在北面。",
+              "Eine Fahrkarte liegt auf einem Sitz. Ein Schild weist nach Osten zur Gepäckhalle und nach Norden zum Schaffner."
+            ],
+            "actions": {
+              "ticket": {
+                "loot": [
+                  "车票",
+                  "Fahrkarte"
+                ],
+                "reply": [
+                  "车票上写着七号车厢。",
+                  "Auf der Fahrkarte steht: Wagen sieben."
+                ]
+              }
+            }
+          },
+          {
+            "name": [
+              "行李室",
+              "Gepäckhalle"
+            ],
+            "desc": [
+              "有几个行李箱，其中一个标签写着七号。",
+              "Mehrere Koffer stehen hier. Einer trägt die Nummer sieben auf dem Schild."
+            ],
+            "actions": {
+              "case": {
+                "loot": [
+                  "行李箱",
+                  "Koffer"
+                ],
+                "reply": [
+                  "你拿了正确的行李箱。",
+                  "Du nimmst den passenden Koffer."
+                ]
+              }
+            }
+          },
+          {
+            "name": [
+              "工作人员办公室",
+              "Schaffnerbüro"
+            ],
+            "desc": [
+              "工作人员在寻找遗失的行李。",
+              "Die Schaffnerin sucht den Koffer eines Fahrgasts. Sie hält ein Fundformular in der Hand."
+            ],
+            "actions": {
+              "finish": {
+                "loot": [
+                  "火车印章",
+                  "Bahnsiegel"
+                ],
+                "reply": [
+                  "工作人员道谢，在地图上盖章。",
+                  "Die Schaffnerin dankt dir und stempelt deine Karte."
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "6": {
+        "title": [
+          "回声花园",
+          "Der Garten der Echos"
+        ],
+        "rooms": [
+          {
+            "name": [
+              "花园门",
+              "Gartentor"
+            ],
+            "desc": [
+              "钩子上挂着绳子，北面有桥，东面有塔。",
+              "Ein Seil hängt an einem Haken. Im Norden liegt eine Brücke, im Osten ein Turm."
+            ],
+            "actions": {
+              "rope": {
+                "loot": [
+                  "绳子",
+                  "Seil"
+                ],
+                "reply": [
+                  "你拿起绳子。",
+                  "Du rollst das Seil in deinem Rucksack zusammen."
+                ]
+              }
+            }
+          },
+          {
+            "name": [
+              "断桥",
+              "Kaputte Brücke"
+            ],
+            "desc": [
+              "栏杆坏了，另一边有钟。",
+              "Das Geländer der Brücke ist kaputt. Dahinter liegt eine kleine Glocke; an einem losen Pfosten könnte man etwas für einen sicheren Übergang befestigen."
+            ],
+            "actions": {
+              "bell": {
+                "loot": [
+                  "钟",
+                  "Glocke"
+                ],
+                "reply": [
+                  "绳子让桥安全了，你拿到了钟。",
+                  "Das Seil macht den Übergang sicher. Du sammelst die Glocke ein."
+                ]
+              }
+            }
+          },
+          {
+            "name": [
+              "回声塔",
+              "Echoturm"
+            ],
+            "desc": [
+              "石头鸟睡着了，牌子说它需要声音。",
+              "Ein schlafender Steinvogel bewacht den Turm. Die Inschrift erwähnt einen Klang, kein Wort."
+            ],
+            "actions": {
+              "finish": {
+                "loot": [
+                  "回声印章",
+                  "Echosiegel"
+                ],
+                "reply": [
+                  "鸟醒来，展开翅膀。",
+                  "Der Steinvogel erwacht und breitet seine Flügel aus."
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "8": {
+        "title": [
+          "水晶地窖",
+          "Das Kristallgewölbe"
+        ],
+        "rooms": [
+          {
+            "name": [
+              "洞穴入口",
+              "Höhleneingang"
+            ],
+            "desc": [
+              "岩石上有火把，北面和东面的路很暗。",
+              "Eine Fackel liegt auf einem Felsen. Wege führen nach Norden und Osten; beide sind dunkel."
+            ],
+            "actions": {
+              "torch": {
+                "loot": [
+                  "火把",
+                  "Fackel"
+                ],
+                "reply": [
+                  "你拿起点燃的火把。",
+                  "Du nimmst die leuchtende Fackel."
+                ]
+              }
+            }
+          },
+          {
+            "name": [
+              "水晶池",
+              "Kristallbecken"
+            ],
+            "desc": [
+              "池边有一面能反光的镜子。",
+              "Ein Spiegel liegt neben dem Becken. Seine Oberfläche fängt das Licht ein."
+            ],
+            "actions": {
+              "mirror": {
+                "loot": [
+                  "镜子",
+                  "Spiegel"
+                ],
+                "reply": [
+                  "你找到小镜子。",
+                  "Du findest einen kleinen Spiegel."
+                ]
+              }
+            }
+          },
+          {
+            "name": [
+              "黑暗房间",
+              "Dunkles Gewölbe"
+            ],
+            "desc": [
+              "光束照不到水晶，水晶似乎控制着门。",
+              "Ein Lichtstrahl verfehlt einen Kristall um wenige Zentimeter. Der Kristall scheint die Tür anzutreiben."
+            ],
+            "actions": {
+              "finish": {
+                "loot": [
+                  "水晶印章",
+                  "Kristallsiegel"
+                ],
+                "reply": [
+                  "反射的光激活了水晶，门打开了。",
+                  "Das reflektierte Licht erweckt den Kristall und öffnet das Gewölbe."
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "10": {
+        "title": [
+          "最后的灯塔",
+          "Der letzte Leuchtturm"
+        ],
+        "rooms": [
+          {
+            "name": [
+              "大风海岸",
+              "Windige Küste"
+            ],
+            "desc": [
+              "箱子里有指南针。楼梯向北，小路向东。",
+              "Ein Kompass liegt in einer Flaschenkiste. Eine Treppe führt nach Norden, ein Pfad nach Osten."
+            ],
+            "actions": {
+              "compass": {
+                "loot": [
+                  "指南针",
+                  "Seekompass"
+                ],
+                "reply": [
+                  "指南针指向远处的岛。",
+                  "Der Kompass zeigt zu einer fernen Insel."
+                ]
+              }
+            }
+          },
+          {
+            "name": [
+              "地图房",
+              "Kartenraum"
+            ],
+            "desc": [
+              "地图显示岩石间的安全路线，有两个箭头。",
+              "Eine Karte zeigt einen sicheren Weg durch die Felsen. Ein roter und ein blauer Pfeil zeigen in verschiedene Richtungen."
+            ],
+            "actions": {
+              "route": {
+                "loot": [
+                  "安全航线",
+                  "Sicherer Kurs"
+                ],
+                "reply": [
+                  "你用指南针找到了路线。",
+                  "Mit dem Kompass findest du den Weg nach Hause."
+                ]
+              }
+            }
+          },
+          {
+            "name": [
+              "灯光房",
+              "Lichtkammer"
+            ],
+            "desc": [
+              "灯灭了，一个开关控制指引船只的灯。",
+              "Die Lampe ist dunkel. Ein großer Schalter steuert das Licht, das Schiffe nach Hause führt."
+            ],
+            "actions": {
+              "finish": {
+                "loot": [
+                  "灯塔印章",
+                  "Leuchtturmsiegel"
+                ],
+                "reply": [
+                  "灯塔照亮安全航线。",
+                  "Der Strahl leuchtet über dem sicheren Weg. Fiete hört seine Freunde jubeln."
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "roomClues": {
+      "0": [
+        [
+          "黑暗的地方需要光。",
+          "Ein dunkler Ort lässt sich leichter erkunden, wenn du sehen kannst."
+        ],
+        [
+          "声音来自一个容器。",
+          "Ein Klappern deutet darauf hin, dass etwas in einem Behälter versteckt ist."
+        ],
+        [
+          "想想在上个房间找到的物品。",
+          "Prüfe, was du im vorherigen Raum gefunden hast."
+        ]
+      ],
+      "2": [
+        [
+          "找能携带水的东西。",
+          "Eine trockene Mühle braucht etwas, das sich transportieren lässt."
+        ],
+        [
+          "院子里的物品能装水。",
+          "Etwas vom Hof könnte dir helfen, eine Flüssigkeit zu tragen."
+        ],
+        [
+          "水轮通常靠什么运转？",
+          "Überlege, wie eine Wassermühle normalerweise funktioniert."
+        ]
+      ],
+      "4": [
+        [
+          "找能辨别行李的信息。",
+          "Eine kleine Information kann einen verlorenen Gegenstand identifizieren."
+        ],
+        [
+          "比较车票和标签上的号码。",
+          "Vergleiche die Gepäckschilder mit dem, was du weißt."
+        ],
+        [
+          "有人在等待丢失的行李。",
+          "Jemand hier möchte einen Gegenstand zurückhaben."
+        ]
+      ],
+      "6": [
+        [
+          "怎样安全过桥？",
+          "Überlege, was einen Übergang sicherer machen könnte."
+        ],
+        [
+          "柱子上可以系东西。",
+          "Der lose Pfosten könnte etwas Biegsames halten."
+        ],
+        [
+          "声音能让鸟醒来吗？",
+          "Was für ein Geräusch könnte einen Steinvogel wecken?"
+        ]
+      ],
+      "8": [
+        [
+          "在黑暗中需要光。",
+          "An einem dunklen Ort sind kleine Gegenstände schwer zu sehen."
+        ],
+        [
+          "找能反光的东西。",
+          "Eine glänzende Oberfläche kann den Weg von Licht verändern."
+        ],
+        [
+          "改变光束的方向。",
+          "Der Strahl muss eine andere Stelle erreichen."
+        ]
+      ],
+      "10": [
+        [
+          "找能指示方向的工具。",
+          "Ein Gegenstand, der eine Richtung anzeigt, hilft auf See."
+        ],
+        [
+          "用工具比较两支箭头。",
+          "Die beiden Pfeile sind nicht gleich sicher."
+        ],
+        [
+          "船只夜里怎样找到路线？",
+          "Überlege, wie Schiffe im Dunkeln ihren Weg finden."
+        ]
+      ]
+    },
+    "specific": {
+      "lamp": [
+        "仔细看看房间里的物品和你的背包。",
+        "Etwas hier spendet Licht. Überlege, mit welcher Handlung ein Gegenstand in deinen Rucksack kommt."
+      ],
+      "key": [
+        "仔细看看房间里的物品和你的背包。",
+        "Das Geräusch kommt aus dem Inneren des Holzbehälters, nicht unter der Bank hervor."
+      ],
+      "bucket": [
+        "仔细看看房间里的物品和你的背包。",
+        "Wasser lässt sich nicht weit in deinen Pfoten tragen."
+      ],
+      "water": [
+        "仔细看看房间里的物品和你的背包。",
+        "Du hast einen Behälter; der Bach liefert, was der Mühle fehlt."
+      ],
+      "ticket": [
+        "仔细看看房间里的物品和你的背包。",
+        "Die Nummer auf der Fahrkarte könnte das richtige Gepäck identifizieren."
+      ],
+      "case": [
+        "仔细看看房间里的物品和你的背包。",
+        "Vergleiche die Nummer auf der Fahrkarte mit den Schildern."
+      ],
+      "rope": [
+        "仔细看看房间里的物品和你的背包。",
+        "Ein biegsamer Gegenstand könnte die Brücke sicherer machen."
+      ],
+      "bell": [
+        "仔细看看房间里的物品和你的背包。",
+        "Überlege, wie dein Inventar den losen Pfosten nützlich machen kann."
+      ],
+      "torch": [
+        "仔细看看房间里的物品和你的背包。",
+        "Sorge für genug Licht, bevor du nach kleinen Dingen suchst."
+      ],
+      "mirror": [
+        "仔细看看房间里的物品和你的背包。",
+        "Die glänzende Fläche reflektiert Licht. Das könnte in einem anderen Raum helfen."
+      ],
+      "compass": [
+        "仔细看看房间里的物品和你的背包。",
+        "Ein Gerät, das Richtungen anzeigt, hilft dir, die Karte zu verstehen."
+      ],
+      "route": [
+        "仔细看看房间里的物品和你的背包。",
+        "Vergleiche die Pfeile mit der Richtung deines Instruments."
+      ]
+    }
+  },
+  "commands": {
+    "go": "走",
+    "look": "看",
+    "around": "四周",
+    "take": "拿",
+    "open": "打开",
+    "unlock": "解锁",
+    "use": "使用",
+    "read": "读",
+    "give": "交出",
+    "tie": "系",
+    "ring": "敲",
+    "fill": "装满",
+    "pour": "倒",
+    "turn": "转动",
+    "on": "开",
+    "the": "这",
+    "in": "里",
+    "with": "用",
+    "to": "向",
+    "north": "北",
+    "south": "南",
+    "east": "东",
+    "west": "西",
+    "examine": "查看",
+    "inventory": "物品",
+    "lantern": "灯笼",
+    "basket": "篮子",
+    "clock": "时钟",
+    "stairs": "楼梯",
+    "box": "盒子",
+    "bench": "长凳",
+    "key": "钥匙",
+    "wooden": "木制",
+    "chest": "箱子",
+    "sun": "太阳",
+    "bird": "鸟",
+    "bucket": "水桶",
+    "well": "井",
+    "mill": "磨坊",
+    "path": "小路",
+    "water": "水",
+    "stream": "小溪",
+    "stones": "石头",
+    "wheel": "水轮",
+    "channel": "水槽",
+    "door": "门",
+    "ticket": "车票",
+    "seat": "座位",
+    "sign": "牌子",
+    "train": "火车",
+    "suitcase": "行李箱",
+    "label": "标签",
+    "number": "号码",
+    "guard": "工作人员",
+    "form": "表格",
+    "map": "地图",
+    "rope": "绳子",
+    "hook": "钩子",
+    "bridge": "桥",
+    "tower": "塔",
+    "post": "柱子",
+    "bell": "钟",
+    "sound": "声音",
+    "torch": "火把",
+    "rock": "岩石",
+    "cave": "洞穴",
+    "mirror": "镜子",
+    "pool": "池塘",
+    "light": "光",
+    "crystal": "水晶",
+    "beam": "光束",
+    "compass": "指南针",
+    "crate": "木箱",
+    "island": "岛",
+    "arrow": "箭头",
+    "route": "路线",
+    "lamp": "灯",
+    "switch": "开关",
+    "ships": "船只"
+  },
+  "commandForms": {
+    "take lantern": "拿 灯笼",
+    "open box": "打开 盒子",
+    "unlock chest": "解开 箱子 的 锁",
+    "take bucket": "拿 水桶",
+    "fill bucket": "装满 水桶",
+    "pour water": "倒 水",
+    "take ticket": "拿 车票",
+    "take suitcase": "拿 行李箱",
+    "give suitcase": "交出 行李箱",
+    "take rope": "拿 绳子",
+    "tie rope": "系 绳子",
+    "ring bell": "敲 钟",
+    "take torch": "拿 火把",
+    "take mirror": "拿 镜子",
+    "use mirror": "使用 镜子",
+    "take compass": "拿 指南针",
+    "read map": "看 地图",
+    "turn on lamp": "打开 灯",
+    "go north": "向 北 走",
+    "go south": "向 南 走",
+    "go east": "向 东 走",
+    "go west": "向 西 走",
+    "look around": "观察 四周",
+    "look": "观察",
+    "inventory": "物品"
+  },
   "phraseDE": [
     [
       "Ich habe einen Brief gefunden.",
@@ -21833,7 +22522,1280 @@
     "Ich gehe zur Schule.",
     "Das ist ein Buch."
   ],
-  "translations": {},
+  "translations": {
+    "Speicherung nicht verfügbar – Fortschritt bleibt nur in dieser Sitzung.": {
+      "en": "Storage unavailable – progress lasts only for this session.",
+      "zh": "Speicherung nicht verfügbar – Fortschritt bleibt nur in dieser Sitzung."
+    },
+    "Speicherung nicht verfügbar.": {
+      "en": "Storage unavailable.",
+      "zh": "Speicherung nicht verfügbar."
+    },
+    "Flüsterwald": {
+      "en": "Whispering Woods",
+      "zh": "Flüsterwald"
+    },
+    "Tierlichtung": {
+      "en": "Animal Glade",
+      "zh": "Tierlichtung"
+    },
+    "Fietes Dorf": {
+      "en": "Fiete’s Village",
+      "zh": "Fietes Dorf"
+    },
+    "Marktplatz": {
+      "en": "Market Square",
+      "zh": "Marktplatz"
+    },
+    "Grammatikburg": {
+      "en": "Grammar Castle",
+      "zh": "Grammatikburg"
+    },
+    "Reisehafen": {
+      "en": "Travel Harbour",
+      "zh": "Reisehafen"
+    },
+    "Zauberwald": {
+      "en": "Enchanted Forest",
+      "zh": "Zauberwald"
+    },
+    "Fietes Welt": {
+      "en": "Fiete’s World",
+      "zh": "Fietes Welt"
+    },
+    "Wähle einen Ort auf der Karte.": {
+      "en": "Choose a place on the map.",
+      "zh": "Wähle einen Ort auf der Karte."
+    },
+    "Blätter": {
+      "en": "Leaves",
+      "zh": "Blätter"
+    },
+    "Gefestigt": {
+      "en": "Mastered",
+      "zh": "Gefestigt"
+    },
+    "Fällig": {
+      "en": "Due",
+      "zh": "Fällig"
+    },
+    "Dunklere Bäume zeigen gefestigte Wörter. Goldene Orte hast du bereits erfolgreich besucht.": {
+      "en": "Darker trees show mastered words. Golden places are places you have successfully visited.",
+      "zh": "Dunklere Bäume zeigen gefestigte Wörter. Goldene Orte hast du bereits erfolgreich besucht."
+    },
+    "Abenteuer fortsetzen": {
+      "en": "Continue adventure",
+      "zh": "Abenteuer fortsetzen"
+    },
+    "Fällige Wörter": {
+      "en": "Words due",
+      "zh": "Fällige Wörter"
+    },
+    "Alle Themen dieses Ortes": {
+      "en": "All topics in this area",
+      "zh": "Alle Themen dieses Ortes"
+    },
+    "Alle Themen": {
+      "en": "All topics",
+      "zh": "Alle Themen"
+    },
+    "Waldkarte": {
+      "en": "Forest map",
+      "zh": "Waldkarte"
+    },
+    "Wörter warten auf dich.": {
+      "en": "words are waiting for you.",
+      "zh": "Wörter warten auf dich."
+    },
+    "Thema": {
+      "en": "Topic",
+      "zh": "Thema"
+    },
+    "Tourlänge": {
+      "en": "Tour length",
+      "zh": "Tourlänge"
+    },
+    "Wähle dein Spiel": {
+      "en": "Choose your game",
+      "zh": "Wähle dein Spiel"
+    },
+    "Übersetzen": {
+      "en": "Translate",
+      "zh": "翻译"
+    },
+    "Schreiben": {
+      "en": "Writing",
+      "zh": "Schreiben"
+    },
+    "Deutsch → Fremdsprache": {
+      "en": "German → learning language",
+      "zh": "Deutsch → Fremdsprache"
+    },
+    "Memory": {
+      "en": "Memory",
+      "zh": "配对游戏"
+    },
+    "Bildquiz": {
+      "en": "Picture quiz",
+      "zh": "Bildquiz"
+    },
+    "Satzpuzzle": {
+      "en": "Sentence puzzle",
+      "zh": "句子拼图"
+    },
+    "Lückentext": {
+      "en": "Fill in the blanks",
+      "zh": "Lückentext"
+    },
+    "Grammatik": {
+      "en": "Grammar",
+      "zh": "语法"
+    },
+    "Bildquiz und Satzpuzzle verwenden passende Inhalte aus der gesamten Sprache, wenn das gewählte Thema nicht genügend bietet.": {
+      "en": "Picture quizzes and sentence puzzles use other topics when needed.",
+      "zh": "Bildquiz und Satzpuzzle verwenden passende Inhalte aus der gesamten Sprache, wenn das gewählte Thema nicht genügend bietet."
+    },
+    "Alles frisch!": {
+      "en": "All fresh!",
+      "zh": "Alles frisch!"
+    },
+    "Es sind noch keine gelernten Wörter fällig.": {
+      "en": "No learned words are due yet.",
+      "zh": "Es sind noch keine gelernten Wörter fällig."
+    },
+    "Zur Karte": {
+      "en": "Back to map",
+      "zh": "Zur Karte"
+    },
+    "Baue den vollständigen Satz": {
+      "en": "Build the complete sentence",
+      "zh": "Baue den vollständigen Satz"
+    },
+    "Hinweis:": {
+      "en": "Hint:",
+      "zh": "Hinweis:"
+    },
+    "fehlendes Wort:": {
+      "en": "missing word:",
+      "zh": "fehlendes Wort:"
+    },
+    "Aufgabe": {
+      "en": "Task",
+      "zh": "任务"
+    },
+    "Welches Bild passt?": {
+      "en": "Which picture matches?",
+      "zh": "Welches Bild passt?"
+    },
+    "Übersetze in die Fremdsprache": {
+      "en": "Translate into your learning language",
+      "zh": "Übersetze in die Fremdsprache"
+    },
+    "Was bedeutet das?": {
+      "en": "What does this mean?",
+      "zh": "Was bedeutet das?"
+    },
+    "Finde die richtige Lösung": {
+      "en": "Find the correct answer",
+      "zh": "Finde die richtige Lösung"
+    },
+    "Weiter →": {
+      "en": "Next →",
+      "zh": "Weiter →"
+    },
+    "Deine Antwort": {
+      "en": "Your answer",
+      "zh": "你的答案"
+    },
+    "Prüfen": {
+      "en": "Check",
+      "zh": "检查"
+    },
+    "Tippe die Wörter in der richtigen Reihenfolge an.": {
+      "en": "Tap the words in the correct order.",
+      "zh": "Tippe die Wörter in der richtigen Reihenfolge an."
+    },
+    "Neu ordnen": {
+      "en": "Rearrange",
+      "zh": "Neu ordnen"
+    },
+    "Ein Blatt für dich!": {
+      "en": "A leaf for you!",
+      "zh": "Ein Blatt für dich!"
+    },
+    "Die Lösung:": {
+      "en": "The answer:",
+      "zh": "Die Lösung:"
+    },
+    "Tour geschafft!": {
+      "en": "Tour complete!",
+      "zh": "Tour geschafft!"
+    },
+    "Die kniffligen Aufgaben warten auf eine Wiederholung.": {
+      "en": "Tricky tasks are waiting for another try.",
+      "zh": "Die kniffligen Aufgaben warten auf eine Wiederholung."
+    },
+    "Fantastisch!": {
+      "en": "Fantastic!",
+      "zh": "Fantastisch!"
+    },
+    "Zur Waldkarte": {
+      "en": "Back to forest map",
+      "zh": "Zur Waldkarte"
+    },
+    "Fehler erneut üben": {
+      "en": "Practise mistakes again",
+      "zh": "Fehler erneut üben"
+    },
+    "Neue Tour": {
+      "en": "New round",
+      "zh": "Neue Tour"
+    },
+    "Fietes Memory": {
+      "en": "Fiete’s Memory",
+      "zh": "Fietes Memory"
+    },
+    "Finde die passenden Übersetzungen.": {
+      "en": "Find the matching translations.",
+      "zh": "Finde die passenden Übersetzungen."
+    },
+    "Paare": {
+      "en": "Pairs",
+      "zh": "Paare"
+    },
+    "Versuche": {
+      "en": "Attempts",
+      "zh": "Versuche"
+    },
+    "Verdeckte Karte": {
+      "en": "Hidden card",
+      "zh": "Verdeckte Karte"
+    },
+    "Alle Paare gefunden!": {
+      "en": "All pairs found!",
+      "zh": "全部配对成功！"
+    },
+    "Die verschwundene goldene Eichel": {
+      "en": "The missing golden acorn",
+      "zh": "Die verschwundene goldene Eichel"
+    },
+    "Fiete findet eine geheimnisvolle Karte. Eine Eule bewacht den ersten Weg. Sie möchte wissen, wie Fiete heißt.": {
+      "en": "Fiete finds a mysterious map. An owl guards the first path. She wants to know Fiete’s name.",
+      "zh": "Fiete findet eine geheimnisvolle Karte. Eine Eule bewacht den ersten Weg. Sie möchte wissen, wie Fiete heißt."
+    },
+    "Das Geheimnis der Bäckerei": {
+      "en": "The bakery secret",
+      "zh": "Das Geheimnis der Bäckerei"
+    },
+    "Im Dorf knurrt Fietes Magen. Die Bäckerin kennt den nächsten Hinweis. Bitte sie um Brot.": {
+      "en": "In the village, Fiete’s stomach rumbles. The baker knows the next clue. Ask her for bread.",
+      "zh": "Im Dorf knurrt Fietes Magen. Die Bäckerin kennt den nächsten Hinweis. Bitte sie um Brot."
+    },
+    "Die Brücke der Rätsel": {
+      "en": "The bridge of riddles",
+      "zh": "Die Brücke der Rätsel"
+    },
+    "Ein Frosch bewacht die Brücke. Fiete muss nach dem Weg fragen, um zum Schloss zu gelangen.": {
+      "en": "A frog guards the bridge. Fiete must ask for directions to the castle.",
+      "zh": "Ein Frosch bewacht die Brücke. Fiete muss nach dem Weg fragen, um zum Schloss zu gelangen."
+    },
+    "Der Schatz im Mondwald": {
+      "en": "The treasure in the Moon Forest",
+      "zh": "Der Schatz im Mondwald"
+    },
+    "Hinter der Brücke findet Fiete die goldene Eichel. Die Eule hat ihm geholfen. Bedanke dich bei ihr!": {
+      "en": "Beyond the bridge, Fiete finds the golden acorn. The owl helped him. Thank her!",
+      "zh": "Hinter der Brücke findet Fiete die goldene Eichel. Die Eule hat ihm geholfen. Bedanke dich bei ihr!"
+    },
+    "Die goldene Eichel": {
+      "en": "The golden acorn",
+      "zh": "Die goldene Eichel"
+    },
+    "Fiete hat den Schatz gefunden! Du hast alle vier Kapitel gemeistert.": {
+      "en": "Fiete found the treasure! You completed all four chapters.",
+      "zh": "Fiete hat den Schatz gefunden! Du hast alle vier Kapitel gemeistert."
+    },
+    "Geschichte erneut erleben": {
+      "en": "Replay story",
+      "zh": "Geschichte erneut erleben"
+    },
+    "Kapitel": {
+      "en": "Chapter",
+      "zh": "Kapitel"
+    },
+    "Was sagt Fiete?": {
+      "en": "What does Fiete say?",
+      "zh": "Was sagt Fiete?"
+    },
+    "Weiter zum nächsten Kapitel →": {
+      "en": "Next chapter →",
+      "zh": "Weiter zum nächsten Kapitel →"
+    },
+    "Schätze:": {
+      "en": "Treasures:",
+      "zh": "Schätze:"
+    },
+    "Noch keine": {
+      "en": "None yet",
+      "zh": "Noch keine"
+    },
+    "Richtig! Du erhältst": {
+      "en": "Correct! You receive",
+      "zh": "Richtig! Du erhältst"
+    },
+    "und drei Blätter.": {
+      "en": "and three leaves.",
+      "zh": "und drei Blätter."
+    },
+    "Fiete überlegt noch einmal. Versuche eine andere Antwort.": {
+      "en": "Fiete thinks again. Try another answer.",
+      "zh": "Fiete überlegt noch einmal. Versuche eine andere Antwort."
+    },
+    "Sprachen 🌍": {
+      "en": "Languages 🌍",
+      "zh": "Sprachen 🌍"
+    },
+    "Fietes Sprachabenteuer · Offline · Dein Wissen lässt den Wald wachsen.": {
+      "en": "Fiete’s language adventure · Offline · Your knowledge grows the forest.",
+      "zh": "Fietes Sprachabenteuer · Offline · Dein Wissen lässt den Wald wachsen."
+    },
+    "Arbeit und Beruf": {
+      "en": "Work and jobs",
+      "zh": "Arbeit und Beruf"
+    },
+    "Besitz": {
+      "en": "Possession",
+      "zh": "Besitz"
+    },
+    "Charakter": {
+      "en": "Personality",
+      "zh": "Charakter"
+    },
+    "Eigenschaften": {
+      "en": "Adjectives",
+      "zh": "Eigenschaften"
+    },
+    "Einkaufen": {
+      "en": "Shopping",
+      "zh": "Einkaufen"
+    },
+    "Essen Gruppen": {
+      "en": "Food groups",
+      "zh": "Essen Gruppen"
+    },
+    "Essen und Trinken": {
+      "en": "Food and drink",
+      "zh": "Essen und Trinken"
+    },
+    "Familie und Freunde": {
+      "en": "Family and friends",
+      "zh": "Familie und Freunde"
+    },
+    "Farben": {
+      "en": "Colours",
+      "zh": "Farben"
+    },
+    "Fragewörter": {
+      "en": "Question words",
+      "zh": "Fragewörter"
+    },
+    "Freunde": {
+      "en": "Friends",
+      "zh": "Freunde"
+    },
+    "Gefühle": {
+      "en": "Feelings",
+      "zh": "Gefühle"
+    },
+    "Gemeinsam leben": {
+      "en": "Living together",
+      "zh": "Gemeinsam leben"
+    },
+    "Gesellschaft": {
+      "en": "Society",
+      "zh": "Gesellschaft"
+    },
+    "Gesundheit": {
+      "en": "Health",
+      "zh": "Gesundheit"
+    },
+    "Grüße und Wörter": {
+      "en": "Greetings and words",
+      "zh": "Grüße und Wörter"
+    },
+    "Haushalt": {
+      "en": "Household",
+      "zh": "Haushalt"
+    },
+    "Herbst und Natur": {
+      "en": "Autumn and nature",
+      "zh": "Herbst und Natur"
+    },
+    "Hobbys": {
+      "en": "Hobbies",
+      "zh": "Hobbys"
+    },
+    "Jahreszeiten und Wetter": {
+      "en": "Seasons and weather",
+      "zh": "Jahreszeiten und Wetter"
+    },
+    "Kleidung": {
+      "en": "Clothing",
+      "zh": "Kleidung"
+    },
+    "Kleine Wörter": {
+      "en": "Small words",
+      "zh": "Kleine Wörter"
+    },
+    "Kommunikation": {
+      "en": "Communication",
+      "zh": "Kommunikation"
+    },
+    "Körper": {
+      "en": "Body",
+      "zh": "Körper"
+    },
+    "Länder": {
+      "en": "Countries",
+      "zh": "Länder"
+    },
+    "Mengen": {
+      "en": "Quantities",
+      "zh": "Mengen"
+    },
+    "Monate": {
+      "en": "Months",
+      "zh": "Monate"
+    },
+    "Natur": {
+      "en": "Nature",
+      "zh": "Natur"
+    },
+    "Ortsangaben": {
+      "en": "Locations",
+      "zh": "Ortsangaben"
+    },
+    "Reisen": {
+      "en": "Travel",
+      "zh": "Reisen"
+    },
+    "Richtungen": {
+      "en": "Directions",
+      "zh": "Richtungen"
+    },
+    "Schule": {
+      "en": "School",
+      "zh": "Schule"
+    },
+    "Sich vorstellen": {
+      "en": "Introductions",
+      "zh": "Sich vorstellen"
+    },
+    "Sport": {
+      "en": "Sports",
+      "zh": "Sport"
+    },
+    "Sprache lernen": {
+      "en": "Learning languages",
+      "zh": "Sprache lernen"
+    },
+    "Stadt": {
+      "en": "City",
+      "zh": "Stadt"
+    },
+    "Tagesablauf": {
+      "en": "Daily routine",
+      "zh": "Tagesablauf"
+    },
+    "Technik": {
+      "en": "Technology",
+      "zh": "Technik"
+    },
+    "Tiere": {
+      "en": "Animals",
+      "zh": "Tiere"
+    },
+    "Tierpflege": {
+      "en": "Animal care",
+      "zh": "Tierpflege"
+    },
+    "Uhrzeit": {
+      "en": "Time of day",
+      "zh": "Uhrzeit"
+    },
+    "Verben (-er)": {
+      "en": "Verbs (-er)",
+      "zh": "Verben (-er)"
+    },
+    "Verben (Präsens)": {
+      "en": "Verbs (present)",
+      "zh": "Verben (Präsens)"
+    },
+    "Verben (regelmäßig)": {
+      "en": "Regular verbs",
+      "zh": "Verben (regelmäßig)"
+    },
+    "Verben (unregelmäßig)": {
+      "en": "Irregular verbs",
+      "zh": "Verben (unregelmäßig)"
+    },
+    "Verkehr": {
+      "en": "Transport",
+      "zh": "Verkehr"
+    },
+    "Wochentage": {
+      "en": "Days of the week",
+      "zh": "Wochentage"
+    },
+    "Zahlen bis 100": {
+      "en": "Numbers to 100",
+      "zh": "Zahlen bis 100"
+    },
+    "Zahlen von 1 bis 20": {
+      "en": "Numbers 1 to 20",
+      "zh": "Zahlen von 1 bis 20"
+    },
+    "Zeit": {
+      "en": "Time",
+      "zh": "Zeit"
+    },
+    "Zuhause": {
+      "en": "Home",
+      "zh": "家"
+    },
+    "Natur 2": {
+      "en": "Nature 2",
+      "zh": "Natur 2"
+    },
+    "Eigenschaften 2": {
+      "en": "Adjectives 2",
+      "zh": "Eigenschaften 2"
+    },
+    "Gefühle 2": {
+      "en": "Feelings 2",
+      "zh": "Gefühle 2"
+    },
+    "richtig": {
+      "en": "correct",
+      "zh": "richtig"
+    },
+    "Menüsprache": {
+      "en": "Menu language",
+      "zh": "Menüsprache"
+    },
+    "Lernsprache": {
+      "en": "Learning language",
+      "zh": "Lernsprache"
+    },
+    "Automatisch (Lernsprache)": {
+      "en": "Automatic (learning language)",
+      "zh": "Automatisch (Lernsprache)"
+    },
+    "Dein Sprachabenteuer": {
+      "en": "Your language adventure",
+      "zh": "Dein Sprachabenteuer"
+    },
+    "Willkommen im Vokabelwald!": {
+      "en": "Welcome to Wordwood!",
+      "zh": "Willkommen im Vokabelwald!"
+    },
+    "Entdecke neue Welten mit Fuchs Fiete.": {
+      "en": "Explore new worlds with Fiete the fox.",
+      "zh": "Entdecke neue Welten mit Fuchs Fiete."
+    },
+    "Wähle deine Sprache": {
+      "en": "Choose your language",
+      "zh": "Wähle deine Sprache"
+    },
+    "Lerneinträge": {
+      "en": "Learning entries",
+      "zh": "Lerneinträge"
+    },
+    "Üben": {
+      "en": "Practice",
+      "zh": "Üben"
+    },
+    "Abenteuer": {
+      "en": "Adventures",
+      "zh": "Abenteuer"
+    },
+    "Tagebuch": {
+      "en": "Journal",
+      "zh": "日记"
+    },
+    "Einstellungen": {
+      "en": "Settings",
+      "zh": "设置"
+    },
+    "Sprachen": {
+      "en": "Languages",
+      "zh": "Sprachen"
+    },
+    "Heute im Wald": {
+      "en": "Today in the forest",
+      "zh": "Heute im Wald"
+    },
+    "Gehe auf Schatzsuche und löse Rätsel in deiner Lernsprache.": {
+      "en": "Go treasure hunting and solve riddles in your learning language.",
+      "zh": "Gehe auf Schatzsuche und löse Rätsel in deiner Lernsprache."
+    },
+    "Zum Abenteuerbuch": {
+      "en": "Open adventure book",
+      "zh": "Zum Abenteuerbuch"
+    },
+    "Training starten": {
+      "en": "Start practice",
+      "zh": "Training starten"
+    },
+    "Wörter wiederholen": {
+      "en": "Review words",
+      "zh": "Wörter wiederholen"
+    },
+    "Offene Wiederholungen trainieren.": {
+      "en": "Practise words due for review.",
+      "zh": "Offene Wiederholungen trainieren."
+    },
+    "Wähle zuerst ein Gebiet oder übe alle Themen gemischt.": {
+      "en": "Choose an area first or practise all topics together.",
+      "zh": "Wähle zuerst ein Gebiet oder übe alle Themen gemischt."
+    },
+    "Zahlen, Farben und Begrüßungen": {
+      "en": "Numbers, colours and greetings",
+      "zh": "Zahlen, Farben und Begrüßungen"
+    },
+    "Tiere, Pflanzen und Wetter": {
+      "en": "Animals, plants and weather",
+      "zh": "Tiere, Pflanzen und Wetter"
+    },
+    "Familie, Freunde und Zuhause": {
+      "en": "Family, friends and home",
+      "zh": "Familie, Freunde und Zuhause"
+    },
+    "Essen, Einkaufen und Kleidung": {
+      "en": "Food, shopping and clothes",
+      "zh": "Essen, Einkaufen und Kleidung"
+    },
+    "Verben, Wortformen und Satzbau": {
+      "en": "Verbs, word forms and sentence structure",
+      "zh": "Verben, Wortformen und Satzbau"
+    },
+    "Reisen, Uhrzeit und Orientierung": {
+      "en": "Travel, time and directions",
+      "zh": "Reisen, Uhrzeit und Orientierung"
+    },
+    "Alle Themen und schwierige Wörter": {
+      "en": "All topics and difficult words",
+      "zh": "Alle Themen und schwierige Wörter"
+    },
+    "Lernspiele": {
+      "en": "Learning games",
+      "zh": "Lernspiele"
+    },
+    "Übersetzung erkennen": {
+      "en": "Recognise translations",
+      "zh": "Übersetzung erkennen"
+    },
+    "Wähle die deutsche Bedeutung aus.": {
+      "en": "Choose the German meaning.",
+      "zh": "Wähle die deutsche Bedeutung aus."
+    },
+    "Selbst schreiben": {
+      "en": "Write it yourself",
+      "zh": "Selbst schreiben"
+    },
+    "Tippe die Übersetzung in der Lernsprache.": {
+      "en": "Type the translation in your learning language.",
+      "zh": "Tippe die Übersetzung in der Lernsprache."
+    },
+    "Rückwärts übersetzen": {
+      "en": "Translate in reverse",
+      "zh": "Rückwärts übersetzen"
+    },
+    "Wähle die Übersetzung eines deutschen Wortes.": {
+      "en": "Choose the translation of a German word.",
+      "zh": "Wähle die Übersetzung eines deutschen Wortes."
+    },
+    "Finde sechs passende Wortpaare.": {
+      "en": "Find six matching word pairs.",
+      "zh": "Finde sechs passende Wortpaare."
+    },
+    "Ordne dem Wort ein Bild zu.": {
+      "en": "Match the word to a picture.",
+      "zh": "Ordne dem Wort ein Bild zu."
+    },
+    "Baue einen Satz aus gemischten Wörtern.": {
+      "en": "Build a sentence from shuffled words.",
+      "zh": "Baue einen Satz aus gemischten Wörtern."
+    },
+    "Setze das fehlende Wort ein.": {
+      "en": "Insert the missing word.",
+      "zh": "Setze das fehlende Wort ein."
+    },
+    "Übe Regeln und richtige Wortformen.": {
+      "en": "Practise rules and correct word forms.",
+      "zh": "Übe Regeln und richtige Wortformen."
+    },
+    "Leicht": {
+      "en": "Easy",
+      "zh": "Leicht"
+    },
+    "Mittel": {
+      "en": "Medium",
+      "zh": "Mittel"
+    },
+    "Anspruchsvoll": {
+      "en": "Challenging",
+      "zh": "Anspruchsvoll"
+    },
+    "Dein Abenteuerbuch": {
+      "en": "Your adventure book",
+      "zh": "Dein Abenteuerbuch"
+    },
+    "Die Chroniken des Mondwaldes": {
+      "en": "The Moonwood Chronicles",
+      "zh": "Die Chroniken des Mondwaldes"
+    },
+    "Drei Missionen, zwölf Kapitel, ein großes Geheimnis.": {
+      "en": "Three missions, twelve chapters, one great mystery.",
+      "zh": "Drei Missionen, zwölf Kapitel, ein großes Geheimnis."
+    },
+    "Prolog": {
+      "en": "Prologue",
+      "zh": "Prolog"
+    },
+    "Das ursprüngliche Eichel-Abenteuer.": {
+      "en": "The original acorn adventure.",
+      "zh": "Das ursprüngliche Eichel-Abenteuer."
+    },
+    "Beginnen": {
+      "en": "Begin",
+      "zh": "Beginnen"
+    },
+    "Fortsetzen": {
+      "en": "Continue",
+      "zh": "继续"
+    },
+    "Abgeschlossen": {
+      "en": "Completed",
+      "zh": "Abgeschlossen"
+    },
+    "Vorherige Mission abschließen": {
+      "en": "Complete the previous mission",
+      "zh": "Vorherige Mission abschließen"
+    },
+    "Mission": {
+      "en": "Mission",
+      "zh": "Mission"
+    },
+    "Übersetzung der Frage": {
+      "en": "Translation of the question",
+      "zh": "Übersetzung der Frage"
+    },
+    "Deutsche Hilfe": {
+      "en": "German help",
+      "zh": "Deutsche Hilfe"
+    },
+    "Lies die Szene und wähle, was Fiete sagen soll.": {
+      "en": "Read the scene and choose what Fiete should say.",
+      "zh": "Lies die Szene und wähle, was Fiete sagen soll."
+    },
+    "Gut gemacht! Ein neuer Fund für dein Tagebuch.": {
+      "en": "Well done! A new discovery for your journal.",
+      "zh": "Gut gemacht! Ein neuer Fund für dein Tagebuch."
+    },
+    "Noch nicht ganz. Lies den Hinweis und versuche es erneut.": {
+      "en": "Not quite. Read the clue and try again.",
+      "zh": "Noch nicht ganz. Lies den Hinweis und versuche es erneut."
+    },
+    "Mission geschafft!": {
+      "en": "Mission complete!",
+      "zh": "Mission geschafft!"
+    },
+    "Zur nächsten Mission": {
+      "en": "Next mission",
+      "zh": "Zur nächsten Mission"
+    },
+    "Zum Abenteuerbuch zurück": {
+      "en": "Back to the adventure book",
+      "zh": "Zum Abenteuerbuch zurück"
+    },
+    "Das Geheimnis ist gelöst!": {
+      "en": "The mystery is solved!",
+      "zh": "Das Geheimnis ist gelöst!"
+    },
+    "Fiete hat den Wald gerettet. Alle Wörter sind wieder frei.": {
+      "en": "Fiete has saved the forest. All the words are free again.",
+      "zh": "Fiete hat den Wald gerettet. Alle Wörter sind wieder frei."
+    },
+    "Deine Fundstücke": {
+      "en": "Your discoveries",
+      "zh": "Deine Fundstücke"
+    },
+    "Noch keine Fundstücke. Starte ein Abenteuer!": {
+      "en": "No discoveries yet. Start an adventure!",
+      "zh": "Noch keine Fundstücke. Starte ein Abenteuer!"
+    },
+    "Lernfortschritt": {
+      "en": "Learning progress",
+      "zh": "学习进度"
+    },
+    "Gelernt": {
+      "en": "Practised",
+      "zh": "Gelernt"
+    },
+    "Richtige Antworten": {
+      "en": "Correct answers",
+      "zh": "Richtige Antworten"
+    },
+    "Erfolge": {
+      "en": "Achievements",
+      "zh": "Erfolge"
+    },
+    "Erste Schritte": {
+      "en": "First steps",
+      "zh": "Erste Schritte"
+    },
+    "Wortdetektiv": {
+      "en": "Word detective",
+      "zh": "Wortdetektiv"
+    },
+    "Waldhüter": {
+      "en": "Forest guardian",
+      "zh": "Waldhüter"
+    },
+    "Mondwald-Held": {
+      "en": "Moonwood hero",
+      "zh": "Mondwald-Held"
+    },
+    "Automatisch weiter": {
+      "en": "Auto advance",
+      "zh": "Automatisch weiter"
+    },
+    "Nach einer Antwort automatisch zur nächsten Aufgabe wechseln.": {
+      "en": "Move to the next task automatically after an answer.",
+      "zh": "Nach einer Antwort automatisch zur nächsten Aufgabe wechseln."
+    },
+    "Lesehilfe für Abenteuer": {
+      "en": "Adventure hints",
+      "zh": "Lesehilfe für Abenteuer"
+    },
+    "Deutsche Hinweise zu Dialogen einblenden.": {
+      "en": "Show German hints for dialogues.",
+      "zh": "Deutsche Hinweise zu Dialogen einblenden."
+    },
+    "Feuerwerk": {
+      "en": "Fireworks",
+      "zh": "Feuerwerk"
+    },
+    "Animationen bei Erfolgen anzeigen.": {
+      "en": "Show animations for achievements.",
+      "zh": "Animationen bei Erfolgen anzeigen."
+    },
+    "Fortschritt exportieren": {
+      "en": "Export progress",
+      "zh": "Fortschritt exportieren"
+    },
+    "Fortschritt importieren": {
+      "en": "Import progress",
+      "zh": "Fortschritt importieren"
+    },
+    "Import ersetzt den aktuellen Spielstand. Fortfahren?": {
+      "en": "Import replaces the current save. Continue?",
+      "zh": "Import ersetzt den aktuellen Spielstand. Fortfahren?"
+    },
+    "Spielstand importiert.": {
+      "en": "Progress imported.",
+      "zh": "Spielstand importiert."
+    },
+    "Ungültige Spielstanddatei.": {
+      "en": "Invalid save file.",
+      "zh": "Ungültige Spielstanddatei."
+    },
+    "Zurück": {
+      "en": "Back",
+      "zh": "返回"
+    },
+    "Einstellungen gespeichert.": {
+      "en": "Settings saved.",
+      "zh": "Einstellungen gespeichert."
+    },
+    "Wortschatzumfang": {
+      "en": "Vocabulary range",
+      "zh": "Wortschatzumfang"
+    },
+    "Grundwortschatz": {
+      "en": "Core vocabulary",
+      "zh": "Grundwortschatz"
+    },
+    "Alle Lerneinträge": {
+      "en": "All learning entries",
+      "zh": "Alle Lerneinträge"
+    },
+    "Finde bis zu sechs passende Wortpaare.": {
+      "en": "Find up to six matching word pairs.",
+      "zh": "Finde bis zu sechs passende Wortpaare."
+    },
+    "Deutsch": {
+      "en": "German",
+      "zh": "Deutsch"
+    },
+    "Verben – Alltag und Zeit 1": {
+      "en": "Verbs – everyday life and time 1",
+      "zh": "Verben – Alltag und Zeit 1"
+    },
+    "Verben – Freizeit und Zeit 1": {
+      "en": "Verbs – leisure and time 1",
+      "zh": "Verben – Freizeit und Zeit 1"
+    },
+    "Verben – Gewohnheiten 1": {
+      "en": "Verbs – habits 1",
+      "zh": "Verben – Gewohnheiten 1"
+    },
+    "Verben – Alltag und Zeit 2": {
+      "en": "Verbs – everyday life and time 2",
+      "zh": "Verben – Alltag und Zeit 2"
+    },
+    "Verben – Freizeit und Zeit 2": {
+      "en": "Verbs – leisure and time 2",
+      "zh": "Verben – Freizeit und Zeit 2"
+    },
+    "Verben – Gewohnheiten 2": {
+      "en": "Verbs – habits 2",
+      "zh": "Verben – Gewohnheiten 2"
+    },
+    "Verben – Alltag und Zeit 3": {
+      "en": "Verbs – everyday life and time 3",
+      "zh": "Verben – Alltag und Zeit 3"
+    },
+    "Verben – Freizeit und Zeit 3": {
+      "en": "Verbs – leisure and time 3",
+      "zh": "Verben – Freizeit und Zeit 3"
+    },
+    "Verben – Gewohnheiten 3": {
+      "en": "Verbs – habits 3",
+      "zh": "Verben – Gewohnheiten 3"
+    },
+    "Verben – Alltag und Zeit 4": {
+      "en": "Verbs – everyday life and time 4",
+      "zh": "Verben – Alltag und Zeit 4"
+    },
+    "Verben – Freizeit und Zeit 4": {
+      "en": "Verbs – leisure and time 4",
+      "zh": "Verben – Freizeit und Zeit 4"
+    },
+    "Verben – Gewohnheiten 4": {
+      "en": "Verbs – habits 4",
+      "zh": "Verben – Gewohnheiten 4"
+    },
+    "Verben – Alltag und Zeit 5": {
+      "en": "Verbs – everyday life and time 5",
+      "zh": "Verben – Alltag und Zeit 5"
+    },
+    "Verben – Freizeit und Zeit 5": {
+      "en": "Verbs – leisure and time 5",
+      "zh": "Verben – Freizeit und Zeit 5"
+    },
+    "Verben – Gewohnheiten 5": {
+      "en": "Verbs – habits 5",
+      "zh": "Verben – Gewohnheiten 5"
+    },
+    "Verben – Alltag und Zeit 6": {
+      "en": "Verbs – everyday life and time 6",
+      "zh": "Verben – Alltag und Zeit 6"
+    },
+    "Verben – Freizeit und Zeit 6": {
+      "en": "Verbs – leisure and time 6",
+      "zh": "Verben – Freizeit und Zeit 6"
+    },
+    "Verben – Gewohnheiten 6": {
+      "en": "Verbs – habits 6",
+      "zh": "Verben – Gewohnheiten 6"
+    },
+    "Verben – Alltag und Zeit 7": {
+      "en": "Verbs – everyday life and time 7",
+      "zh": "Verben – Alltag und Zeit 7"
+    },
+    "Verben – Freizeit und Zeit 7": {
+      "en": "Verbs – leisure and time 7",
+      "zh": "Verben – Freizeit und Zeit 7"
+    },
+    "Verben – Gewohnheiten 7": {
+      "en": "Verbs – habits 7",
+      "zh": "Verben – Gewohnheiten 7"
+    },
+    "Verben – Alltag und Zeit 8": {
+      "en": "Verbs – everyday life and time 8",
+      "zh": "Verben – Alltag und Zeit 8"
+    },
+    "Verben – Freizeit und Zeit 8": {
+      "en": "Verbs – leisure and time 8",
+      "zh": "Verben – Freizeit und Zeit 8"
+    },
+    "Verben – Gewohnheiten 8": {
+      "en": "Verbs – habits 8",
+      "zh": "Verben – Gewohnheiten 8"
+    },
+    "Verben – Alltag und Zeit 9": {
+      "en": "Verbs – everyday life and time 9",
+      "zh": "Verben – Alltag und Zeit 9"
+    },
+    "Verben – Freizeit und Zeit 9": {
+      "en": "Verbs – leisure and time 9",
+      "zh": "Verben – Freizeit und Zeit 9"
+    },
+    "Verben – Gewohnheiten 9": {
+      "en": "Verbs – habits 9",
+      "zh": "Verben – Gewohnheiten 9"
+    },
+    "Verben – Alltag und Zeit 10": {
+      "en": "Verbs – everyday life and time 10",
+      "zh": "Verben – Alltag und Zeit 10"
+    },
+    "Verben – Freizeit und Zeit 10": {
+      "en": "Verbs – leisure and time 10",
+      "zh": "Verben – Freizeit und Zeit 10"
+    },
+    "Verben – Gewohnheiten 10": {
+      "en": "Verbs – habits 10",
+      "zh": "Verben – Gewohnheiten 10"
+    },
+    "Verben – Alltag und Zeit 11": {
+      "en": "Verbs – everyday life and time 11",
+      "zh": "Verben – Alltag und Zeit 11"
+    },
+    "Verben – Freizeit und Zeit 11": {
+      "en": "Verbs – leisure and time 11",
+      "zh": "Verben – Freizeit und Zeit 11"
+    },
+    "Verben – Gewohnheiten 11": {
+      "en": "Verbs – habits 11",
+      "zh": "Verben – Gewohnheiten 11"
+    },
+    "Verben – Alltag und Zeit 12": {
+      "en": "Verbs – everyday life and time 12",
+      "zh": "Verben – Alltag und Zeit 12"
+    },
+    "Verben – Freizeit und Zeit 12": {
+      "en": "Verbs – leisure and time 12",
+      "zh": "Verben – Freizeit und Zeit 12"
+    },
+    "Verben – Gewohnheiten 12": {
+      "en": "Verbs – habits 12",
+      "zh": "Verben – Gewohnheiten 12"
+    },
+    "Verben – Alltag und Zeit 13": {
+      "en": "Verbs – everyday life and time 13",
+      "zh": "Verben – Alltag und Zeit 13"
+    },
+    "Verben – Freizeit und Zeit 13": {
+      "en": "Verbs – leisure and time 13",
+      "zh": "Verben – Freizeit und Zeit 13"
+    },
+    "Verben – Gewohnheiten 13": {
+      "en": "Verbs – habits 13",
+      "zh": "Verben – Gewohnheiten 13"
+    },
+    "Verben – Alltag und Zeit 14": {
+      "en": "Verbs – everyday life and time 14",
+      "zh": "Verben – Alltag und Zeit 14"
+    },
+    "Verben – Freizeit und Zeit 14": {
+      "en": "Verbs – leisure and time 14",
+      "zh": "Verben – Freizeit und Zeit 14"
+    },
+    "Verben – Gewohnheiten 14": {
+      "en": "Verbs – habits 14",
+      "zh": "Verben – Gewohnheiten 14"
+    },
+    "Verben – Alltag und Zeit 15": {
+      "en": "Verbs – everyday life and time 15",
+      "zh": "Verben – Alltag und Zeit 15"
+    },
+    "Verben – Freizeit und Zeit 15": {
+      "en": "Verbs – leisure and time 15",
+      "zh": "Verben – Freizeit und Zeit 15"
+    },
+    "Verben – Gewohnheiten 15": {
+      "en": "Verbs – habits 15",
+      "zh": "Verben – Gewohnheiten 15"
+    },
+    "Verben – Alltag und Zeit 16": {
+      "en": "Verbs – everyday life and time 16",
+      "zh": "Verben – Alltag und Zeit 16"
+    },
+    "Verben – Freizeit und Zeit 16": {
+      "en": "Verbs – leisure and time 16",
+      "zh": "Verben – Freizeit und Zeit 16"
+    },
+    "Verben – Gewohnheiten 16": {
+      "en": "Verbs – habits 16",
+      "zh": "Verben – Gewohnheiten 16"
+    },
+    "Verben – Alltag und Zeit 17": {
+      "en": "Verbs – everyday life and time 17",
+      "zh": "Verben – Alltag und Zeit 17"
+    },
+    "Verben – Freizeit und Zeit 17": {
+      "en": "Verbs – leisure and time 17",
+      "zh": "Verben – Freizeit und Zeit 17"
+    },
+    "Verben – Gewohnheiten 17": {
+      "en": "Verbs – habits 17",
+      "zh": "Verben – Gewohnheiten 17"
+    },
+    "Verben – Alltag und Zeit 18": {
+      "en": "Verbs – everyday life and time 18",
+      "zh": "Verben – Alltag und Zeit 18"
+    },
+    "Verben – Freizeit und Zeit 18": {
+      "en": "Verbs – leisure and time 18",
+      "zh": "Verben – Freizeit und Zeit 18"
+    },
+    "Verben – Gewohnheiten 18": {
+      "en": "Verbs – habits 18",
+      "zh": "Verben – Gewohnheiten 18"
+    },
+    "Verben – Alltag und Zeit 19": {
+      "en": "Verbs – everyday life and time 19",
+      "zh": "Verben – Alltag und Zeit 19"
+    },
+    "Verben – Freizeit und Zeit 19": {
+      "en": "Verbs – leisure and time 19",
+      "zh": "Verben – Freizeit und Zeit 19"
+    },
+    "Verben – Gewohnheiten 19": {
+      "en": "Verbs – habits 19",
+      "zh": "Verben – Gewohnheiten 19"
+    },
+    "Verben – Alltag und Zeit 20": {
+      "en": "Verbs – everyday life and time 20",
+      "zh": "Verben – Alltag und Zeit 20"
+    },
+    "Verben – Freizeit und Zeit 20": {
+      "en": "Verbs – leisure and time 20",
+      "zh": "Verben – Freizeit und Zeit 20"
+    },
+    "Verben – Gewohnheiten 20": {
+      "en": "Verbs – habits 20",
+      "zh": "Verben – Gewohnheiten 20"
+    },
+    "Verben – Alltag und Zeit 21": {
+      "en": "Verbs – everyday life and time 21",
+      "zh": "Verben – Alltag und Zeit 21"
+    },
+    "Verben – Freizeit und Zeit 21": {
+      "en": "Verbs – leisure and time 21",
+      "zh": "Verben – Freizeit und Zeit 21"
+    },
+    "Verben – Gewohnheiten 21": {
+      "en": "Verbs – habits 21",
+      "zh": "Verben – Gewohnheiten 21"
+    },
+    "Verben – Alltag und Zeit 22": {
+      "en": "Verbs – everyday life and time 22",
+      "zh": "Verben – Alltag und Zeit 22"
+    },
+    "Verben – Freizeit und Zeit 22": {
+      "en": "Verbs – leisure and time 22",
+      "zh": "Verben – Freizeit und Zeit 22"
+    },
+    "Verben – Gewohnheiten 22": {
+      "en": "Verbs – habits 22",
+      "zh": "Verben – Gewohnheiten 22"
+    },
+    "Verben – Alltag und Zeit 23": {
+      "en": "Verbs – everyday life and time 23",
+      "zh": "Verben – Alltag und Zeit 23"
+    },
+    "Verben – Freizeit und Zeit 23": {
+      "en": "Verbs – leisure and time 23",
+      "zh": "Verben – Freizeit und Zeit 23"
+    },
+    "Verben – Gewohnheiten 23": {
+      "en": "Verbs – habits 23",
+      "zh": "Verben – Gewohnheiten 23"
+    },
+    "Verben – Alltag und Zeit 24": {
+      "en": "Verbs – everyday life and time 24",
+      "zh": "Verben – Alltag und Zeit 24"
+    },
+    "Verben – Freizeit und Zeit 24": {
+      "en": "Verbs – leisure and time 24",
+      "zh": "Verben – Freizeit und Zeit 24"
+    },
+    "Verben – Gewohnheiten 24": {
+      "en": "Verbs – habits 24",
+      "zh": "Verben – Gewohnheiten 24"
+    },
+    "Verben – Alltag und Zeit 25": {
+      "en": "Verbs – everyday life and time 25",
+      "zh": "Verben – Alltag und Zeit 25"
+    },
+    "Verben – Freizeit und Zeit 25": {
+      "en": "Verbs – leisure and time 25",
+      "zh": "Verben – Freizeit und Zeit 25"
+    },
+    "Verben – Gewohnheiten 25": {
+      "en": "Verbs – habits 25",
+      "zh": "Verben – Gewohnheiten 25"
+    },
+    "Verben – Alltag und Zeit 26": {
+      "en": "Verbs – everyday life and time 26",
+      "zh": "Verben – Alltag und Zeit 26"
+    },
+    "Verben – Freizeit und Zeit 26": {
+      "en": "Verbs – leisure and time 26",
+      "zh": "Verben – Freizeit und Zeit 26"
+    },
+    "Verben – Gewohnheiten 26": {
+      "en": "Verbs – habits 26",
+      "zh": "Verben – Gewohnheiten 26"
+    },
+    "Verben – Alltag und Zeit 27": {
+      "en": "Verbs – everyday life and time 27",
+      "zh": "Verben – Alltag und Zeit 27"
+    },
+    "Verben – Freizeit und Zeit 27": {
+      "en": "Verbs – leisure and time 27",
+      "zh": "Verben – Freizeit und Zeit 27"
+    },
+    "Verben – Gewohnheiten 27": {
+      "en": "Verbs – habits 27",
+      "zh": "Verben – Gewohnheiten 27"
+    },
+    "Verben – Alltag und Zeit 28": {
+      "en": "Verbs – everyday life and time 28",
+      "zh": "Verben – Alltag und Zeit 28"
+    },
+    "Verben – Freizeit und Zeit 28": {
+      "en": "Verbs – leisure and time 28",
+      "zh": "Verben – Freizeit und Zeit 28"
+    },
+    "Verben – Gewohnheiten 28": {
+      "en": "Verbs – habits 28",
+      "zh": "Verben – Gewohnheiten 28"
+    },
+    "Verben – Alltag und Zeit 29": {
+      "en": "Verbs – everyday life and time 29",
+      "zh": "Verben – Alltag und Zeit 29"
+    },
+    "Verben – Freizeit und Zeit 29": {
+      "en": "Verbs – leisure and time 29",
+      "zh": "Verben – Freizeit und Zeit 29"
+    },
+    "Verben – Gewohnheiten 29": {
+      "en": "Verbs – habits 29",
+      "zh": "Verben – Gewohnheiten 29"
+    },
+    "Erkunden": {
+      "en": "Explore",
+      "zh": "探索"
+    },
+    "Zurück zum Ort": {
+      "en": "Back to location",
+      "zh": "返回地点"
+    }
+  },
   "uiExtra": {
     "Continue": "继续",
     "Hint": "提示",
@@ -21863,7 +23825,94 @@
     "All pairs found!": "全部配对成功！",
     "Treasure found!": "找到宝藏！",
     "Script worlds – development preview": "文字世界·开发版",
-    "Fiete’s language adventure · Offline": "菲特的语言冒险 · 离线"
+    "Fiete’s language adventure · Offline": "菲特的语言冒险 · 离线",
+    "Back": "返回",
+    "Home": "家",
+    "Map": "地图",
+    "Explore": "探索",
+    "Journal": "日记",
+    "Inventory": "物品",
+    "Language course": "语言课程",
+    "Adventure difficulty": "冒险难度",
+    "Guided": "引导模式",
+    "Normal": "普通",
+    "Hard": "困难",
+    "Language puzzle": "语言谜题",
+    "Adventure action": "冒险行动",
+    "Build the English word for the picture.": "选择图片对应的中文词语。",
+    "Build the word for the picture.": "选择图片对应的词。",
+    "Build the complete sentence.": "完成句子。",
+    "Practice round": "练习",
+    "Grammar": "语法",
+    "Sentence puzzle": "句子拼图",
+    "Missing words": "缺失的词语",
+    "Memory": "配对游戏",
+    "How to play · Build an English command": "玩法 · 中文命令",
+    "Combine a verb and an object, or go in a direction. Examples: look around / go north. Use the tiles or type.": "组合词语。例：观察四周／向北走。也可以输入命令。",
+    "Adventure log": "冒险记录",
+    "Earlier": "最早",
+    "Latest": "最新",
+    "Type command": "输入命令",
+    "Exits": "出口",
+    "There is no passage in that direction.": "那个方向没有路。",
+    "Nothing happens. Try a verb with an object you can see, or explore another room.": "什么也没发生。试试操作眼前的物品，或者探索其他房间。",
+    "You have already done that.": "你已经做过了。",
+    "You carry: ": "你携带：",
+    "nothing": "没有物品",
+    "Empty": "空",
+    "rooms": "房间",
+    "Adventure history": "冒险记录",
+    "INTERACTIVE FICTION": "文字冒险",
+    "Mini adventure": "迷你冒险",
+    "Enter mini adventure": "进入迷你冒险",
+    "Mini adventure complete!": "迷你冒险完成！",
+    "Return to region & continue": "返回区域并继续",
+    "Return to region": "返回区域",
+    "Hide translation": "隐藏翻译",
+    "Fiete’s Treehouse": "菲特的树屋",
+    "Fiete’s treehouse": "菲特的树屋",
+    "Pippa’s Shop": "皮帕的商店",
+    "Alba’s Library": "阿尔巴的图书馆",
+    "Milo’s Workshop": "米洛的工坊",
+    "Animal Clearing": "动物空地",
+    "Enchanted Grove": "魔法小树林",
+    "Ticket Office": "售票处",
+    "Hall of Inscriptions": "铭文大厅",
+    "Living Forest": "生命森林",
+    "View map": "查看地图",
+    "Open letter & set out": "打开信并出发",
+    "Message for Fiete": "给菲特的消息",
+    "Your next adventure awaits.": "下一次冒险在等你。",
+    "Your friends are happy to see you again.": "朋友们很高兴见到你。",
+    "The forest is saved!": "森林得救了！",
+    "Treasure chest": "宝箱",
+    "Equipment": "装备",
+    "Compass": "指南针",
+    "Magnifier": "放大镜",
+    "A letter waits in your mailbox. Your map hangs on the wall. Your friends are waiting in the village.": "信箱里有信，地图挂在墙上。朋友们在村里等你。",
+    "Pippa has mixed up the labels on her goods. Help her sort them and earn a compass.": "皮帕弄乱了商品标签。帮助她整理并获得指南针。",
+    "Alba’s books are losing their words. Can you repair the sentences?": "阿尔巴的书正在丢失词语。你能修复句子吗？",
+    "Milo’s word machine has torn entire sentences apart. He promises a magnifier if you help.": "米洛的词语机器把句子弄散了。帮助他就能得到放大镜。",
+    "The animals need signs for their homes. The hedgehog has already hung three upside down!": "动物的家需要标牌。刺猬已经把三个挂反了！",
+    "A tree whispers words you have heard before. Help it remember.": "一棵树低声说着你听过的词。帮它记起来。",
+    "The ticket machine only understands English. Help the travellers find their way.": "售票机只懂中文。帮助旅行者找到方向。",
+    "The stone tablets are broken. Only complete English sentences will make them shine again.": "石碑碎了，只有完整的中文句子能让它重新发光。",
+    "Reset progress": "重置进度",
+    "Import vocabulary pack": "导入词汇包",
+    "Export pack template": "导出词汇包模板",
+    "Vocabulary pack": "词汇包",
+    "Language level": "语言级别",
+    "Mixed": "混合",
+    "Learning progress": "学习进度",
+    "Task": "任务",
+    "Places in this region": "本区域的地点",
+    "Helping friends": "帮助朋友",
+    "Back to location": "返回地点",
+    "Type a free command or answer": "输入命令或答案",
+    "Enter an English command…": "输入中文命令…",
+    "Write your answer in English…": "输入中文答案…",
+    "English…": "中文…",
+    "Wordwood": "词语森林"
   },
   "campaignText": {
     "post": {
@@ -24330,5 +26379,14 @@
         }
       }
     }
+  },
+  "commandAliases": {
+    "北": "north",
+    "南": "south",
+    "东": "east",
+    "西": "west",
+    "拿起灯笼": "take lantern",
+    "打开盒子": "open box",
+    "往北走": "go north"
   }
 }
