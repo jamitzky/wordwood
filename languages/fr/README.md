@@ -4,7 +4,7 @@
 
 ## Status und Umfang
 
-Freigegebene Wordwood-6.0-Kampagne: 2.080 Lerneinträge (einschließlich kombinierter Ausdrücke), 76 Satz-/Grammatikaufgaben, 44 Hauptorte, sechs Mini-Adventures und 14 Nebenaufträge. Deutsch als Stützsprache; Menüs in Deutsch oder Zielsprache. Die angegebenen Niveaus Pre-A1–B2 sind didaktische Vorschläge.
+Wordwood-6.0-Kampagne, übernommen in die 7.0-Entwicklungsversion: 2.080 Lerneinträge (einschließlich kombinierter Ausdrücke), 76 Satz-/Grammatikaufgaben, 44 Hauptorte, sechs Mini-Adventures und 14 Nebenaufträge. Deutsch als Stützsprache; Menüs in Deutsch oder Zielsprache. Die angegebenen Niveaus Pre-A1–B2 sind didaktische Vorschläge.
 
 ## Sprachspezifische Didaktik
 
