@@ -44,8 +44,500 @@
       "Feuerwerk!"
     ],
     "finish": "Teşekkürler!",
-    "grammar": [],
-    "gap": []
+    "grammar": [
+      {
+        "q": "Häuser",
+        "o": [
+          "evler",
+          "evlar",
+          "ev"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Bücher",
+        "o": [
+          "kitaplar",
+          "kitapler",
+          "kitap"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Das ist mein Haus.",
+        "o": [
+          "evim",
+          "evin",
+          "evi",
+          "evler"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich bin in der Schule.",
+        "o": [
+          "Okulda",
+          "Okuldan",
+          "Okula",
+          "Okulde"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich komme aus Ankara.",
+        "o": [
+          "Ankara'dan",
+          "Ankara'ya",
+          "Ankara'da"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich gehe nach Hause.",
+        "o": [
+          "Eve",
+          "Evde",
+          "Evden"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Kommst du?",
+        "o": [
+          "musun",
+          "muyum",
+          "muyuz"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich komme nicht.",
+        "o": [
+          "gelmiyorum",
+          "geliyorum",
+          "geliyorsun"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Das sind die Kinder.",
+        "o": [
+          "çocuklar",
+          "çocukler",
+          "çocuk"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich habe zwei Bücher.",
+        "o": [
+          "kitabım",
+          "kitabın",
+          "kitaplarım"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Wir sind gestern gegangen.",
+        "o": [
+          "gittik",
+          "gittim",
+          "gittiniz"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich werde morgen kommen.",
+        "o": [
+          "geleceğim",
+          "geldim",
+          "geliyorum"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Das ist dein Schlüssel.",
+        "o": [
+          "anahtarın",
+          "anahtarım",
+          "anahtarı"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Sie hat das Buch gelesen.",
+        "o": [
+          "okudu",
+          "okudum",
+          "okuyacak"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich warte auf dich.",
+        "o": [
+          "bekliyorum",
+          "bekliyorsun",
+          "bekliyor"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich trinke Tee mit meiner Mutter.",
+        "o": [
+          "içiyorum",
+          "içiyorsun",
+          "içiyor"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich habe vergessen anzurufen.",
+        "o": [
+          "unuttum",
+          "unutacağım",
+          "unutuyorsun"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Als ich ankam, regnete es.",
+        "o": [
+          "Vardığımda",
+          "Varmadan",
+          "Varana kadar"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich weiß, dass du kommst.",
+        "o": [
+          "Geleceğini",
+          "Gelirken",
+          "Geldiğimde"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Wenn ich Zeit hätte, würde ich kommen.",
+        "o": [
+          "olsaydı",
+          "olursa",
+          "olduğu"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Obwohl es schwierig war, haben wir es geschafft.",
+        "o": [
+          "rağmen",
+          "dolayı",
+          "kadar"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Die Entscheidung muss erklärt werden.",
+        "o": [
+          "açıklanmalıdır",
+          "açıklıyorduk",
+          "açıklamıştık"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Das ist ein Buch.",
+        "o": [
+          "kitap",
+          "kalem",
+          "masa"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Das Wasser ist kalt.",
+        "o": [
+          "soğuk",
+          "sıcak",
+          "büyük"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Ich bin Fiete.",
+        "o": [
+          "Fiete'yim",
+          "Fiete'sin",
+          "Fiete"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Die Tür ist offen.",
+        "o": [
+          "açık",
+          "kapalı",
+          "küçük"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Das ist eine Katze.",
+        "o": [
+          "kedi",
+          "köpek",
+          "kuş"
+        ],
+        "a": 0
+      }
+    ],
+    "gap": [
+      {
+        "s": "___",
+        "o": [
+          "evler",
+          "evlar",
+          "ev"
+        ],
+        "a": 0
+      },
+      {
+        "s": "___",
+        "o": [
+          "kitaplar",
+          "kitapler",
+          "kitap"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Bu benim ___.",
+        "o": [
+          "evim",
+          "evin",
+          "evi",
+          "evler"
+        ],
+        "a": 0
+      },
+      {
+        "s": "___ bulunuyorum.",
+        "o": [
+          "Okulda",
+          "Okuldan",
+          "Okula",
+          "Okulde"
+        ],
+        "a": 0
+      },
+      {
+        "s": "___ geliyorum.",
+        "o": [
+          "Ankara'dan",
+          "Ankara'ya",
+          "Ankara'da"
+        ],
+        "a": 0
+      },
+      {
+        "s": "___ gidiyorum.",
+        "o": [
+          "Eve",
+          "Evde",
+          "Evden"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Geliyor ___?",
+        "o": [
+          "musun",
+          "muyum",
+          "muyuz"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Ben ___.",
+        "o": [
+          "gelmiyorum",
+          "geliyorum",
+          "geliyorsun"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Bunlar ___.",
+        "o": [
+          "çocuklar",
+          "çocukler",
+          "çocuk"
+        ],
+        "a": 0
+      },
+      {
+        "s": "İki ___ var.",
+        "o": [
+          "kitabım",
+          "kitabın",
+          "kitaplarım"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Dün ___.",
+        "o": [
+          "gittik",
+          "gittim",
+          "gittiniz"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Yarın ___.",
+        "o": [
+          "geleceğim",
+          "geldim",
+          "geliyorum"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Bu senin ___.",
+        "o": [
+          "anahtarın",
+          "anahtarım",
+          "anahtarı"
+        ],
+        "a": 0
+      },
+      {
+        "s": "O kitabı ___.",
+        "o": [
+          "okudu",
+          "okudum",
+          "okuyacak"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Seni ___.",
+        "o": [
+          "bekliyorum",
+          "bekliyorsun",
+          "bekliyor"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Annemle çay ___.",
+        "o": [
+          "içiyorum",
+          "içiyorsun",
+          "içiyor"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Telefon etmeyi ___.",
+        "o": [
+          "unuttum",
+          "unutacağım",
+          "unutuyorsun"
+        ],
+        "a": 0
+      },
+      {
+        "s": "___ yağmur yağıyordu.",
+        "o": [
+          "Vardığımda",
+          "Varmadan",
+          "Varana kadar"
+        ],
+        "a": 0
+      },
+      {
+        "s": "___ biliyorum.",
+        "o": [
+          "Geleceğini",
+          "Gelirken",
+          "Geldiğimde"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Vaktim ___ gelirdim.",
+        "o": [
+          "olsaydı",
+          "olursa",
+          "olduğu"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Zor olmasına ___ başardık.",
+        "o": [
+          "rağmen",
+          "dolayı",
+          "kadar"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Karar ___.",
+        "o": [
+          "açıklanmalıdır",
+          "açıklıyorduk",
+          "açıklamıştık"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Bu bir ___.",
+        "o": [
+          "kitap",
+          "kalem",
+          "masa"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Su ___.",
+        "o": [
+          "soğuk",
+          "sıcak",
+          "büyük"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Ben ___.",
+        "o": [
+          "Fiete'yim",
+          "Fiete'sin",
+          "Fiete"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Kapı ___.",
+        "o": [
+          "açık",
+          "kapalı",
+          "küçük"
+        ],
+        "a": 0
+      },
+      {
+        "s": "Bu bir ___.",
+        "o": [
+          "kedi",
+          "köpek",
+          "kuş"
+        ],
+        "a": 0
+      }
+    ]
   },
   "core": {
     "id": "tr-de-core-60",
@@ -24122,8 +24614,8 @@
         "translation": "Als ich ankam, regnete es.",
         "answer": "Vardığımda",
         "distractors": [
-          "Varınca",
-          "Varmadan"
+          "Varmadan",
+          "Varana kadar"
         ]
       },
       {
@@ -24172,6 +24664,66 @@
         "distractors": [
           "açıklıyorduk",
           "açıklamıştık"
+        ]
+      },
+      {
+        "id": "tr-de-core-60:exercise:91",
+        "level": "Pre-A1",
+        "kind": "gap",
+        "prompt": "Bu bir ___.",
+        "translation": "Das ist ein Buch.",
+        "answer": "kitap",
+        "distractors": [
+          "kalem",
+          "masa"
+        ]
+      },
+      {
+        "id": "tr-de-core-60:exercise:92",
+        "level": "Pre-A1",
+        "kind": "gap",
+        "prompt": "Su ___.",
+        "translation": "Das Wasser ist kalt.",
+        "answer": "soğuk",
+        "distractors": [
+          "sıcak",
+          "büyük"
+        ]
+      },
+      {
+        "id": "tr-de-core-60:exercise:93",
+        "level": "Pre-A1",
+        "kind": "gap",
+        "prompt": "Ben ___.",
+        "translation": "Ich bin Fiete.",
+        "answer": "Fiete'yim",
+        "distractors": [
+          "Fiete'sin",
+          "Fiete"
+        ]
+      },
+      {
+        "id": "tr-de-core-60:exercise:94",
+        "level": "Pre-A1",
+        "kind": "gap",
+        "prompt": "Kapı ___.",
+        "translation": "Die Tür ist offen.",
+        "answer": "açık",
+        "distractors": [
+          "kapalı",
+          "küçük"
+        ]
+      },
+      {
+        "id": "tr-de-core-60:exercise:95",
+        "level": "Pre-A1",
+        "kind": "gap",
+        "prompt": "Bu bir ___.",
+        "translation": "Das ist eine Katze.",
+        "answer": "kedi",
+        "distractors": [
+          "köpek",
+          "kuş"
         ]
       }
     ]
@@ -24958,9 +25510,42 @@
     "Ich weiß, dass du kommst.",
     "Wenn ich Zeit hätte, würde ich kommen.",
     "Obwohl es schwierig war, haben wir es geschafft.",
-    "Die Entscheidung muss erklärt werden."
+    "Die Entscheidung muss erklärt werden.",
+    "Das ist ein Buch.",
+    "Das Wasser ist kalt.",
+    "Ich bin Fiete.",
+    "Die Tür ist offen.",
+    "Das ist eine Katze."
   ],
-  "schoolGrammar": [],
+  "schoolGrammar": [
+    "Häuser",
+    "Bücher",
+    "Das ist mein Haus.",
+    "Ich bin in der Schule.",
+    "Ich komme aus Ankara.",
+    "Ich gehe nach Hause.",
+    "Kommst du?",
+    "Ich komme nicht.",
+    "Das sind die Kinder.",
+    "Ich habe zwei Bücher.",
+    "Wir sind gestern gegangen.",
+    "Ich werde morgen kommen.",
+    "Das ist dein Schlüssel.",
+    "Sie hat das Buch gelesen.",
+    "Ich warte auf dich.",
+    "Ich trinke Tee mit meiner Mutter.",
+    "Ich habe vergessen anzurufen.",
+    "Als ich ankam, regnete es.",
+    "Ich weiß, dass du kommst.",
+    "Wenn ich Zeit hätte, würde ich kommen.",
+    "Obwohl es schwierig war, haben wir es geschafft.",
+    "Die Entscheidung muss erklärt werden.",
+    "Das ist ein Buch.",
+    "Das Wasser ist kalt.",
+    "Ich bin Fiete.",
+    "Die Tür ist offen.",
+    "Das ist eine Katze."
+  ],
   "translations": {
     "Speicherung nicht verfügbar – Fortschritt bleibt nur in dieser Sitzung.": {
       "en": "Storage unavailable – progress lasts only for this session.",
@@ -25120,7 +25705,7 @@
     },
     "Aufgabe": {
       "en": "Task",
-      "tr": "Aufgabe"
+      "tr": "Görev"
     },
     "Welches Bild passt?": {
       "en": "Which picture matches?",
@@ -26232,7 +26817,7 @@
     },
     "Zurück zum Ort": {
       "en": "Back to location",
-      "tr": "Zurück zum Ort"
+      "tr": "Konuma dön"
     }
   },
   "campaignText": {
@@ -28799,6 +29384,114 @@
     "English words": "Türkçe kelimeler",
     "English sentence": "Türkçe cümle",
     "in English": "Türkçe",
-    "in German": "Almanca"
+    "in German": "Almanca",
+    "Answer": "Cevap",
+    "Remove": "Kaldır",
+    "Choose the correct word.": "Doğru kelimeyi seç.",
+    "Choose the right words in the correct order.": "Doğru kelimeleri doğru sırayla seç.",
+    "Build the correct answer.": "Doğru cevabı oluştur.",
+    "Build the German meaning.": "Almanca anlamını oluştur.",
+    "Build the word for the picture.": "Resimdeki kelimeyi oluştur.",
+    "This task does not count as a correct answer.": "Bu görev doğru cevap sayılmaz.",
+    "Build the English sentence.": "Türkçe cümleyi oluştur.",
+    "Now translate a complete sentence.": "Şimdi tam bir cümle çevir.",
+    "Well done! Now solve the adventure puzzle.": "Aferin! Şimdi macera bulmacasını çöz.",
+    "Not quite. Think about where each word belongs.": "Tam olmadı. Kelimelerin yerini düşün.",
+    "English statements often start with a subject and verb.": "Türkçede fiil genellikle cümlenin sonunda yer alır.",
+    "Check which tiles fit together grammatically.": "Hangi kelimelerin dil bilgisi açısından uyduğunu kontrol et.",
+    "Look at sentence order or matching words.": "Kelime sırasına veya eşleşmelere dikkat et.",
+    "Read the scene and question again.": "Sahneyi ve soruyu tekrar oku.",
+    "Think about what the character wants to achieve.": "Karakterin ne yapmak istediğini düşün.",
+    "Compare the word tiles with the clue in the story.": "Kelimeleri hikâyedeki ipucuyla karşılaştır.",
+    "Read the task again.": "Görevi tekrar oku.",
+    "Think about word class and sentence structure.": "Kelime türünü ve cümle yapısını düşün.",
+    "Check the tiles. Try a different combination.": "Kelimeleri kontrol et. Başka bir kombinasyon dene.",
+    "You solved this room. Keep exploring the region.": "Bu odayı çözdün. Bölgeyi keşfetmeye devam et.",
+    "Topic: ": "Konu: ",
+    "Found! ": "Bulundu! ",
+    "World map": "Dünya haritası",
+    "Living Forest": "Yaşayan orman",
+    "The Language Engine": "Dil macerası",
+    "View map": "Haritayı göster",
+    "Open letter & set out": "Mektubu aç ve yola çık",
+    "Message for Fiete": "Fiete'ye mesaj",
+    "Your next adventure awaits.": "Yeni maceran seni bekliyor.",
+    "Your friends are happy to see you again.": "Arkadaşların seni yeniden gördüklerine seviniyor.",
+    "The forest is saved!": "Orman kurtuldu!",
+    "Treasure chest": "Hazine sandığı",
+    "Equipment": "Ekipman",
+    "Compass": "Pusula",
+    "Magnifier": "Büyüteç",
+    "No equipment yet. Help Pippa and Milo in the village.": "Henüz ekipmanın yok. Köyde Pippa ve Milo'ya yardım et.",
+    "A letter waits in your mailbox. Your map hangs on the wall. Your friends are waiting in the village.": "Posta kutunda bir mektup var. Haritan duvarda asılı. Arkadaşların köyde seni bekliyor.",
+    "Pippa has mixed up the labels on her goods. Help her sort them and earn a compass.": "Pippa ürünlerin etiketlerini karıştırmış. Ona yardım et ve bir pusula kazan.",
+    "Alba’s books are losing their words. Can you repair the sentences?": "Alba'nın kitapları kelimelerini kaybediyor. Cümleleri onarabilir misin?",
+    "Milo’s word machine has torn entire sentences apart. He promises a magnifier if you help.": "Milo'nun makinesi cümleleri parçaladı. Yardım edersen sana bir büyüteç verecek.",
+    "The animals need signs for their homes. The hedgehog has already hung three upside down!": "Hayvanların evleri için tabelalara ihtiyacı var. Kirpi üçünü ters asmış!",
+    "A tree whispers words you have heard before. Help it remember.": "Bir ağaç daha önce duyduğun kelimeleri fısıldıyor. Hatırlamasına yardım et.",
+    "The ticket machine only understands English. Help the travellers find their way.": "Bilet makinesi sadece Türkçe anlıyor. Yolculara yardım et.",
+    "The stone tablets are broken. Only complete English sentences will make them shine again.": "Taş levhalar kırılmış. Sadece tam Türkçe cümleler onları yeniden parlatabilir.",
+    "Hide translation": "Çeviriyi gizle",
+    "How can you help?": "Nasıl yardım edebilirsin?",
+    "Places in this region": "Bu bölgedeki yerler",
+    "Visit your friends. Their tasks change with your vocabulary progress.": "Arkadaşlarını ziyaret et. Görevleri öğrendiğin kelimelere göre değişir.",
+    "Task": "Görev",
+    "on success": "başarılı olunca",
+    "Label the goods": "Ürünleri etiketle",
+    "Build English words for the pictures.": "Resimler için Türkçe kelimeler oluştur.",
+    "Spellbook grammar": "Büyü kitabı dil bilgisi",
+    "Repair the grammar in the magic books.": "Büyülü kitaplardaki dil bilgisini düzelt.",
+    "Missing words": "Eksik kelimeler",
+    "Sentence machine": "Cümle makinesi",
+    "Rebuild complete sentences from the word tiles.": "Kelimelerden tam cümleler oluştur.",
+    "Animal signs": "Hayvan tabelaları",
+    "Name the animals and plants in the pictures.": "Resimlerdeki hayvanları ve bitkileri adlandır.",
+    "Mixed-up names": "Karışık isimler",
+    "Whispering words": "Fısıldayan kelimeler",
+    "Recall words due for review, or learn new ones.": "Tekrar zamanı gelen kelimeleri hatırla ya da yenilerini öğren.",
+    "Word treasures": "Kelime hazineleri",
+    "Travel words": "Seyahat kelimeleri",
+    "Translate time and direction words.": "Zaman ve yön kelimelerini çevir.",
+    "Label the tickets": "Biletleri etiketle",
+    "Repair the inscription": "Yazıtı onar",
+    "Reconstruct complete sentences.": "Tam cümleleri yeniden oluştur.",
+    "Magical gaps": "Sihirli boşluklar",
+    "Helping friends": "Arkadaşlara yardım",
+    "Completed side quests": "Tamamlanan yan görevler",
+    "Back to location": "Konuma dön",
+    "Mini adventure": "Mini macera",
+    "Explore connected rooms, collect objects and build English commands to solve the mystery.": "Bağlantılı odaları keşfet, nesneleri topla ve gizemi çözmek için Türkçe komutlar oluştur.",
+    "Enter mini adventure": "Mini maceraya gir",
+    "View completed adventure": "Tamamlanmış macerayı göster",
+    "Adventure seals": "Macera mühürleri",
+    "Mini adventure complete!": "Mini macera tamamlandı!",
+    "Return to region & continue": "Bölgeye dön ve devam et",
+    "Return to region": "Bölgeye dön",
+    "Adventure history": "Macera geçmişi",
+    "rooms": "oda",
+    "Empty": "Boş",
+    "Go": "Git",
+    "Course level and game difficulty are independent. New rounds use the selected vocabulary; current tasks and story progress are kept.": "Kurs seviyesi ve oyun zorluğu bağımsızdır. Yeni turlar seçilen kelimeleri kullanır; mevcut görevler ve ilerleme korunur.",
+    "Vocabulary pack": "Kelime paketi",
+    "Language level": "Dil seviyesi",
+    "Mixed": "Karışık",
+    "entries": "girdi",
+    "entries in course": "kurs girdisi",
+    "course sentence tasks": "cümle alıştırması",
+    "Levels are approximate, not certified courses. Story words remain as supplementary vocabulary.": "Seviyeler yaklaşık olup sertifikalı kurs değildir. Hikâye kelimeleri ek alıştırma olarak kalır.",
+    "Format & extension": "Biçim ve genişletme",
+    "At least eight distinct entries; a level is selectable from eight distinct words.": "En az sekiz farklı girdi gerekir.",
+    "Back to the story": "Hikâyeye dön",
+    "Open the letter and start your next mission.": "Mektubu aç ve yeni görevine başla.",
+    "Choose a task. Complete every answer to earn the reward; memory requires all pairs.": "Bir görev seç. Ödülü kazanmak için görevleri tamamla; hafıza oyununda tüm çiftleri bul.",
+    "Check the map for unlocked places.": "Açık yerleri haritada kontrol et.",
+    "Discoveries open new paths.": "Keşifler yeni yollar açar.",
+    "Read the description and talk to the character.": "Açıklamayı oku ve karakterle konuş.",
+    "Think whether you need an object, an action or a description.": "Bir nesne, eylem ya da özellik mi arandığını düşün.",
+    "Check meaning, grammar and word order.": "Anlamı, dil bilgisini ve kelime sırasını kontrol et.",
+    "Match the word pairs on the cards.": "Kartlardaki kelime çiftlerini eşleştir.",
+    "That does not work yet. Look at the clue!": "Bu henüz işe yaramıyor. İpucuna bak!",
+    "New difficulty: ": "Yeni zorluk: ",
+    "You can change it at any time.": "İstediğin zaman değiştirebilirsin."
   }
 }
