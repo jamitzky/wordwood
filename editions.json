@@ -6,51 +6,82 @@
       "code": "en",
       "name": "English",
       "brand": "Wordwood",
-      "title": "Wordwood 6.0 – Universal Language Engine",
+      "title": "Wordwood 7.0 – Universal Language Engine",
       "profile": "campaign",
       "provider": "en.json",
-      "file": "Wordwood-6.0-English.html",
-      "plugins": []
+      "file": "Wordwood-7.0-English.html",
+      "plugins": [],
+      "version": "7.0-dev"
     },
     {
       "code": "fr",
       "name": "French",
       "brand": "La Forêt des Mots",
-      "title": "La Forêt des Mots 6.0 – Moteur de langues",
+      "title": "La Forêt des Mots 7.0 – Moteur de langues",
       "profile": "campaign",
       "provider": "fr.json",
-      "file": "Wordwood-6.0-French.html",
-      "plugins": []
+      "file": "Wordwood-7.0-French.html",
+      "plugins": [],
+      "version": "7.0-dev"
     },
     {
       "code": "es",
       "name": "Spanish",
       "brand": "Bosque de Palabras",
-      "title": "Bosque de Palabras 6.0",
+      "title": "Bosque de Palabras 7.0",
       "profile": "campaign",
       "provider": "es.json",
-      "file": "Wordwood-6.0-Spanish.html",
-      "plugins": []
+      "file": "Wordwood-7.0-Spanish.html",
+      "plugins": [],
+      "version": "7.0-dev"
     },
     {
       "code": "it",
       "name": "Italian",
       "brand": "Foresta delle Parole",
-      "title": "Foresta delle Parole 6.0",
+      "title": "Foresta delle Parole 7.0",
       "profile": "campaign",
       "provider": "it.json",
-      "file": "Wordwood-6.0-Italian.html",
-      "plugins": []
+      "file": "Wordwood-7.0-Italian.html",
+      "plugins": [],
+      "version": "7.0-dev"
     },
     {
       "code": "tr",
       "name": "Turkish",
       "brand": "Kelime Ormanı",
-      "title": "Kelime Ormanı 6.0",
+      "title": "Kelime Ormanı 7.0",
       "profile": "campaign",
       "provider": "tr.json",
-      "file": "Wordwood-6.0-Turkish.html",
-      "plugins": []
+      "file": "Wordwood-7.0-Turkish.html",
+      "plugins": [],
+      "version": "7.0-dev"
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "brand": "ことばの森",
+      "title": "ことばの森 7.0",
+      "version": "7.0-dev",
+      "profile": "campaign",
+      "provider": "ja.json",
+      "file": "Wordwood-7.0-Japanese.html",
+      "plugins": [
+        "script-trainer"
+      ]
+    },
+    {
+      "code": "zh",
+      "name": "Chinese",
+      "brand": "词语森林",
+      "title": "词语森林 7.0",
+      "version": "7.0-dev",
+      "profile": "campaign",
+      "provider": "zh.json",
+      "file": "Wordwood-7.0-Chinese.html",
+      "plugins": [
+        "script-trainer"
+      ]
     }
   ],
   "plugins": {
