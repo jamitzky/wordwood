@@ -6,11 +6,24 @@ import json, copy, argparse
 root=Path(__file__).resolve().parent
 order=json.loads((root/'module-order.json').read_text(encoding='utf-8'))
 world=json.loads((root/'world.json').read_text(encoding='utf-8'))
+manifest=json.loads((root/'editions.json').read_text(encoding='utf-8'))
+if manifest['schema']!='wordwood-editions/1' or manifest['pluginApiVersion']!=1: raise ValueError('Unsupported edition manifest')
+editions={e['code']:e for e in manifest['editions']}
+if len(editions)!=len(manifest['editions']): raise ValueError('Duplicate edition code')
 
 def make_pack(code):
-    p=json.loads((root/f'{code}.json').read_text(encoding='utf-8'))
+    edition=editions[code]
+    p=json.loads((root/edition['provider']).read_text(encoding='utf-8'))
     if p['format']!='wordwood-language-provider/1' or p['code']!=code:
         raise ValueError(f'Invalid provider {code}')
+    p['profile']=edition['profile'];p['editionVersion']=edition.get('version','6.0');p['pluginData']={}
+    for plugin_id in edition['plugins']:
+        spec=manifest['plugins'][plugin_id]
+        if spec['apiVersion']!=manifest['pluginApiVersion']: raise ValueError(f'Incompatible plugin: {plugin_id}')
+        if spec.get('data'): p['pluginData'][plugin_id]=json.loads((root/spec['data'].format(code=code)).read_text(encoding='utf-8'))
+    if edition['profile']=='script-preview':
+        p['levels']=[];p['mini']={'episodes':{},'aliases':{},'roomClues':{},'specific':{}}
+        return p
     text=p.pop('campaignText');p['levels']=[]
     for level in world['levels']:
         t=text[level['id']];rlist=[]
@@ -32,13 +45,21 @@ def make_pack(code):
     return p
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--language',choices=['en','fr','es','it','tr','all'],default='all');parser.add_argument('--output',type=Path,default=root/'dist');args=parser.parse_args();args.output.mkdir(exist_ok=True,parents=True)
-    for code,name,title in [('en','Wordwood-6.0-English.html','Wordwood 6.0 – Universal Language Engine'),('fr','Wordwood-6.0-French.html','La Forêt des Mots 6.0 – Moteur de langues'),('es','Wordwood-6.0-Spanish.html','Bosque de Palabras 6.0'),('it','Wordwood-6.0-Italian.html','Foresta delle Parole 6.0'),('tr','Wordwood-6.0-Turkish.html','Kelime Ormanı 6.0')]:
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--language',choices=[*editions,'all'],default='all');parser.add_argument('--output',type=Path,default=root/'dist');args=parser.parse_args();args.output.mkdir(exist_ok=True,parents=True)
+    for code,edition in editions.items():
+        name,title=edition['file'],edition['title']
         if args.language not in (code,'all'):continue
         p=make_pack(code)
         shell=(root/'shell.html').read_text(encoding='utf-8').replace('{{TITLE}}',title).replace('{{LANG}}',code)
         data=json.dumps(p,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
         output=shell+'\n<!-- SPDX-License-Identifier: GPL-3.0-only | Corresponding source: https://github.com/jamitzky/wordwood | License: https://www.gnu.org/licenses/gpl-3.0.html -->\n'+'<script id="ww-language-pack">const PACK='+data+';</script>\n'
-        for module in order:output+='<script id="ww-'+module+'">\n'+(root/'modules'/f'{module}.js').read_text(encoding='utf-8')+'\n</script>\n'
+        for module in order:
+            if module=='bootstrap':
+                for plugin_id in edition['plugins']:
+                    spec=manifest['plugins'][plugin_id]
+                    js=(root/spec['entry']).read_text(encoding='utf-8')
+                    if '</script' in js.lower(): raise ValueError(f'Unsafe script end in {plugin_id}')
+                    output+='<script id="ww-plugin-'+plugin_id+'">\n'+js+'\n</script>\n'
+            output+='<script id="ww-'+module+'">\n'+(root/'modules'/f'{module}.js').read_text(encoding='utf-8')+'\n</script>\n'
         output+='</html>'
         (args.output/name).write_text(output,encoding='utf-8');print(args.output/name)
