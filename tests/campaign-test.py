@@ -1,7 +1,8 @@
 from pathlib import Path
+import os
 from playwright.sync_api import sync_playwright
 with sync_playwright() as pw:
- b=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--disable-dev-shm-usage'])
+ b=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or ('/usr/bin/chromium' if Path('/usr/bin/chromium').exists() else None),args=['--no-sandbox','--disable-dev-shm-usage'])
  for f in (Path(__file__).resolve().parents[1]/'dist').glob('Wordwood-6.0-*.html'):
   s=f.read_text().replace('return {build,add,remove,undo,clear,submit,reset,reveal,continueSkip,isRevealed:slot=>!!states.get(slot)?.revealed};','return {debug:slot=>states.get(slot),build,add,remove,undo,clear,submit,reset,reveal,continueSkip,isRevealed:slot=>!!states.get(slot)?.revealed};').replace('return {open,render,worldMap,nextMission,recommended,magnify,','return {debugMemory:()=>memoryState,open,render,worldMap,nextMission,recommended,magnify,',1)
   p=b.new_page(viewport={'width':360,'height':640});errs=[];p.on('pageerror',lambda e:errs.append(str(e)));p.evaluate("Object.defineProperty(window,'localStorage',{value:{data:{},getItem(k){return this.data[k]??null},setItem(k,v){this.data[k]=String(v)}}})");p.set_content(s)
@@ -14,5 +15,6 @@ with sync_playwright() as pw:
   p.evaluate('''()=>{let code=Language.code,raw={format:Vocabulary.FORMAT,id:'test-pack-v1',name:'Test',target:code,support:'de',entries:PACK.core.cards.filter(c=>c.level==='B2').slice(0,12).map(c=>({topic:c.topic,target:c.tg,translation:c.de,level:'B2'})),exercises:PACK.core.exercises.filter(x=>x.level==='B2').slice(0,3).map(({id,...x})=>x)};Vocabulary.install(raw);Vocabulary.chooseLevel('B2');if(Vocabulary.cards().length!==12)throw Error('pack install');if(Vocabulary.exercises().some(e=>e.level!=='B2'))throw Error('level');changeGUI('de');if(uiLang!=='de')throw Error('GUI de');changeGUI(code);if(uiLang!==code)throw Error('GUI target');if(!SaveMemento.capture().state[code])throw Error('save scope');}''')
   print('PACK and GUI',errs,flush=True)
   p.once('dialog',lambda d:d.accept());p.locator('.resetzone button').click();assert p.evaluate('Campaign.state().rounds===0&&S().leaves===0&&Vocabulary.cards().length===12');print('RESET OK',errs,flush=True)
+  assert not errs, errs
   p.close()
  b.close()
