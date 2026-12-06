@@ -5,7 +5,7 @@ const KEY='vokabelwald-adventure-v1', DAY=86400000;
 let state=SaveStore.read(KEY,{})||{},legacy=SaveStore.read('vokabelwald-v3:stats',{})||{},storageOK=SaveStore.available;
 let lang=Language.code,region=0,session=null,epoch=0,screen='home',currentQuest=0;
 let prefs={gui:Language.code,auto:true,hints:true,fireworks:true,scope:'basic'};
-Object.assign(prefs,SaveStore.read('wordwood-'+Language.code+'-prefs',SaveStore.read(Language.code==='fr'?'wordwood-french-prefs':'wordwood-english-prefs',{}))||{});if(!prefs.wordTiles51){prefs.gui=Language.code;prefs.wordTiles51=true;}
+Object.assign(prefs,SaveStore.read('wordwood-'+Language.code+'-prefs',(['en','fr'].includes(Language.code)?SaveStore.read(Language.code==='fr'?'wordwood-french-prefs':'wordwood-english-prefs',{}):{}))||{});if(!prefs.wordTiles51){prefs.gui=Language.code;prefs.wordTiles51=true;}
 function savePrefs(){SaveStore.write('wordwood-'+Language.code+'-prefs',prefs)}
 function resolveGUI(){if(!['de',Language.code].includes(prefs.gui))prefs.gui=Language.code;uiLang=prefs.gui}
 const SaveMemento={capture(){return JSON.parse(JSON.stringify({format:'vokabelwald-3',state:{[Language.code]:S()},prefs:{...prefs}}))},serialize(){return JSON.stringify(this.capture(),null,2)}};

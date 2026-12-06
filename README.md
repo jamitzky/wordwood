@@ -4,7 +4,7 @@ Wordwood ist ein offline spielbares Sprachlern-Textadventure für Kinder und Jug
 
 ## Spielen
 
-`Wordwood-6.0-English.html` bzw. `Wordwood-6.0-French.html` im Browser öffnen. Keine Installation, kein Server, keine Internetverbindung erforderlich. Die aktuelle Kampagne umfasst 44 Hauptorte, sechs Mini-Adventures mit 18 Räumen und 14 wiederholbare Nebenaufträge. Über Settings/Réglages lassen sich Spielmodus, automatische Hochstufung, GUI-Sprache und Kursniveau unabhängig einstellen.
+Eine der vier Editionen (`Wordwood-6.0-English.html`, `Wordwood-6.0-French.html`, `Wordwood-6.0-Spanish.html`, `Wordwood-6.0-Italian.html`) im Browser öffnen. Keine Installation, kein Server, keine Internetverbindung erforderlich. Die aktuelle Kampagne umfasst 44 Hauptorte, sechs Mini-Adventures mit 18 Räumen und 14 wiederholbare Nebenaufträge. Über Settings/Réglages lassen sich Spielmodus, automatische Hochstufung, GUI-Sprache und Kursniveau unabhängig einstellen.
 
 ## Entwickeln
 
@@ -23,7 +23,7 @@ Die Ergebnisse stehen unter `dist/`. Die Spiel-HTML benötigt Python **nicht**.
 ## Struktur
 
 - `world.json`: gemeinsamer Raumgraph, Voraussetzungen, Fundstück-IDs, Mini-Dungeon-Aktionen und Verbindungen. Interne kanonische Mini-Kommandos sind englisch benannte technische IDs; die sichtbaren Kommandos werden vom Provider bereitgestellt.
-- `en.json`, `fr.json`: Provider-Daten (Kurs, Dialoge, Rätsel, Wortlisten, Übersetzungen, lokalisierte Abenteuer, Kommandovokabular und Befehlsformen). Die Kampagnenlokalisierung benutzt stabile Raum-IDs. Keine duplizierte Weltlogik.
+- `en.json`, `fr.json`, `es.json`, `it.json`: Provider-Daten (Kurs, Dialoge, Rätsel, Wortlisten, Übersetzungen, lokalisierte Abenteuer, Kommandovokabular und Befehlsformen). Die Kampagnenlokalisierung benutzt stabile Raum-IDs. Keine duplizierte Weltlogik.
 - `shell.html`: gemeinsames HTML/CSS-Layout, inklusive mobiler Adventure-Konsole.
 - `modules/`: gemeinsamer JavaScript-Kern in der Reihenfolge von `module-order.json`.
 - `build.py`: verbindet Weltgraph, Sprachdaten, UI und Module. Prüft IDs und Lückenanzahl.
@@ -33,7 +33,7 @@ Die Ergebnisse stehen unter `dist/`. Die Spiel-HTML benötigt Python **nicht**.
 ## GoF-Patterns
 
 - **Abstract Factory:** `LanguageFactory.create(code)` wählt Wortform-, Satz- und Distraktorstrategien.
-- **Strategy:** `EnglishLexicon`, `EnglishDistractors`, `FrenchStrategy`, `MixedReviewStrategy`, `DoublingIntervalStrategy`, `PromotionPolicy`.
+- **Strategy:** `EnglishLexicon`, `EnglishDistractors`, `FrenchStrategy`, `RomanceStrategy` (ES/IT), `MixedReviewStrategy`, `DoublingIntervalStrategy`, `PromotionPolicy`.
 - **Adapter:** `JsonPackAdapter` konvertiert Kurs-JSON in die einheitliche Card-/Exercise-Struktur; die Command-Normalisierung übersetzt lokalisierte Kommandos in interne Aktionsformen.
 - **Facade:** `Vocabulary`, `Learning`, `Campaign`, `Mini`, `Living`, `WordTiles`.
 - **Memento:** `SaveMemento` kapselt den Spielstand; `SaveStore` kapselt den Browser-Speicher.
@@ -44,7 +44,7 @@ Der Quellcode enthält noch einige historische, nicht mehr über die Hauptnaviga
 
 Ein gleichsprachiger Kurs kann **ohne Neu-Build** über Settings → Language course → Import vocabulary pack bzw. Réglages → Cours de langue importiert werden. Alternativ ein bestehendes Paket als Vorlage exportieren und unter einer neuen `id` ändern. Das Format `wordwood-language-pack/1` enthält:
 
-- `id`, `name`, `target` (`en` oder `fr` passend zur Edition), `support` (`de`).
+- `id`, `name`, `target` (`en`, `fr`, `es` oder `it` passend zur Edition), `support` (`de`).
 - `entries`: `topic`, `target`, `translation`, `level` (Pre-A1/A1/A2/B1/B2). Optional `context`, `targetContext`, `accepted`, `acceptedTranslations`.
 - `exercises`: `level`, `kind` (`sentence` oder `gap`), `prompt`, `translation`, `answer`, optional `distractors`. Bei Lücken eine `___` pro Antwortwort.
 
@@ -60,4 +60,4 @@ Die Engine muss dafür nicht pro Sprache kopiert werden. Die Sprachmodule sind a
 
 ## Bekannte Grenzen
 
-Die französische Edition verwendet bestehende französische Grunddaten und neu geschriebene Erweiterungen. Grammatik und Übersetzungen sind nicht vollständig durch Muttersprachler geprüft. Einzelne historische UI-/Hinweistexte können noch aus dem englischen Grundcode stammen. Die tatsächliche LocalStorage-Persistenz beim Öffnen einer lokalen HTML-Datei wurde wegen der Navigationsbeschränkungen der Testumgebung nicht abschließend geprüft; Speicherlogik wurde mit simuliertem Browser-Speicher getestet. Keine Lizenz für Veröffentlichung festgelegt, kein GitHub-Repository erstellt. Die Mini-Adventures sind eigenständige, Zork-inspirierte Geschichten, keine Original-Portierung.
+Die französische, italienische und spanische Edition verwenden bestehende Wortschatz-Grunddaten und neu geschriebene Erweiterungen. ES und IT haben je 2.040 Kurskarten und 69 Satz-/Lückenübungen. Die Geschichten sind neu formulierte Lokalisierungen, keine wortwörtlichen Übersetzungen. Grammatik und Übersetzungen sind nicht vollständig durch Muttersprachler geprüft. Einzelne historische UI-/Hinweistexte können noch aus dem englischen Grundcode stammen oder auf Deutsch zurückfallen. Die neuen ES-/IT-Editionen wurden mit den Kampagnen- und Mobiltests geprüft. Die tatsächliche LocalStorage-Persistenz beim Öffnen einer lokalen HTML-Datei wurde wegen der Navigationsbeschränkungen der Testumgebung nicht abschließend geprüft; Speicherlogik wurde mit simuliertem Browser-Speicher getestet. Keine Lizenz für Veröffentlichung festgelegt, kein GitHub-Repository erstellt. Die Mini-Adventures sind eigenständige, Zork-inspirierte Geschichten, keine Original-Portierung.

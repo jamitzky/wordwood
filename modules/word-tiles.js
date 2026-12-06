@@ -26,4 +26,4 @@ const WordTiles=(()=>{
  function reset(slot){states.delete(slot)}
  return {build,add,remove,undo,clear,submit,reset,reveal,continueSkip,isRevealed:slot=>!!states.get(slot)?.revealed};
 })();
-LANGS[Language.code].gap[4].a=2; // 'What day is it today?'
+if(Language.code==='en')LANGS[Language.code].gap[4].a=2; // 'What day is it today?'
