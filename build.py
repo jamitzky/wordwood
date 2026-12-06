@@ -32,8 +32,8 @@ def make_pack(code):
     return p
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--language',choices=['en','fr','es','it','all'],default='all');parser.add_argument('--output',type=Path,default=root/'dist');args=parser.parse_args();args.output.mkdir(exist_ok=True,parents=True)
-    for code,name,title in [('en','Wordwood-6.0-English.html','Wordwood 6.0 – Universal Language Engine'),('fr','Wordwood-6.0-French.html','La Forêt des Mots 6.0 – Moteur de langues'),('es','Wordwood-6.0-Spanish.html','Bosque de Palabras 6.0'),('it','Wordwood-6.0-Italian.html','Foresta delle Parole 6.0')]:
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--language',choices=['en','fr','es','it','tr','all'],default='all');parser.add_argument('--output',type=Path,default=root/'dist');args=parser.parse_args();args.output.mkdir(exist_ok=True,parents=True)
+    for code,name,title in [('en','Wordwood-6.0-English.html','Wordwood 6.0 – Universal Language Engine'),('fr','Wordwood-6.0-French.html','La Forêt des Mots 6.0 – Moteur de langues'),('es','Wordwood-6.0-Spanish.html','Bosque de Palabras 6.0'),('it','Wordwood-6.0-Italian.html','Foresta delle Parole 6.0'),('tr','Wordwood-6.0-Turkish.html','Kelime Ormanı 6.0')]:
         if args.language not in (code,'all'):continue
         p=make_pack(code)
         shell=(root/'shell.html').read_text(encoding='utf-8').replace('{{TITLE}}',title).replace('{{LANG}}',code)
