@@ -19,5 +19,5 @@ const FrenchStrategy=(()=>{
  return {lexical,distractors:{choose,roleCard},sentence:{variants(answer){return []}}};
 })();
 // Abstract Factory selects the policies once; engine callers use the same Facades.
-const LanguageFactory={create(code){if(code==='tr')return TurkishStrategy;if(code==='fr')return FrenchStrategy;if(['es','it'].includes(code))return RomanceStrategy;if(code==='en')return {lexical:EnglishLexicon,distractors:EnglishDistractors,sentence:EnglishSentenceAnswers};throw new Error('Unsupported language provider: '+code)}};
+const LanguageFactory={create(code){if(['ja','zh'].includes(code))return CJKStrategy;if(code==='tr')return TurkishStrategy;if(code==='fr')return FrenchStrategy;if(['es','it'].includes(code))return RomanceStrategy;if(code==='en')return {lexical:EnglishLexicon,distractors:EnglishDistractors,sentence:EnglishSentenceAnswers};throw new Error('Unsupported language provider: '+code)}};
 const languagePolicies=LanguageFactory.create(Language.code),PuzzleLexicon=languagePolicies.lexical,DistractorStrategy=languagePolicies.distractors,SentenceAnswers=languagePolicies.sentence;
