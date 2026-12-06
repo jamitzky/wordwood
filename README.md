@@ -6,6 +6,12 @@ Wordwood ist ein offline spielbares Sprachlern-Textadventure für Kinder und Jug
 
 Eine der vier Editionen (`Wordwood-6.0-English.html`, `Wordwood-6.0-French.html`, `Wordwood-6.0-Spanish.html`, `Wordwood-6.0-Italian.html`) im Browser öffnen. Keine Installation, kein Server, keine Internetverbindung erforderlich. Die aktuelle Kampagne umfasst 44 Hauptorte, sechs Mini-Adventures mit 18 Räumen und 14 wiederholbare Nebenaufträge. Über Settings/Réglages lassen sich Spielmodus, automatische Hochstufung, GUI-Sprache und Kursniveau unabhängig einstellen.
 
+## Online spielen (GitHub Pages)
+
+Nach Aktivierung von GitHub Pages: [Wordwood online](https://jamitzky.github.io/wordwood/). Die Startseite bietet alle vier Sprachen zum Spielen und zum Offline-Download an. Die Oberfläche der Startseite ist auf Deutsch, Englisch, Französisch, Italienisch und Spanisch verfügbar; die Kurse nutzen weiterhin Deutsch als Stützsprache.
+
+Ein [GitHub-Actions-Workflow](.github/workflows/pages.yml) baut und testet alle vier Editionen bei Pushes auf `main` und Pull Requests. Nur erfolgreiche Builds von `main` werden auf Pages veröffentlicht. Im Repository unter **Settings → Pages → Build and deployment → Source → GitHub Actions** die Veröffentlichung aktivieren; danach unter Actions den Workflow bei Bedarf manuell starten. Der veröffentlichte Quellcode-ZIP entspricht dem gebauten Commit.
+
 ## Entwickeln
 
 Python 3.9 oder neuer genügt für den Build (keine externen Python-Pakete):
