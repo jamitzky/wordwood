@@ -21756,7 +21756,74 @@
   "mini": {},
   "commands": {},
   "commandForms": {},
-  "phraseDE": [],
+  "phraseDE": [
+    [
+      "Ich habe einen Brief gefunden.",
+      "Kannst du mir helfen?",
+      "Das ist mein Zuhause.",
+      "Wir sind bereit loszugehen."
+    ],
+    [
+      "Ich heiße Fiete.",
+      "Ich hätte gern etwas Brot.",
+      "Wo ist das Schloss?",
+      "Vielen Dank."
+    ],
+    [
+      "Ich brauche etwas Hilfe.",
+      "Biege nach links ab.",
+      "Der Schlüssel ist in der Kiste.",
+      "Hier ist der Schlüssel."
+    ],
+    [
+      "Ich brauche eine Fahrkarte.",
+      "Es ist acht Uhr.",
+      "Ich möchte nach Hause gehen.",
+      "Bitte halte den Zug an."
+    ],
+    [
+      "Was ist hier passiert?",
+      "Ich hätte gern das blaue Buch.",
+      "Wörter sind für alle da.",
+      "Wir werden für immer Freunde sein."
+    ],
+    [
+      "Alba liest einen Brief.",
+      "Die Brücke ist gesperrt.",
+      "Ich hätte gern einen Apfel.",
+      "Wir gingen zum Bahnhof."
+    ],
+    [
+      "Ich habe zwei Äpfel.",
+      "Ich habe gestern gespielt.",
+      "Wie heißt du?",
+      "Darf ich hereinkommen?"
+    ],
+    [
+      "Fehler sind in Ordnung.",
+      "Wir können zusammenarbeiten.",
+      "Morgen ist ein neuer Tag.",
+      "Wir können es noch einmal versuchen."
+    ],
+    [
+      "Öffne den Briefkasten.",
+      "Nimm die Laterne.",
+      "Der Teppich liegt auf dem Boden.",
+      "Zünde die Laterne an."
+    ],
+    [
+      "Binde das Seil an der Brücke fest.",
+      "Schau hinter den Spiegel.",
+      "Drehe das Rad im Uhrzeigersinn.",
+      "Stecke den Schlüssel ins Schloss."
+    ],
+    [
+      "Höre den verlorenen Wörtern zu.",
+      "Läute die Glocke zweimal.",
+      "Wir können verschiedener Meinung und freundlich sein.",
+      "Gib die Wörter zurück."
+    ]
+  ],
   "schoolGapDE": [
     "Ich bin Schüler.",
     "Ich trinke Wasser.",
@@ -21805,5 +21872,2470 @@
     "Script worlds – development preview": "文字の世界・開発版",
     "Fiete’s language adventure · Offline": "フィーテの言葉の冒険 · オフライン"
   },
-  "campaignText": {}
+  "campaignText": {
+    "post": {
+      "title": [
+        "Fietes Dorf",
+        "フィーテの村"
+      ],
+      "desc": [
+        "Ein Brief ohne Adresse setzt alles in Bewegung.",
+        "宛先のない手紙から冒険が始まる。"
+      ],
+      "bridge": [
+        "Die Mondkarte trägt ein Zeichen: eine goldene Eichel. Fiete folgt der Spur.",
+        "月の地図が金のどんぐりを示す。"
+      ],
+      "rooms": {
+        "post-0": {
+          "name": [
+            "Der Brief ohne Namen",
+            "名前のない手紙"
+          ],
+          "body": [
+            "In der Nacht hat jemand einen Brief unter Fietes Tür geschoben. Er ist leer, bis Mondlicht darauf fällt. Alba erkennt ein seltsames Siegel.",
+            "月の光が手紙に不思議な印を浮かび上がらせた。手紙は家のドアの下に届いた。"
+          ],
+          "win": [
+            "Genau! Die Mondpost besucht nur Leute, die bereit für ein Geheimnis sind.",
+            "よくできました！月の手紙を手に入れた。"
+          ],
+          "q": [
+            [
+              "手紙はどこで見つけましたか？",
+              "Wo hast du den Brief gefunden?",
+              "ドアの前です。",
+              "川の中です。",
+              "月の上です。",
+              "Vor meiner Tür.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "手紙",
+              "Brief"
+            ],
+            [
+              "ドア",
+              "Tür"
+            ],
+            [
+              "家",
+              "Haus"
+            ],
+            [
+              "名前",
+              "Name"
+            ],
+            [
+              "見つける",
+              "finden"
+            ]
+          ],
+          "phrase": "手紙を見つけました。",
+          "lootNames": [
+            "Mondbrief",
+            "月の手紙"
+          ]
+        },
+        "post-1": {
+          "name": [
+            "Der Rabe, der keine Geheimnisse mag",
+            "秘密が苦手なカラス"
+          ],
+          "body": [
+            "Nox trägt eine winzige Posttasche. Er gibt zu, dass er die Briefe seit hundert Jahren austrägt. Aber heute fehlt ein einziges Wort auf jeder Adresse.",
+            "ノックスは百年も手紙を届けてきた。今日はどの住所にも言葉が一つ足りない。"
+          ],
+          "win": [
+            "Such Milo. Er sammelt Wörter, die andere verlieren.",
+            "よくできました！カラスの羽を手に入れた。"
+          ],
+          "q": [
+            [
+              "なくなった言葉を探すのを手伝ってくれますか？",
+              "Kannst du mir helfen, das fehlende Wort zu finden?",
+              "もちろん、手伝います。",
+              "私はサンドイッチです。",
+              "海が見えません。",
+              "Natürlich kann ich helfen.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "カラス",
+              "Rabe"
+            ],
+            [
+              "言葉",
+              "Wort"
+            ],
+            [
+              "助け",
+              "Hilfe"
+            ],
+            [
+              "かばん",
+              "Tasche"
+            ],
+            [
+              "足りない",
+              "fehlend"
+            ]
+          ],
+          "phrase": "手伝ってくれますか？",
+          "lootNames": [
+            "Rabenfeder",
+            "カラスの羽"
+          ]
+        },
+        "post-2": {
+          "name": [
+            "Die Sammlung verlorener Wörter",
+            "言葉の瓶"
+          ],
+          "body": [
+            "Milo hat ein Glas voller winziger leuchtender Wörter. Eines davon kann einen Brief nach Hause bringen. Auf dem Glas steht: The place where you belong.",
+            "ミロの瓶には光る言葉が入っている。「自分が帰る場所」と書いてある。"
+          ],
+          "win": [
+            "Ja! Ein Zuhause ist mehr als ein Haus. Bring dieses Wort zurück zu Alba.",
+            "よくできました！言葉の瓶を手に入れた。"
+          ],
+          "q": [
+            [
+              "自分が帰る場所は何ですか？",
+              "Welches Wort bezeichnet den Ort, an den du gehörst?",
+              "家",
+              "スプーン",
+              "雲",
+              "Zuhause",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "家",
+              "Zuhause"
+            ],
+            [
+              "スプーン",
+              "Löffel"
+            ],
+            [
+              "雲",
+              "Wolke"
+            ],
+            [
+              "場所",
+              "Ort"
+            ],
+            [
+              "属する",
+              "dazugehören"
+            ]
+          ],
+          "phrase": "ここが私の家です。",
+          "lootNames": [
+            "Wortglas",
+            "言葉の瓶"
+          ]
+        },
+        "post-3": {
+          "name": [
+            "Eine Adresse für den Mond",
+            "月への住所"
+          ],
+          "body": [
+            "Alba öffnet den Brief. Darin ist keine Nachricht, sondern eine Karte mit einem winzigen Stern. Die Mondpost hat Fiete nicht zufällig gewählt: Der Mondwald braucht jemanden, der verlorene Wörter findet.",
+            "アルバが手紙を開くと星のついた地図が現れた。月の森が助けを求めている。"
+          ],
+          "win": [
+            "Dann gehört der Wald dir. Willkommen bei der Mondpost, Fiete!",
+            "よくできました！月の地図を手に入れた。"
+          ],
+          "q": [
+            [
+              "次の冒険に行く準備はできましたか？",
+              "Bist du bereit für dein nächstes Abenteuer?",
+              "はい、行きましょう！",
+              "りんごは緑です。",
+              "ベッドの下です。",
+              "Ja, los geht’s!",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "地図",
+              "Karte"
+            ],
+            [
+              "星",
+              "Stern"
+            ],
+            [
+              "準備ができた",
+              "bereit"
+            ],
+            [
+              "行く",
+              "gehen"
+            ],
+            [
+              "冒険",
+              "Abenteuer"
+            ]
+          ],
+          "phrase": "出発する準備ができました。",
+          "lootNames": [
+            "Mondkarte",
+            "月の地図"
+          ]
+        }
+      }
+    },
+    "acorn": {
+      "title": [
+        "Die goldene Eichel",
+        "金のどんぐり"
+      ],
+      "desc": [
+        "Die Mondkarte führt tief in den Zauberwald.",
+        "月の地図は魔法の森へ続く。"
+      ],
+      "bridge": [
+        "Die Eichel leuchtet – doch der Mond verschwindet. Wer hat die Nacht verändert?",
+        "どんぐりが光ると月が消えた。"
+      ],
+      "rooms": {
+        "acorn-0": {
+          "name": [
+            "Die Eule am Waldweg",
+            "森の道のフクロウ"
+          ],
+          "body": [
+            "Fiete findet eine geheimnisvolle Karte. Eine Eule bewacht den ersten Weg. Sie möchte wissen, wie Fiete heißt.",
+            "不思議な地図を見つけたフィーテに、フクロウが名前を尋ねた。"
+          ],
+          "win": [
+            "Das Fundstück ist gesichert. Die Spur führt weiter.",
+            "よくできました！森の鍵を手に入れた。"
+          ],
+          "q": [
+            [
+              "お名前は何ですか？",
+              "Sage, wie du heißt.",
+              "フィーテです。",
+              "お腹が空きました。",
+              "おはようございます。",
+              "Sage, wie du heißt.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "こんにちは",
+              "Hallo"
+            ],
+            [
+              "名前",
+              "Name"
+            ],
+            [
+              "フクロウ",
+              "Eule"
+            ],
+            [
+              "友達",
+              "Freund"
+            ],
+            [
+              "森",
+              "Wald"
+            ]
+          ],
+          "phrase": "フィーテといいます。",
+          "lootNames": [
+            "Waldschlüssel",
+            "森の鍵"
+          ]
+        },
+        "acorn-1": {
+          "name": [
+            "Die Bäckerei",
+            "パン屋"
+          ],
+          "body": [
+            "Im Dorf knurrt Fietes Magen. Die Bäckerin kennt den nächsten Hinweis. Bitte sie um Brot.",
+            "フィーテはお腹が空いた。パン屋さんが次の手がかりを知っている。"
+          ],
+          "win": [
+            "Das Fundstück ist gesichert. Die Spur führt weiter.",
+            "よくできました！パンを手に入れた。"
+          ],
+          "q": [
+            [
+              "何を食べたいですか？",
+              "Bitte um Brot.",
+              "パンをください。",
+              "ロンドンに住んでいます。",
+              "猫がいます。",
+              "Bitte um Brot.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "パン",
+              "Brot"
+            ],
+            [
+              "牛乳",
+              "Milch"
+            ],
+            [
+              "お腹が空いた",
+              "hungrig"
+            ],
+            [
+              "お願いします",
+              "bitte"
+            ],
+            [
+              "食べる",
+              "essen"
+            ]
+          ],
+          "phrase": "パンが欲しいです。",
+          "lootNames": [
+            "Brot",
+            "パン"
+          ]
+        },
+        "acorn-2": {
+          "name": [
+            "Die Froschbrücke",
+            "カエルの橋"
+          ],
+          "body": [
+            "Ein Frosch bewacht die Brücke. Fiete muss nach dem Weg fragen, um zum Schloss zu gelangen.",
+            "カエルが橋を守っている。お城への道を聞こう。"
+          ],
+          "win": [
+            "Das Fundstück ist gesichert. Die Spur führt weiter.",
+            "よくできました！コンパスを手に入れた。"
+          ],
+          "q": [
+            [
+              "何を探していますか？",
+              "Frage nach dem Schloss.",
+              "お城はどこですか？",
+              "チーズが好きです。",
+              "寒いです。",
+              "Frage nach dem Schloss.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "橋",
+              "Brücke"
+            ],
+            [
+              "城",
+              "Schloss"
+            ],
+            [
+              "どこ",
+              "wo"
+            ],
+            [
+              "左",
+              "links"
+            ],
+            [
+              "右",
+              "rechts"
+            ]
+          ],
+          "phrase": "お城はどこですか？",
+          "lootNames": [
+            "Kompass",
+            "コンパス"
+          ]
+        },
+        "acorn-3": {
+          "name": [
+            "Das Schloss",
+            "お城"
+          ],
+          "body": [
+            "Hinter der Brücke findet Fiete die goldene Eichel. Die Eule hat ihm geholfen. Bedanke dich bei ihr!",
+            "橋の向こうで金のどんぐりを見つけた。フクロウのおかげだ。"
+          ],
+          "win": [
+            "Das Fundstück ist gesichert. Die Spur führt weiter.",
+            "よくできました！金のどんぐりを手に入れた。"
+          ],
+          "q": [
+            [
+              "フクロウにお礼を言いましょう。",
+              "Bedanke dich.",
+              "ありがとうございます！",
+              "眠いです。",
+              "何時ですか？",
+              "Bedanke dich.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "ありがとう",
+              "Danke"
+            ],
+            [
+              "どんぐり",
+              "Eichel"
+            ],
+            [
+              "金色の",
+              "golden"
+            ],
+            [
+              "幸せな",
+              "glücklich"
+            ],
+            [
+              "宝物",
+              "Schatz"
+            ]
+          ],
+          "phrase": "ありがとうございます。",
+          "lootNames": [
+            "Goldene Eichel",
+            "金のどんぐり"
+          ]
+        }
+      }
+    },
+    "night": {
+      "title": [
+        "Die gestohlene Nacht",
+        "盗まれた夜"
+      ],
+      "desc": [
+        "Der Mond ist verschwunden. Folge einer Spur aus silbernen Federn.",
+        "銀の羽をたどり、消えた月を探そう。"
+      ],
+      "bridge": [
+        "Am Observatorium findet Fiete eine Fahrkarte von gestern.",
+        "天文台で昨日の切符が見つかった。"
+      ],
+      "rooms": {
+        "night-0": {
+          "name": [
+            "Ein Brief um Mitternacht",
+            "真夜中の手紙"
+          ],
+          "body": [
+            "Um Mitternacht verstummen alle Grillen. Eine silberne Feder fällt auf Fietes Bett. Daran hängt ein Zettel. Die Eule wartet am alten Brunnen. Sag ihr, dass du Hilfe brauchst.",
+            "真夜中に銀の羽がベッドに落ちた。アルバは古い井戸で待っている。"
+          ],
+          "win": [
+            "Fiete erhält silberne Feder. Die Geschichte geht weiter.",
+            "よくできました！銀の羽を手に入れた。"
+          ],
+          "q": [
+            [
+              "何が必要ですか？",
+              "Was brauchst du?",
+              "助けが必要です。",
+              "私は木です。",
+              "パンは温かいです。",
+              "Ich brauche Hilfe.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "夜",
+              "Nacht"
+            ],
+            [
+              "羽",
+              "Feder"
+            ],
+            [
+              "月",
+              "Mond"
+            ],
+            [
+              "助け",
+              "Hilfe"
+            ],
+            [
+              "井戸",
+              "Brunnen"
+            ]
+          ],
+          "phrase": "少し助けが必要です。",
+          "lootNames": [
+            "silberne Feder",
+            "銀の羽"
+          ]
+        },
+        "night-1": {
+          "name": [
+            "Die Brücke ohne Schatten",
+            "影のない橋"
+          ],
+          "body": [
+            "Ein Frosch hält eine Laterne hoch. Im Nebel gibt es zwei Wege. Auf der Karte steht: links. Nur wenn Fiete die Richtung richtig nennt, lässt der Frosch ihn über die Brücke.",
+            "霧の中に二つの道がある。地図には左と書いてある。"
+          ],
+          "win": [
+            "Fiete erhält Laterne. Die Geschichte geht weiter.",
+            "よくできました！ランタンを手に入れた。"
+          ],
+          "q": [
+            [
+              "どちらへ行きたいですか？",
+              "Wohin möchtest du gehen?",
+              "左へ。",
+              "右へ。",
+              "家へ。",
+              "Nach links.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "橋",
+              "Brücke"
+            ],
+            [
+              "影",
+              "Schatten"
+            ],
+            [
+              "霧",
+              "Nebel"
+            ],
+            [
+              "左",
+              "links"
+            ],
+            [
+              "右",
+              "rechts"
+            ]
+          ],
+          "phrase": "左に曲がってください。",
+          "lootNames": [
+            "Laterne",
+            "ランタン"
+          ]
+        },
+        "night-2": {
+          "name": [
+            "Das Haus der tickenden Türen",
+            "時計仕掛けの扉"
+          ],
+          "body": [
+            "Hinter einer Tür sitzt ein mechanischer Rabe. Er hat Angst, dass jemand ihn für den Dieb hält. Er zeigt auf eine Kiste. Darin liegt ein goldenes Zahnrad und ein kleiner Schlüssel. Der Rabe gibt Fiete den Schlüssel. Frage, wem das Zahnrad gehört.",
+            "機械のカラスが箱を指さした。中には金色の歯車と小さな鍵がある。"
+          ],
+          "win": [
+            "Fiete erhält Messingrad. Die Geschichte geht weiter.",
+            "よくできました！真鍮の歯車を手に入れた。"
+          ],
+          "q": [
+            [
+              "金色の歯車を見て。",
+              "Sieh mal, ein goldenes Zahnrad!",
+              "誰のものですか？",
+              "ベッドはどこですか？",
+              "りんごを食べています。",
+              "Wem gehört es?",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "箱",
+              "Kiste"
+            ],
+            [
+              "鍵",
+              "Schlüssel"
+            ],
+            [
+              "ドア",
+              "Tür"
+            ],
+            [
+              "金色の",
+              "golden"
+            ],
+            [
+              "属する",
+              "gehören"
+            ]
+          ],
+          "phrase": "鍵は箱の中にあります。",
+          "lootNames": [
+            "Messingrad",
+            "真鍮の歯車"
+          ]
+        },
+        "night-3": {
+          "name": [
+            "Die Wahrheit im Observatorium",
+            "天文台の真実"
+          ],
+          "body": [
+            "Der Rabe führt Fiete zum Observatorium. Dort leuchtet der Mond in einer Glasflasche! Niemand hat ihn gestohlen: Die alte Himmelsmaschine ist kaputt. Um sie zu öffnen, muss Fiete dem Raben den Schlüssel geben.",
+            "月が瓶の中で光る。空の機械が壊れている。カラスに鍵を渡そう。"
+          ],
+          "win": [
+            "Fiete erhält Mondkristall. Die Geschichte geht weiter.",
+            "よくできました！月の結晶を手に入れた。"
+          ],
+          "q": [
+            [
+              "鍵を持っていますか？",
+              "Hast du den Schlüssel?",
+              "はい、どうぞ。",
+              "いいえ、疲れました。",
+              "今日は雨です。",
+              "Ja, hier ist der Schlüssel.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "鍵",
+              "Schlüssel"
+            ],
+            [
+              "光",
+              "Licht"
+            ],
+            [
+              "月",
+              "Mond"
+            ],
+            [
+              "空",
+              "Himmel"
+            ],
+            [
+              "開ける",
+              "öffnen"
+            ]
+          ],
+          "phrase": "鍵をどうぞ。",
+          "lootNames": [
+            "Mondkristall",
+            "月の結晶"
+          ]
+        }
+      }
+    },
+    "train": {
+      "title": [
+        "Der Zug von gestern",
+        "昨日から来た列車"
+      ],
+      "desc": [
+        "Der gerettete Mond zeigt einen Zug, der rückwärts durch die Zeit fährt.",
+        "列車は時間を逆に進む。"
+      ],
+      "bridge": [
+        "Der Zug hält vor einem Berg. Ein Drache kann nur noch flüstern.",
+        "山の前で列車が止まった。"
+      ],
+      "rooms": {
+        "train-0": {
+          "name": [
+            "Bahnsteig Null",
+            "ゼロ番ホーム"
+          ],
+          "body": [
+            "Der Mondkristall projiziert einen geheimen Bahnhof. Ein Zug fährt ein, seine Uhr läuft rückwärts. Fiete will mitfahren. Bitte um eine Fahrkarte.",
+            "月の結晶が秘密の駅を示した。時計が逆に進む列車が来る。"
+          ],
+          "win": [
+            "Fiete erhält Fahrkarte. Die Geschichte geht weiter.",
+            "よくできました！切符を手に入れた。"
+          ],
+          "q": [
+            [
+              "何が欲しいですか？",
+              "Guten Abend! Was möchtest du?",
+              "切符を一枚ください。",
+              "りんごを二つください。",
+              "犬がいます。",
+              "Eine Fahrkarte, bitte.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "列車",
+              "Zug"
+            ],
+            [
+              "切符",
+              "Fahrkarte"
+            ],
+            [
+              "駅",
+              "Bahnhof"
+            ],
+            [
+              "夕方",
+              "Abend"
+            ],
+            [
+              "旅行する",
+              "reisen"
+            ]
+          ],
+          "phrase": "切符が必要です。",
+          "lootNames": [
+            "Fahrkarte",
+            "切符"
+          ]
+        },
+        "train-1": {
+          "name": [
+            "Das Abteil der verlorenen Minuten",
+            "なくなった時間"
+          ],
+          "body": [
+            "Eine Maus bewacht ein Kissen voller Uhren. Sie hat vergessen, wann der Zug abfährt. Auf Fietes Fahrkarte steht acht Uhr. Sag ihr die Uhrzeit.",
+            "ネズミが時計を守っている。切符には八時と書いてある。"
+          ],
+          "win": [
+            "Fiete erhält Taschenuhr. Die Geschichte geht weiter.",
+            "よくできました！懐中時計を手に入れた。"
+          ],
+          "q": [
+            [
+              "今何時ですか？",
+              "Wie spät ist es?",
+              "八時です。",
+              "二時です。",
+              "月曜日です。",
+              "Es ist acht Uhr.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "時計",
+              "Uhr"
+            ],
+            [
+              "分",
+              "Minute"
+            ],
+            [
+              "八",
+              "acht"
+            ],
+            [
+              "時間",
+              "Zeit"
+            ],
+            [
+              "一時間",
+              "Stunde"
+            ]
+          ],
+          "phrase": "八時です。",
+          "lootNames": [
+            "Taschenuhr",
+            "懐中時計"
+          ]
+        },
+        "train-2": {
+          "name": [
+            "Eine Stadt aus Erinnerungen",
+            "思い出の町"
+          ],
+          "body": [
+            "Der Zug hält in einem Dorf von gestern. Fiete sieht sich selbst als kleinen Fuchs. Ein Spiegel flüstert, er könne für immer hier bleiben. Fiete will aber nach Hause zurück. Sag es dem Spiegel.",
+            "列車が昨日の村に止まる。鏡がここにずっといられると言う。でも家に帰りたい。"
+          ],
+          "win": [
+            "Fiete erhält Spiegelscherbe. Die Geschichte geht weiter.",
+            "よくできました！鏡のかけらを手に入れた。"
+          ],
+          "q": [
+            [
+              "何をしたいですか？",
+              "Was möchtest du tun?",
+              "家に帰りたいです。",
+              "ここで寝たいです。",
+              "牛乳を飲みたいです。",
+              "Ich möchte nach Hause gehen.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "町",
+              "Stadt"
+            ],
+            [
+              "思い出す",
+              "sich erinnern"
+            ],
+            [
+              "家",
+              "Zuhause"
+            ],
+            [
+              "欲しい",
+              "wollen"
+            ],
+            [
+              "道",
+              "Straße"
+            ]
+          ],
+          "phrase": "家に帰りたいです。",
+          "lootNames": [
+            "Spiegelscherbe",
+            "鏡のかけら"
+          ]
+        },
+        "train-3": {
+          "name": [
+            "Der Sprung ins Morgen",
+            "明日へのジャンプ"
+          ],
+          "body": [
+            "Die Maus enthüllt das Geheimnis: Der Zug stiehlt keine Zeit, er bewahrt verlorene Erinnerungen. Der Zeitkompass zeigt auf morgen. Bitte den Schaffner, den Zug anzuhalten.",
+            "列車はなくなった思い出を守る。コンパスは明日を指す。列車を止めてもらおう。"
+          ],
+          "win": [
+            "Fiete erhält Zeitkompass. Die Geschichte geht weiter.",
+            "よくできました！時のコンパスを手に入れた。"
+          ],
+          "q": [
+            [
+              "何かお手伝いしましょうか？",
+              "Kann ich dir helfen?",
+              "列車を止めてください！",
+              "本を開けてください。",
+              "チーズが好きです。",
+              "Bitte halte den Zug an!",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "止める",
+              "anhalten"
+            ],
+            [
+              "明日",
+              "morgen"
+            ],
+            [
+              "列車",
+              "Zug"
+            ],
+            [
+              "速く",
+              "schnell"
+            ],
+            [
+              "引く",
+              "ziehen"
+            ]
+          ],
+          "phrase": "列車を止めてください。",
+          "lootNames": [
+            "Zeitkompass",
+            "時のコンパス"
+          ]
+        }
+      }
+    },
+    "word": {
+      "title": [
+        "Das letzte Wort der Welt",
+        "世界の最後の言葉"
+      ],
+      "desc": [
+        "Ein Drache bewacht das Herz des Waldes. Doch warum kann er nicht mehr sprechen?",
+        "竜は森の心を守るが声を失った。"
+      ],
+      "bridge": [
+        "Die Wörter kehren zurück. Doch der Wecker beginnt erneut zu krähen: Montag!",
+        "言葉が帰ってきた。だがまた月曜日だ。"
+      ],
+      "rooms": {
+        "word-0": {
+          "name": [
+            "Der Drache, der flüsterte",
+            "ささやく竜"
+          ],
+          "body": [
+            "Der Zeitkompass führt Fiete in eine Höhle. Ein riesiger Drache zittert. Statt Feuer spuckt er nur Buchstaben. Er ist traurig. Frage ihn, was passiert ist.",
+            "洞窟に悲しそうな竜がいる。火ではなく文字を吐いている。"
+          ],
+          "win": [
+            "Fiete erhält Drachenschuppe. Die Geschichte geht weiter.",
+            "よくできました！竜のうろこを手に入れた。"
+          ],
+          "q": [
+            [
+              "竜に何があったか聞きましょう。",
+              "…",
+              "どうしたのですか？",
+              "いくらですか？",
+              "おやすみなさい。",
+              "Was ist passiert?",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "竜",
+              "Drache"
+            ],
+            [
+              "声",
+              "Stimme"
+            ],
+            [
+              "ささやく",
+              "flüstern"
+            ],
+            [
+              "起こる",
+              "geschehen"
+            ],
+            [
+              "怖がっている",
+              "ängstlich"
+            ]
+          ],
+          "phrase": "ここで何が起きたのですか？",
+          "lootNames": [
+            "Drachenschuppe",
+            "竜のうろこ"
+          ]
+        },
+        "word-1": {
+          "name": [
+            "Die Bibliothek der verschwundenen Wörter",
+            "消えた言葉の図書館"
+          ],
+          "body": [
+            "Der Drache hat seine Stimme verloren, weil die Himmelsmaschine alle Wörter sammelte. In einer Bibliothek sind sie in Büchern eingeschlossen. Die Eule fragt, welches Buch Fiete braucht: das blaue.",
+            "空の機械が言葉を集めたので竜は声をなくした。アルバが青い本を探している。"
+          ],
+          "win": [
+            "Fiete erhält Sternenbuch. Die Geschichte geht weiter.",
+            "よくできました！星の本を手に入れた。"
+          ],
+          "q": [
+            [
+              "どの本が欲しいですか？",
+              "Welches Buch möchtest du?",
+              "青い本です。",
+              "赤い本です。",
+              "緑の本です。",
+              "Das blaue Buch.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "本",
+              "Buch"
+            ],
+            [
+              "青い",
+              "blau"
+            ],
+            [
+              "図書館",
+              "Bibliothek"
+            ],
+            [
+              "読む",
+              "lesen"
+            ],
+            [
+              "選ぶ",
+              "auswählen"
+            ]
+          ],
+          "phrase": "青い本が欲しいです。",
+          "lootNames": [
+            "Sternenbuch",
+            "星の本"
+          ]
+        },
+        "word-2": {
+          "name": [
+            "Der Preis der Zauberei",
+            "魔法の代償"
+          ],
+          "body": [
+            "Das Buch öffnet eine Tür zum Herzen des Waldes. Eine Stimme bietet Fiete alle Schätze an, wenn er die Wörter für sich behält. Fiete entscheidet sich, sie mit allen zu teilen.",
+            "声は言葉を独り占めすれば宝物をくれると言う。フィーテはみんなと分けたい。"
+          ],
+          "win": [
+            "Fiete erhält Herzschlüssel. Die Geschichte geht weiter.",
+            "よくできました！心の鍵を手に入れた。"
+          ],
+          "q": [
+            [
+              "言葉は誰のためにありますか？",
+              "Für wen sind die Wörter?",
+              "みんなのためです。",
+              "私だけのためです。",
+              "誰のためでもありません。",
+              "Für alle.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "魔法",
+              "Magie"
+            ],
+            [
+              "みんな",
+              "alle"
+            ],
+            [
+              "言葉",
+              "Wörter"
+            ],
+            [
+              "分け合う",
+              "teilen"
+            ],
+            [
+              "代償",
+              "Preis"
+            ]
+          ],
+          "phrase": "言葉はみんなのものです。",
+          "lootNames": [
+            "Herzschlüssel",
+            "心の鍵"
+          ]
+        },
+        "word-3": {
+          "name": [
+            "Das erste neue Wort",
+            "最初の新しい言葉"
+          ],
+          "body": [
+            "Tausende Wörter fliegen aus dem Baum. Der Drache lacht zum ersten Mal seit hundert Jahren. Der Rabe, die Maus und die Eule kommen zum Fest. Der Drache sagt: Jetzt sind wir Freunde. Antworte ihm.",
+            "木から言葉が飛び出し、竜が笑う。竜が「友達だね」と言った。"
+          ],
+          "win": [
+            "Fiete erhält Weltenherz. Die Geschichte geht weiter.",
+            "よくできました！世界の心を手に入れた。"
+          ],
+          "q": [
+            [
+              "今は友達だね。",
+              "Jetzt sind wir Freunde.",
+              "うん、ずっと！",
+              "椅子が二つあります。",
+              "バスは赤いです。",
+              "Ja, für immer!",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "友達",
+              "Freund"
+            ],
+            [
+              "ずっと",
+              "für immer"
+            ],
+            [
+              "一緒に",
+              "zusammen"
+            ],
+            [
+              "新しい",
+              "neu"
+            ],
+            [
+              "世界",
+              "Welt"
+            ]
+          ],
+          "phrase": "ずっと友達でいよう。",
+          "lootNames": [
+            "Weltenherz",
+            "世界の心"
+          ]
+        }
+      }
+    },
+    "tomorrow0": {
+      "title": [
+        "Die Nacht ohne Morgen",
+        "明日のない夜"
+      ],
+      "desc": [
+        "Es ist Montag. Schon wieder. Fietes Wecker kräht: „Good morning!“ — zum siebten Mal heute. Ein Brief fällt aus dem Himmel. Morgen wurde gestohlen! Drei Dinge können das Tor der Zeit öffnen.",
+        "明日が盗まれた。三つの物で時の門が開く。"
+      ],
+      "bridge": [
+        "Hinter dem Zeittor liegt eine Stadt, in der alle Namen fehlen.",
+        "門の向こうには名前のない町がある。"
+      ],
+      "rooms": {
+        "tomorrow0-0": {
+          "name": [
+            "Eulenpost",
+            "フクロウの郵便局"
+          ],
+          "body": [
+            "Alba sitzt auf einem Berg Briefe. Sie hat einen für morgen, aber ohne Licht kann sie die winzige Adresse nicht lesen.",
+            "アルバは明日への手紙を持っているが、暗くて住所が読めない。"
+          ],
+          "win": [
+            "Die Laterne leuchtet. Auf dem Brief steht: „Platform Zero“. Alba flüstert: „Das klingt nach einem Zug.“",
+            "よくできました！ランタンを手に入れた。"
+          ],
+          "q": [
+            [
+              "明かりが必要です。何を使えますか？",
+              "Ich brauche Licht. Was kann ich benutzen?",
+              "ランプ",
+              "靴",
+              "魚",
+              "Eine Lampe spendet Licht.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "ランプ",
+              "Lampe"
+            ],
+            [
+              "手紙",
+              "Brief"
+            ],
+            [
+              "読む",
+              "lesen"
+            ],
+            [
+              "光",
+              "Licht"
+            ],
+            [
+              "朝",
+              "Morgen"
+            ]
+          ],
+          "phrase": "アルバは手紙を読んでいます。",
+          "lootNames": [
+            "Laterne",
+            "ランタン"
+          ]
+        },
+        "tomorrow0-1": {
+          "name": [
+            "Flüsterbach",
+            "ささやく小川"
+          ],
+          "body": [
+            "Ein Frosch trägt eine Kapitänsmütze. „Ich bin ein Pirat!“, behauptet er. Sein Schiff ist ein Blatt. Er hat den Kompass verloren und braucht deine Hilfe.",
+            "船長の帽子をかぶったカエルがコンパスをなくした。"
+          ],
+          "win": [
+            "Der Frosch reicht dir den Kompass. „Arrr! Nimm ihn. Ich segle sowieso nur im Kreis.“ Die Nadel zeigt zum alten Bahnhof.",
+            "よくできました！コンパスを手に入れた。"
+          ],
+          "q": [
+            [
+              "左の反対は何ですか？",
+              "Das Gegenteil von links ist …",
+              "右",
+              "小さい",
+              "冷たい",
+              "Rechts!",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "左",
+              "links"
+            ],
+            [
+              "右",
+              "rechts"
+            ],
+            [
+              "橋",
+              "Brücke"
+            ],
+            [
+              "閉まっている",
+              "geschlossen"
+            ],
+            [
+              "隣",
+              "neben"
+            ]
+          ],
+          "phrase": "橋は閉鎖されています。",
+          "lootNames": [
+            "Kompass",
+            "コンパス"
+          ]
+        },
+        "tomorrow0-2": {
+          "name": [
+            "Pippas Bäckerei",
+            "ピッパのパン屋"
+          ],
+          "body": [
+            "Pippa hat einen Kuchen gebacken, der „TICK“ sagt. Aus dem Ofen ragt eine Fahrkarte. Sie tauscht sie gegen eine höfliche Bestellung.",
+            "時計のように鳴るケーキのそばに切符がある。丁寧に注文しよう。"
+          ],
+          "win": [
+            "Pippa lacht. „Eine Fahrkarte im Kuchen! Endlich ein Gebäck mit Anschluss.“ Sie gibt dir das Ticket.",
+            "よくできました！切符を手に入れた。"
+          ],
+          "q": [
+            [
+              "これは何ですか？ 🍞",
+              "Welches Wort bedeutet Brot?",
+              "パン",
+              "牛乳",
+              "りんご",
+              "Es beginnt mit br.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "パン",
+              "Brot"
+            ],
+            [
+              "水",
+              "Wasser"
+            ],
+            [
+              "ケーキ",
+              "Kuchen"
+            ],
+            [
+              "りんご",
+              "Apfel"
+            ],
+            [
+              "牛乳",
+              "Milch"
+            ]
+          ],
+          "phrase": "りんごを一つください。",
+          "lootNames": [
+            "Fahrkarte",
+            "切符"
+          ]
+        },
+        "tomorrow0-3": {
+          "name": [
+            "Bahnhof Null",
+            "ゼロ駅"
+          ],
+          "body": [
+            "Auf Gleis Null steht ein Zug aus Mondlicht. Die Uhr läuft rückwärts. Nox, der Rabe, prüft dein Gepäck: Laterne, Kompass, Fahrkarte. Ein letzter Satz, dann fährt der Zug.",
+            "月光の列車が待っている。ノックスが持ち物を確認する。"
+          ],
+          "win": [
+            "Der Zug fährt los. Hinter dem Fenster verschwindet der Wald — und eine Stadt erscheint, deren Türen alle flüstern.",
+            "よくできました！時の時計を手に入れた。"
+          ],
+          "q": [
+            [
+              "新しい一日はいつ始まりますか？",
+              "Wann beginnt ein neuer Tag?",
+              "朝",
+              "夕方",
+              "昼ご飯の時",
+              "morning = Morgen.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "駅",
+              "Bahnhof"
+            ],
+            [
+              "朝",
+              "Morgen"
+            ],
+            [
+              "町",
+              "Stadt"
+            ],
+            [
+              "昨日",
+              "gestern"
+            ],
+            [
+              "行く",
+              "gehen"
+            ]
+          ],
+          "phrase": "私たちは駅に行きました。",
+          "lootNames": [
+            "Zeit-Uhr",
+            "時の時計"
+          ]
+        }
+      }
+    },
+    "tomorrow1": {
+      "title": [
+        "Die Stadt der vergessenen Wörter",
+        "忘れられた言葉の町"
+      ],
+      "desc": [
+        "Die Stadt hat alle Namen verloren. Häuser heißen „Ding“, der Brunnen heißt „Na du“, und ein Bürgermeister hält eine Rede an einen Toast. Finde die drei gestohlenen Wort-Siegel, bevor der Zug wieder abfährt.",
+        "町の名前が消えた。三つの印を見つけよう。"
+      ],
+      "bridge": [
+        "Die Bewohner zeigen Fiete einen geheimen Bergpfad. Dort wartet ein Drache.",
+        "住民が秘密の山道を教えてくれた。"
+      ],
+      "rooms": {
+        "tomorrow1-0": {
+          "name": [
+            "Namenmarkt",
+            "名前の市場"
+          ],
+          "body": [
+            "Milo verkauft Dinge, die er nicht benennen kann. Ein Kunde möchte Obst und bekommt stattdessen einen Regenschirm. Hilf ihm!",
+            "ミロは品物の名前を忘れた。お客さんは果物を欲しがっている。"
+          ],
+          "win": [
+            "Die Äpfel erhalten ihren Namen zurück. Milo schenkt dir ein Siegel. Der Regenschirm ist sehr erleichtert.",
+            "よくできました！食べ物の印を手に入れた。"
+          ],
+          "q": [
+            [
+              "どれが果物ですか？",
+              "Was ist eine Frucht?",
+              "りんご",
+              "椅子",
+              "鉛筆",
+              "Apfel.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "りんご",
+              "Apfel"
+            ],
+            [
+              "二",
+              "zwei"
+            ],
+            [
+              "果物",
+              "Obst"
+            ],
+            [
+              "市場",
+              "Markt"
+            ],
+            [
+              "買う",
+              "kaufen"
+            ]
+          ],
+          "phrase": "りんごが二つあります。",
+          "lootNames": [
+            "Siegel des Essens",
+            "食べ物の印"
+          ]
+        },
+        "tomorrow1-1": {
+          "name": [
+            "Bibliothek ohne Bücher",
+            "本のない図書館"
+          ],
+          "body": [
+            "Alba öffnet ein leeres Buch. Die Wörter für gestern, heute und morgen tanzen als kleine Gespenster durch die Luft. Fange das richtige Wort.",
+            "空っぽの本から昨日、今日、明日の言葉が飛び出した。"
+          ],
+          "win": [
+            "Ein Wort plumpst ins Buch. Auf einmal erscheinen ganze Geschichten. Das Siegel leuchtet blau.",
+            "よくできました！時の印を手に入れた。"
+          ],
+          "q": [
+            [
+              "今日の次の日は何ですか？",
+              "Wie heißt der Tag nach heute?",
+              "明日",
+              "昨日",
+              "月曜日",
+              "Morgen.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "明日",
+              "morgen"
+            ],
+            [
+              "昨日",
+              "gestern"
+            ],
+            [
+              "遊ぶ",
+              "spielen"
+            ],
+            [
+              "本",
+              "Buch"
+            ],
+            [
+              "図書館",
+              "Bibliothek"
+            ]
+          ],
+          "phrase": "昨日遊びました。",
+          "lootNames": [
+            "Siegel der Zeit",
+            "時の印"
+          ]
+        },
+        "tomorrow1-2": {
+          "name": [
+            "Garten der Stimmen",
+            "声の庭"
+          ],
+          "body": [
+            "Eine kleine Motte sitzt unter einer riesigen Sonnenblume. Sie hat Angst, etwas Falsches zu sagen. Fiete setzt sich neben sie.",
+            "小さな蛾が間違って話すのを怖がっている。フィーテが隣に座る。"
+          ],
+          "win": [
+            "Die Motte lächelt und schenkt Fiete das letzte Siegel. „Pass auf den Drachen auf. Er hat auch Angst, Fehler zu machen.“",
+            "よくできました！友情の印を手に入れた。"
+          ],
+          "q": [
+            [
+              "友達が悲しんでいます。何と言いますか？",
+              "Dein Freund ist traurig. Was kannst du sagen?",
+              "手伝うよ。",
+              "あっちへ行って。",
+              "私は時計です。",
+              "help = helfen.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "名前",
+              "Name"
+            ],
+            [
+              "庭",
+              "Garten"
+            ],
+            [
+              "声",
+              "Stimme"
+            ],
+            [
+              "手伝う",
+              "helfen"
+            ],
+            [
+              "尋ねる",
+              "fragen"
+            ]
+          ],
+          "phrase": "お名前は何ですか？",
+          "lootNames": [
+            "Siegel der Freundschaft",
+            "友情の印"
+          ]
+        },
+        "tomorrow1-3": {
+          "name": [
+            "Turm der tausend Türen",
+            "千の扉の塔"
+          ],
+          "body": [
+            "Drei Siegel passen in die Tür. Dahinter steht ein Schild: „ONLY WORDS CAN OPEN THIS DOOR.“ Die Stadt hält den Atem an.",
+            "三つの印が扉に合う。「言葉だけが扉を開ける」と書いてある。"
+          ],
+          "win": [
+            "Die Tür öffnet sich. Ein warmer Wind weht heraus. Die Karte zeigt einen Drachenberg. Am Himmel fehlt noch immer der nächste Morgen.",
+            "よくできました！星の地図を手に入れた。"
+          ],
+          "q": [
+            [
+              "鍵のかかった扉は何で開けますか？",
+              "Womit öffnet man eine abgeschlossene Tür?",
+              "鍵",
+              "ケーキ",
+              "雲",
+              "Schlüssel.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "鍵",
+              "Schlüssel"
+            ],
+            [
+              "ドア",
+              "Tür"
+            ],
+            [
+              "開ける",
+              "öffnen"
+            ],
+            [
+              "入る",
+              "hereinkommen"
+            ],
+            [
+              "塔",
+              "Turm"
+            ]
+          ],
+          "phrase": "入ってもいいですか？",
+          "lootNames": [
+            "Sternenkarte",
+            "星の地図"
+          ]
+        }
+      }
+    },
+    "tomorrow2": {
+      "title": [
+        "Der Drache, der morgen vergaß",
+        "明日を忘れた竜"
+      ],
+      "desc": [
+        "Fiete erreicht den Berg. Aus einer Höhle kommt kein Feuer, sondern eine leise Stimme: „I am sorry.“ Der Drache hat Morgen versteckt, weil er sich vor seinem ersten Schultag fürchtet. Finde Mut, Freundschaft und Hoffnung.",
+        "竜は初めての学校が怖くて明日を隠した。"
+      ],
+      "bridge": [
+        "Der Drache erinnert sich an ein weißes Haus am Waldrand. Dort beginnt die letzte Spur.",
+        "竜は森の端の白い家を思い出した。"
+      ],
+      "rooms": {
+        "tomorrow2-0": {
+          "name": [
+            "Echohöhle",
+            "こだまの洞窟"
+          ],
+          "body": [
+            "Das Echo wiederholt jede falsche Silbe und kichert. Fiete lacht mit. Ein Stein glitzert, wenn jemand mutig Englisch spricht.",
+            "こだまは間違いを繰り返す。勇気を出して話すと石が光る。"
+          ],
+          "win": [
+            "Der Stein wird warm. Das Echo sagt diesmal: „Well done!“ und verbeugt sich.",
+            "よくできました！勇気の石を手に入れた。"
+          ],
+          "q": [
+            [
+              "怖くても挑戦する人は？",
+              "Du hast Angst, versuchst es aber trotzdem. Du bist …",
+              "勇気がある",
+              "緑色だ",
+              "眠っている",
+              "mutig.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "勇敢な",
+              "mutig"
+            ],
+            [
+              "間違い",
+              "Fehler"
+            ],
+            [
+              "洞窟",
+              "Höhle"
+            ],
+            [
+              "でも",
+              "aber"
+            ],
+            [
+              "怖がっている",
+              "ängstlich"
+            ]
+          ],
+          "phrase": "間違えても大丈夫です。",
+          "lootNames": [
+            "Mutstein",
+            "勇気の石"
+          ]
+        },
+        "tomorrow2-1": {
+          "name": [
+            "See der leisen Wünsche",
+            "静かな願いの湖"
+          ],
+          "body": [
+            "Im Wasser sieht Fiete den Drachen allein im Klassenzimmer. Auf einem Blatt steht: „Will you sit with me?“ Fiete kann ihm antworten.",
+            "水面に教室で一人の竜が映る。メモに「一緒に座ってくれる？」とある。"
+          ],
+          "win": [
+            "Aus dem Wasser steigt ein goldenes Band. Die Spiegelung zeigt nun zwei Freunde statt eines einsamen Drachen.",
+            "よくできました！友情のリボンを手に入れた。"
+          ],
+          "q": [
+            [
+              "好きで信頼できる人は？",
+              "Ein Mensch, den du magst und dem du vertraust, ist ein …",
+              "友達",
+              "窓",
+              "川",
+              "Freund.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "友達",
+              "Freund"
+            ],
+            [
+              "湖",
+              "See"
+            ],
+            [
+              "願い",
+              "Wunsch"
+            ],
+            [
+              "一緒に",
+              "zusammen"
+            ],
+            [
+              "静かな",
+              "ruhig"
+            ]
+          ],
+          "phrase": "一緒に作業できます。",
+          "lootNames": [
+            "Freundschaftsband",
+            "友情のリボン"
+          ]
+        },
+        "tomorrow2-2": {
+          "name": [
+            "Sternenwerkstatt",
+            "星の工房"
+          ],
+          "body": [
+            "Nox repariert Sterne mit einem winzigen Schraubenzieher. Einer ist dunkel. Er braucht einen Satz über die Zukunft, um wieder zu leuchten.",
+            "ノックスが星を直している。一つだけ暗い星がある。"
+          ],
+          "win": [
+            "Der Stern leuchtet. Nox nickt. „Morgen muss nicht perfekt sein. Es muss nur kommen.“",
+            "よくできました！希望の星を手に入れた。"
+          ],
+          "q": [
+            [
+              "夜の空で光るものは？",
+              "Was leuchtet nachts am Himmel?",
+              "星",
+              "靴下",
+              "フォーク",
+              "Stern.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "星",
+              "Stern"
+            ],
+            [
+              "明日",
+              "morgen"
+            ],
+            [
+              "日",
+              "Tag"
+            ],
+            [
+              "できる",
+              "können"
+            ],
+            [
+              "空",
+              "Himmel"
+            ]
+          ],
+          "phrase": "明日は新しい一日です。",
+          "lootNames": [
+            "Hoffnungsstern",
+            "希望の星"
+          ]
+        },
+        "tomorrow2-3": {
+          "name": [
+            "Drachentor",
+            "竜の門"
+          ],
+          "body": [
+            "Der Drache hält eine kleine Sonne in seinen Pfoten. „What if I make a mistake?“ fragt er. Fiete legt die drei Geschenke vor ihn. Jetzt liegt es an dir.",
+            "竜が小さな太陽を持ち、間違えることを心配している。三つの贈り物を渡そう。"
+          ],
+          "win": [
+            "Der Drache lässt die Sonne frei. Zum ersten Mal seit sieben Montagen wird es Dienstag. Im Schulbus sitzt ein kleiner Drache neben einem Fuchs. Fiete winkt dir zu: „See you tomorrow!“",
+            "よくできました！明日の星を手に入れた。"
+          ],
+          "q": [
+            [
+              "竜がありがとうと言いました。何と答えますか？",
+              "Der Drache sagt Danke. Was antwortest du?",
+              "どういたしまして。",
+              "お腹が空きました。",
+              "おやすみなさい。",
+              "Gern geschehen.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "ようこそ",
+              "willkommen"
+            ],
+            [
+              "試す",
+              "versuchen"
+            ],
+            [
+              "竜",
+              "Drache"
+            ],
+            [
+              "一緒に",
+              "zusammen"
+            ],
+            [
+              "学校",
+              "Schule"
+            ]
+          ],
+          "phrase": "もう一度やってみましょう。",
+          "lootNames": [
+            "Morgen-Stern",
+            "明日の星"
+          ]
+        }
+      }
+    },
+    "house": {
+      "title": [
+        "Das Haus am Waldrand",
+        "森の端の家"
+      ],
+      "desc": [
+        "Der gerettete Drache zeigt Fiete eine Karte. Unter einem verlassenen Haus liegt das Archiv des Wortwächters.",
+        "廃屋の下には番人の文書館がある。"
+      ],
+      "bridge": [
+        "Das Licht der Laterne enthüllt einen Tunnel in ein unterirdisches Königreich.",
+        "ランタンの光が地下への道を照らした。"
+      ],
+      "rooms": {
+        "house-0": {
+          "name": [
+            "Das weiße Haus",
+            "白い家"
+          ],
+          "body": [
+            "Ein weißes Haus steht verlassen am Waldrand. Neben der Tür ist ein rostiger Briefkasten. Eine Inschrift sagt: The first clue is in the mailbox.",
+            "森の端に白い家とさびた郵便受けがある。最初の手がかりは郵便受けの中だ。"
+          ],
+          "win": [
+            "Im Briefkasten liegt ein Zettel: Die Laterne ist im Schuppen. Das Fenster führt ins Haus.",
+            "よくできました！家のメモを手に入れた。"
+          ],
+          "q": [
+            [
+              "何を開けますか？",
+              "Wo ist der erste Hinweis?",
+              "郵便受けを開ける",
+              "空を開ける",
+              "ドアを食べる",
+              "Mailbox heißt Briefkasten.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "郵便受け",
+              "Briefkasten"
+            ],
+            [
+              "手紙",
+              "Brief"
+            ],
+            [
+              "白い",
+              "weiß"
+            ],
+            [
+              "窓",
+              "Fenster"
+            ],
+            [
+              "後ろ",
+              "hinter"
+            ]
+          ],
+          "phrase": "郵便受けを開けてください。",
+          "lootNames": [
+            "Hausnotiz",
+            "家のメモ"
+          ]
+        },
+        "house-1": {
+          "name": [
+            "Der Schuppen",
+            "物置"
+          ],
+          "body": [
+            "Im Schuppen liegt eine Laterne auf einer Werkbank. Du wirst sie unten brauchen.",
+            "作業台の上にランタンがある。地下で必要になる。"
+          ],
+          "win": [
+            "Du nimmst die Laterne und eine Schachtel Streichhölzer.",
+            "よくできました！ランタンとマッチを手に入れた。"
+          ],
+          "q": [
+            [
+              "何を持っていきますか？",
+              "Nimm die Laterne mit.",
+              "ランタンを取る",
+              "屋根を落とす",
+              "マッチを食べる",
+              "Take heißt nehmen.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "物置",
+              "Schuppen"
+            ],
+            [
+              "ランタン",
+              "Laterne"
+            ],
+            [
+              "マッチ",
+              "Streichholz"
+            ],
+            [
+              "取る",
+              "nehmen"
+            ],
+            [
+              "火をつける",
+              "anzünden"
+            ]
+          ],
+          "phrase": "ランタンを取ってください。",
+          "lootNames": [
+            "Laterne mit Streichhölzern",
+            "ランタンとマッチ"
+          ]
+        },
+        "house-2": {
+          "name": [
+            "Das Wohnzimmer",
+            "居間"
+          ],
+          "body": [
+            "Das Fenster ist offen. Im Wohnzimmer liegt ein Teppich. Auf dem Zettel steht: Look under the rug.",
+            "窓が開いている。床にじゅうたんがある。「じゅうたんの下を見よ」と書いてある。"
+          ],
+          "win": [
+            "Unter dem Teppich ist eine Falltür. Du öffnest sie.",
+            "よくできました！開いた床の扉を手に入れた。"
+          ],
+          "q": [
+            [
+              "じゅうたんをどうしますか？",
+              "Was tust du mit dem Teppich?",
+              "じゅうたんを動かす",
+              "空を閉じる",
+              "椅子を読む",
+              "Under bedeutet unter. Move heißt bewegen.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "じゅうたん",
+              "Teppich"
+            ],
+            [
+              "床",
+              "Fußboden"
+            ],
+            [
+              "下",
+              "unter"
+            ],
+            [
+              "動かす",
+              "bewegen"
+            ],
+            [
+              "床の扉",
+              "Falltür"
+            ]
+          ],
+          "phrase": "じゅうたんは床にあります。",
+          "lootNames": [
+            "Offene Falltür",
+            "開いた床の扉"
+          ]
+        },
+        "house-3": {
+          "name": [
+            "Der dunkle Keller",
+            "暗い地下室"
+          ],
+          "body": [
+            "Eine Treppe führt tief hinunter. Es ist dunkel. Deine Laterne und die Streichhölzer sind im Rucksack.",
+            "階段は地下に続く。かばんにはランタンとマッチがある。"
+          ],
+          "win": [
+            "Die Laterne erhellt einen Tunnel. An der Wand steht: The words are not lost. They are locked away.",
+            "よくできました！明かりのついたランタンを手に入れた。"
+          ],
+          "q": [
+            [
+              "暗い場所でどうしますか？",
+              "Mach Licht.",
+              "ランタンに火をつける",
+              "ランタンを閉じる",
+              "手紙を投げる",
+              "Light kann als Verb anzünden bedeuten.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "階段",
+              "Treppe"
+            ],
+            [
+              "暗い",
+              "dunkel"
+            ],
+            [
+              "ランタン",
+              "Laterne"
+            ],
+            [
+              "光",
+              "Licht"
+            ],
+            [
+              "下へ",
+              "hinunter"
+            ]
+          ],
+          "phrase": "ランタンに火をつけてください。",
+          "lootNames": [
+            "Brennende Laterne",
+            "明かりのついたランタン"
+          ]
+        }
+      }
+    },
+    "below": {
+      "title": [
+        "Das unterirdische Königreich",
+        "地下の王国"
+      ],
+      "desc": [
+        "Die Tunnel verzweigen sich. Drei Mechanismen sichern das Tor zum Archiv.",
+        "三つの仕掛けが文書館を守る。"
+      ],
+      "bridge": [
+        "Das Archivtor steht offen. Jetzt wird Fiete den Wortwächter endlich treffen.",
+        "文書館の門が開いた。"
+      ],
+      "rooms": {
+        "below-0": {
+          "name": [
+            "Der unterirdische Fluss",
+            "地下の川"
+          ],
+          "body": [
+            "Eine wacklige Brücke überspannt einen Fluss. Ein Seil liegt am Ufer. Die Warnung lautet: Tie the rope to the bridge before you cross.",
+            "橋がぐらぐらしている。岸にロープがある。渡る前にロープを橋に結ぼう。"
+          ],
+          "win": [
+            "Die Brücke ist sicher. Auf der anderen Seite findest du eine Kupfermünze.",
+            "よくできました！銅貨を手に入れた。"
+          ],
+          "q": [
+            [
+              "橋を安全にするには？",
+              "Sichere die Brücke.",
+              "ロープを橋に結ぶ",
+              "ロープを切る",
+              "川に飛び込む",
+              "Tie bedeutet festbinden.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "川",
+              "Fluss"
+            ],
+            [
+              "ロープ",
+              "Seil"
+            ],
+            [
+              "橋",
+              "Brücke"
+            ],
+            [
+              "結ぶ",
+              "festbinden"
+            ],
+            [
+              "渡る",
+              "überqueren"
+            ]
+          ],
+          "phrase": "ロープを橋に結んでください。",
+          "lootNames": [
+            "Kupfermünze",
+            "銅貨"
+          ]
+        },
+        "below-1": {
+          "name": [
+            "Die vergessene Bibliothek",
+            "忘れられた図書館"
+          ],
+          "body": [
+            "Ein silberner Spiegel hängt über einem Schreibtisch. Die Inschrift sagt: What you seek is behind your own reflection.",
+            "机の上に銀の鏡がある。探しているものは鏡の後ろにある。"
+          ],
+          "win": [
+            "Hinter dem Spiegel steckt ein silberner Schlüssel.",
+            "よくできました！銀の鍵を手に入れた。"
+          ],
+          "q": [
+            [
+              "どこを調べますか？",
+              "Wo ist der Schlüssel versteckt?",
+              "鏡の後ろを見る",
+              "川の下を見る",
+              "床を読む",
+              "Reflection bedeutet Spiegelbild. Behind heißt hinter.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "鏡",
+              "Spiegel"
+            ],
+            [
+              "鏡に映った像",
+              "Spiegelbild"
+            ],
+            [
+              "後ろ",
+              "hinter"
+            ],
+            [
+              "銀色の",
+              "silbern"
+            ],
+            [
+              "鍵",
+              "Schlüssel"
+            ]
+          ],
+          "phrase": "鏡の後ろを見てください。",
+          "lootNames": [
+            "Silberschlüssel",
+            "銀の鍵"
+          ]
+        },
+        "below-2": {
+          "name": [
+            "Die Wortmaschine",
+            "言葉の機械"
+          ],
+          "body": [
+            "Eine Maschine hat ein großes Rad. Auf dem Rad steht: Turn the wheel clockwise. Three little bells ring when it moves.",
+            "大きな車輪に「時計回りに回せ」と書いてある。"
+          ],
+          "win": [
+            "Die Maschine druckt einen Streifen mit einem Stern.",
+            "よくできました！星の帯を手に入れた。"
+          ],
+          "q": [
+            [
+              "車輪をどちらに回しますか？",
+              "Drehe das Rad richtig.",
+              "車輪を時計回りに回す",
+              "車輪を左に回す",
+              "車輪を壊す",
+              "Clockwise = im Uhrzeigersinn.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "車輪",
+              "Rad"
+            ],
+            [
+              "回す",
+              "drehen"
+            ],
+            [
+              "時計回りに",
+              "im Uhrzeigersinn"
+            ],
+            [
+              "機械",
+              "Maschine"
+            ],
+            [
+              "三",
+              "drei"
+            ]
+          ],
+          "phrase": "車輪を時計回りに回してください。",
+          "lootNames": [
+            "Sternstreifen",
+            "星の帯"
+          ]
+        },
+        "below-3": {
+          "name": [
+            "Das Archivtor",
+            "文書館の門"
+          ],
+          "body": [
+            "Die Münze und der Sternstreifen passen in zwei Vertiefungen. Ein silbernes Schloss bleibt übrig.",
+            "硬貨と星の帯が二つの穴に合う。銀の錠が残った。"
+          ],
+          "win": [
+            "Das Tor öffnet sich. Ein Chor aus vergessenen Wörtern flüstert Fietes Namen.",
+            "よくできました！文書館への入口を手に入れた。"
+          ],
+          "q": [
+            [
+              "門の錠をどう開けますか？",
+              "Öffne das Schloss mit dem Schlüssel.",
+              "鍵を錠に入れる",
+              "硬貨を川に入れる",
+              "鍵を食べる",
+              "Put … in … bedeutet etwas hineinstecken.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "錠",
+              "Schloss"
+            ],
+            [
+              "鍵",
+              "Schlüssel"
+            ],
+            [
+              "入れる",
+              "hineinstecken"
+            ],
+            [
+              "門",
+              "Tor"
+            ],
+            [
+              "開ける",
+              "öffnen"
+            ]
+          ],
+          "phrase": "鍵を錠に入れてください。",
+          "lootNames": [
+            "Archivzugang",
+            "文書館への入口"
+          ]
+        }
+      }
+    },
+    "keeper": {
+      "title": [
+        "Das Geheimnis des Wortwächters",
+        "言葉の番人の秘密"
+      ],
+      "desc": [
+        "Der Wortwächter will Streit verhindern. Doch ohne Sprache verschwinden auch Freundschaft und Erinnerungen.",
+        "番人は争いをなくしたいが、言葉なしでは思い出も消える。"
+      ],
+      "bridge": [
+        "Die Geschichte ist gerettet. Fiete kann jederzeit in den Wald zurückkehren.",
+        "物語は救われた。森へ戻ろう。"
+      ],
+      "rooms": {
+        "keeper-0": {
+          "name": [
+            "Die Halle der Erinnerungen",
+            "思い出の広間"
+          ],
+          "body": [
+            "Schwebende Bücher flüstern. Das Schild sagt: Listen to the lost words. Fiete hört seine Freunde rufen.",
+            "空中に浮かぶ本がささやく。標識にはなくなった言葉を聞けとある。"
+          ],
+          "win": [
+            "Ein Buch zeigt, dass der Wortwächter früher selbst ausgelacht wurde.",
+            "よくできました！思い出の本を手に入れた。"
+          ],
+          "q": [
+            [
+              "何をしますか？",
+              "Höre den Wörtern zu.",
+              "なくなった言葉を聞く",
+              "本を燃やす",
+              "目を閉じる",
+              "Listen to = zuhören.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "図書館",
+              "Bibliothek"
+            ],
+            [
+              "思い出",
+              "Erinnerung"
+            ],
+            [
+              "言葉",
+              "Wort"
+            ],
+            [
+              "声",
+              "Stimme"
+            ],
+            [
+              "聞く",
+              "zuhören"
+            ]
+          ],
+          "phrase": "なくなった言葉を聞いてください。",
+          "lootNames": [
+            "Buch der Erinnerungen",
+            "思い出の本"
+          ]
+        },
+        "keeper-1": {
+          "name": [
+            "Die Glockenhalle",
+            "鐘の広間"
+          ],
+          "body": [
+            "Zwei Glocken stehen vor einer Tür. Die Anweisung lautet: Ring the bell twice, then wait.",
+            "扉の前に二つの鐘がある。「鐘を二回鳴らして待て」と書いてある。"
+          ],
+          "win": [
+            "Zwei Töne erklingen. Die Tür zum Wortwächter öffnet sich.",
+            "よくできました！思い出の音を手に入れた。"
+          ],
+          "q": [
+            [
+              "正しい命令はどれですか？",
+              "Wie oft sollst du läuten?",
+              "鐘を二回鳴らす",
+              "鐘を一回鳴らす",
+              "鐘を三回鳴らす",
+              "Twice bedeutet zweimal.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "鐘",
+              "Glocke"
+            ],
+            [
+              "鳴らす",
+              "läuten"
+            ],
+            [
+              "静かな",
+              "ruhig"
+            ],
+            [
+              "前",
+              "vor"
+            ],
+            [
+              "後",
+              "nach"
+            ]
+          ],
+          "phrase": "鐘を二回鳴らしてください。",
+          "lootNames": [
+            "Klang der Erinnerung",
+            "思い出の音"
+          ]
+        },
+        "keeper-2": {
+          "name": [
+            "Der Wortwächter",
+            "言葉の番人"
+          ],
+          "body": [
+            "Eine kleine Gestalt sitzt zwischen Bergen von Wörtern. „People fight when they disagree“, sagt sie. Fiete kann ihr zeigen, dass man auch freundlich verschiedener Meinung sein kann.",
+            "番人は意見が違うと人は争うと言う。違う意見を持っても優しくできると伝えよう。"
+          ],
+          "win": [
+            "Der Wortwächter lächelt zum ersten Mal. Er reicht Fiete einen Schlüssel aus Papier.",
+            "よくできました！紙の鍵を手に入れた。"
+          ],
+          "q": [
+            [
+              "何と言えばいいですか？",
+              "Antworte freundlich.",
+              "意見が違っても優しくできます。",
+              "誰も話してはいけません。",
+              "本を盗みます。",
+              "Disagree = nicht einer Meinung sein. Kind = freundlich.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "約束",
+              "Versprechen"
+            ],
+            [
+              "理解する",
+              "verstehen"
+            ],
+            [
+              "異なる",
+              "verschieden"
+            ],
+            [
+              "賛成する",
+              "zustimmen"
+            ],
+            [
+              "優しい",
+              "freundlich"
+            ]
+          ],
+          "phrase": "意見が違っても優しくできます。",
+          "lootNames": [
+            "Papierschlüssel",
+            "紙の鍵"
+          ]
+        },
+        "keeper-3": {
+          "name": [
+            "Das Herz der Sprache",
+            "言葉の心"
+          ],
+          "body": [
+            "Im Herzen des Archivs schlägt ein Kristall. Alle verlorenen Wörter warten auf Freiheit. Der Wortwächter nickt: „You decide.“",
+            "文書館の中心で結晶が光る。なくなった言葉が解放されるのを待っている。"
+          ],
+          "win": [
+            "Die Wörter fliegen wie Glühwürmchen in den Wald. Die Bewohner erinnern sich wieder aneinander. Der Wortwächter erhält einen Platz in Albas Bibliothek. Und Fiete? Er bekommt endlich einen freien Dienstag.",
+            "よくできました！言葉の心を手に入れた。"
+          ],
+          "q": [
+            [
+              "言葉をどうしますか？",
+              "Gib die Wörter zurück.",
+              "言葉を返す",
+              "言葉を閉じ込める",
+              "言葉を隠す",
+              "Give back bedeutet zurückgeben.",
+              "場面をもう一度読んで、何が必要か考えよう。"
+            ]
+          ],
+          "words": [
+            [
+              "返す",
+              "zurückgeben"
+            ],
+            [
+              "思い出す",
+              "sich erinnern"
+            ],
+            [
+              "分け合う",
+              "teilen"
+            ],
+            [
+              "未来",
+              "Zukunft"
+            ],
+            [
+              "選ぶ",
+              "wählen"
+            ]
+          ],
+          "phrase": "言葉を返してください。",
+          "lootNames": [
+            "Herz der Sprache",
+            "言葉の心"
+          ]
+        }
+      }
+    }
+  }
 }
