@@ -21689,7 +21689,7 @@
         "kind": "gap",
         "level": "A1",
         "prompt": "我 有 一 只 ___。",
-        "translation": "Da ist eine Katze.",
+        "translation": "Ich habe eine Katze.",
         "answer": "猫",
         "tokens": [
           "猫"
@@ -22509,7 +22509,7 @@
   "schoolGapDE": [
     "Ich bin Schüler.",
     "Ich trinke Wasser.",
-    "Da ist eine Katze.",
+    "Ich habe eine Katze.",
     "Ich lese ein Buch.",
     "Ich gehe zur Schule.",
     "Das ist ein Buch."
@@ -22517,7 +22517,7 @@
   "schoolGrammar": [
     "Ich bin Schüler.",
     "Ich trinke Wasser.",
-    "Da ist eine Katze.",
+    "Ich habe eine Katze.",
     "Ich lese ein Buch.",
     "Ich gehe zur Schule.",
     "Das ist ein Buch."
