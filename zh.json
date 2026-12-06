@@ -21749,7 +21749,74 @@
   "mini": {},
   "commands": {},
   "commandForms": {},
-  "phraseDE": [],
+  "phraseDE": [
+    [
+      "Ich habe einen Brief gefunden.",
+      "Kannst du mir helfen?",
+      "Das ist mein Zuhause.",
+      "Wir sind bereit loszugehen."
+    ],
+    [
+      "Ich heiße Fiete.",
+      "Ich hätte gern etwas Brot.",
+      "Wo ist das Schloss?",
+      "Vielen Dank."
+    ],
+    [
+      "Ich brauche etwas Hilfe.",
+      "Biege nach links ab.",
+      "Der Schlüssel ist in der Kiste.",
+      "Hier ist der Schlüssel."
+    ],
+    [
+      "Ich brauche eine Fahrkarte.",
+      "Es ist acht Uhr.",
+      "Ich möchte nach Hause gehen.",
+      "Bitte halte den Zug an."
+    ],
+    [
+      "Was ist hier passiert?",
+      "Ich hätte gern das blaue Buch.",
+      "Wörter sind für alle da.",
+      "Wir werden für immer Freunde sein."
+    ],
+    [
+      "Alba liest einen Brief.",
+      "Die Brücke ist gesperrt.",
+      "Ich hätte gern einen Apfel.",
+      "Wir gingen zum Bahnhof."
+    ],
+    [
+      "Ich habe zwei Äpfel.",
+      "Ich habe gestern gespielt.",
+      "Wie heißt du?",
+      "Darf ich hereinkommen?"
+    ],
+    [
+      "Fehler sind in Ordnung.",
+      "Wir können zusammenarbeiten.",
+      "Morgen ist ein neuer Tag.",
+      "Wir können es noch einmal versuchen."
+    ],
+    [
+      "Öffne den Briefkasten.",
+      "Nimm die Laterne.",
+      "Der Teppich liegt auf dem Boden.",
+      "Zünde die Laterne an."
+    ],
+    [
+      "Binde das Seil an der Brücke fest.",
+      "Schau hinter den Spiegel.",
+      "Drehe das Rad im Uhrzeigersinn.",
+      "Stecke den Schlüssel ins Schloss."
+    ],
+    [
+      "Höre den verlorenen Wörtern zu.",
+      "Läute die Glocke zweimal.",
+      "Wir können verschiedener Meinung und freundlich sein.",
+      "Gib die Wörter zurück."
+    ]
+  ],
   "schoolGapDE": [
     "Ich bin Schüler.",
     "Ich trinke Wasser.",
@@ -21798,5 +21865,2470 @@
     "Script worlds – development preview": "文字世界·开发版",
     "Fiete’s language adventure · Offline": "菲特的语言冒险 · 离线"
   },
-  "campaignText": {}
+  "campaignText": {
+    "post": {
+      "title": [
+        "Fietes Dorf",
+        "菲特村"
+      ],
+      "desc": [
+        "Ein Brief ohne Adresse setzt alles in Bewegung.",
+        "一封没有地址的信开启了冒险。"
+      ],
+      "bridge": [
+        "Die Mondkarte trägt ein Zeichen: eine goldene Eichel. Fiete folgt der Spur.",
+        "月亮地图指向金橡果。"
+      ],
+      "rooms": {
+        "post-0": {
+          "name": [
+            "Der Brief ohne Namen",
+            "无名的信"
+          ],
+          "body": [
+            "In der Nacht hat jemand einen Brief unter Fietes Tür geschoben. Er ist leer, bis Mondlicht darauf fällt. Alba erkennt ein seltsames Siegel.",
+            "夜里，有人把一封信塞进菲特的门下。月光照上去，出现了神秘的印记。"
+          ],
+          "win": [
+            "Genau! Die Mondpost besucht nur Leute, die bereit für ein Geheimnis sind.",
+            "做得好！你得到了月亮信。"
+          ],
+          "q": [
+            [
+              "你在哪里找到这封信？",
+              "Wo hast du den Brief gefunden?",
+              "在我家门口。",
+              "在河里。",
+              "在月亮上。",
+              "Vor meiner Tür.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "信",
+              "Brief"
+            ],
+            [
+              "门",
+              "Tür"
+            ],
+            [
+              "房子",
+              "Haus"
+            ],
+            [
+              "名字",
+              "Name"
+            ],
+            [
+              "找到",
+              "finden"
+            ]
+          ],
+          "phrase": "我找到了一封信。",
+          "lootNames": [
+            "Mondbrief",
+            "月亮信"
+          ]
+        },
+        "post-1": {
+          "name": [
+            "Der Rabe, der keine Geheimnisse mag",
+            "不爱秘密的乌鸦"
+          ],
+          "body": [
+            "Nox trägt eine winzige Posttasche. Er gibt zu, dass er die Briefe seit hundert Jahren austrägt. Aber heute fehlt ein einziges Wort auf jeder Adresse.",
+            "诺克斯送信已经一百年了。今天每个地址都少了一个词。"
+          ],
+          "win": [
+            "Such Milo. Er sammelt Wörter, die andere verlieren.",
+            "做得好！你得到了乌鸦羽毛。"
+          ],
+          "q": [
+            [
+              "你能帮我找到丢失的词吗？",
+              "Kannst du mir helfen, das fehlende Wort zu finden?",
+              "当然，我可以帮忙。",
+              "我是三明治。",
+              "我看不见大海。",
+              "Natürlich kann ich helfen.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "乌鸦",
+              "Rabe"
+            ],
+            [
+              "词语",
+              "Wort"
+            ],
+            [
+              "帮助",
+              "Hilfe"
+            ],
+            [
+              "包",
+              "Tasche"
+            ],
+            [
+              "缺少",
+              "fehlend"
+            ]
+          ],
+          "phrase": "你能帮我吗？",
+          "lootNames": [
+            "Rabenfeder",
+            "乌鸦羽毛"
+          ]
+        },
+        "post-2": {
+          "name": [
+            "Die Sammlung verlorener Wörter",
+            "丢失的词语"
+          ],
+          "body": [
+            "Milo hat ein Glas voller winziger leuchtender Wörter. Eines davon kann einen Brief nach Hause bringen. Auf dem Glas steht: The place where you belong.",
+            "米洛的瓶子里装着发光的词语。瓶上写着：你归属的地方。"
+          ],
+          "win": [
+            "Ja! Ein Zuhause ist mehr als ein Haus. Bring dieses Wort zurück zu Alba.",
+            "做得好！你得到了词语瓶。"
+          ],
+          "q": [
+            [
+              "你归属的地方是什么？",
+              "Welches Wort bezeichnet den Ort, an den du gehörst?",
+              "家",
+              "勺子",
+              "云",
+              "Zuhause",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "家",
+              "Zuhause"
+            ],
+            [
+              "勺子",
+              "Löffel"
+            ],
+            [
+              "云",
+              "Wolke"
+            ],
+            [
+              "地方",
+              "Ort"
+            ],
+            [
+              "属于",
+              "dazugehören"
+            ]
+          ],
+          "phrase": "这是我的家。",
+          "lootNames": [
+            "Wortglas",
+            "词语瓶"
+          ]
+        },
+        "post-3": {
+          "name": [
+            "Eine Adresse für den Mond",
+            "月亮的地址"
+          ],
+          "body": [
+            "Alba öffnet den Brief. Darin ist keine Nachricht, sondern eine Karte mit einem winzigen Stern. Die Mondpost hat Fiete nicht zufällig gewählt: Der Mondwald braucht jemanden, der verlorene Wörter findet.",
+            "阿尔巴打开信，里面是一张带星星的地图。月光森林需要帮助。"
+          ],
+          "win": [
+            "Dann gehört der Wald dir. Willkommen bei der Mondpost, Fiete!",
+            "做得好！你得到了月亮地图。"
+          ],
+          "q": [
+            [
+              "你准备好开始下一次冒险了吗？",
+              "Bist du bereit für dein nächstes Abenteuer?",
+              "准备好了，出发吧！",
+              "苹果是绿色的。",
+              "在床底下。",
+              "Ja, los geht’s!",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "地图",
+              "Karte"
+            ],
+            [
+              "星星",
+              "Stern"
+            ],
+            [
+              "准备好了",
+              "bereit"
+            ],
+            [
+              "走",
+              "gehen"
+            ],
+            [
+              "冒险",
+              "Abenteuer"
+            ]
+          ],
+          "phrase": "我们准备好出发了。",
+          "lootNames": [
+            "Mondkarte",
+            "月亮地图"
+          ]
+        }
+      }
+    },
+    "acorn": {
+      "title": [
+        "Die goldene Eichel",
+        "金橡果"
+      ],
+      "desc": [
+        "Die Mondkarte führt tief in den Zauberwald.",
+        "月亮地图通向魔法森林深处。"
+      ],
+      "bridge": [
+        "Die Eichel leuchtet – doch der Mond verschwindet. Wer hat die Nacht verändert?",
+        "橡果发光，月亮却消失了。"
+      ],
+      "rooms": {
+        "acorn-0": {
+          "name": [
+            "Die Eule am Waldweg",
+            "森林小路上的猫头鹰"
+          ],
+          "body": [
+            "Fiete findet eine geheimnisvolle Karte. Eine Eule bewacht den ersten Weg. Sie möchte wissen, wie Fiete heißt.",
+            "菲特找到一张神秘地图。猫头鹰想知道他的名字。"
+          ],
+          "win": [
+            "Das Fundstück ist gesichert. Die Spur führt weiter.",
+            "做得好！你得到了森林钥匙。"
+          ],
+          "q": [
+            [
+              "你叫什么名字？",
+              "Sage, wie du heißt.",
+              "我叫菲特。",
+              "我饿了。",
+              "早上好。",
+              "Sage, wie du heißt.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "你好",
+              "Hallo"
+            ],
+            [
+              "名字",
+              "Name"
+            ],
+            [
+              "猫头鹰",
+              "Eule"
+            ],
+            [
+              "朋友",
+              "Freund"
+            ],
+            [
+              "森林",
+              "Wald"
+            ]
+          ],
+          "phrase": "我叫菲特。",
+          "lootNames": [
+            "Waldschlüssel",
+            "森林钥匙"
+          ]
+        },
+        "acorn-1": {
+          "name": [
+            "Die Bäckerei",
+            "面包店"
+          ],
+          "body": [
+            "Im Dorf knurrt Fietes Magen. Die Bäckerin kennt den nächsten Hinweis. Bitte sie um Brot.",
+            "菲特饿了。面包师知道下一条线索，请她给你面包。"
+          ],
+          "win": [
+            "Das Fundstück ist gesichert. Die Spur führt weiter.",
+            "做得好！你得到了面包。"
+          ],
+          "q": [
+            [
+              "你想吃什么？",
+              "Bitte um Brot.",
+              "请给我一些面包。",
+              "我住在伦敦。",
+              "我有一只猫。",
+              "Bitte um Brot.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "面包",
+              "Brot"
+            ],
+            [
+              "牛奶",
+              "Milch"
+            ],
+            [
+              "饿",
+              "hungrig"
+            ],
+            [
+              "请",
+              "bitte"
+            ],
+            [
+              "吃",
+              "essen"
+            ]
+          ],
+          "phrase": "我想要一些面包。",
+          "lootNames": [
+            "Brot",
+            "面包"
+          ]
+        },
+        "acorn-2": {
+          "name": [
+            "Die Froschbrücke",
+            "青蛙桥"
+          ],
+          "body": [
+            "Ein Frosch bewacht die Brücke. Fiete muss nach dem Weg fragen, um zum Schloss zu gelangen.",
+            "青蛙守着桥。菲特需要问去城堡的路。"
+          ],
+          "win": [
+            "Das Fundstück ist gesichert. Die Spur führt weiter.",
+            "做得好！你得到了指南针。"
+          ],
+          "q": [
+            [
+              "你需要什么？",
+              "Frage nach dem Schloss.",
+              "城堡在哪里？",
+              "我喜欢奶酪。",
+              "天气很冷。",
+              "Frage nach dem Schloss.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "桥",
+              "Brücke"
+            ],
+            [
+              "城堡",
+              "Schloss"
+            ],
+            [
+              "哪里",
+              "wo"
+            ],
+            [
+              "左边",
+              "links"
+            ],
+            [
+              "右边",
+              "rechts"
+            ]
+          ],
+          "phrase": "城堡在哪里？",
+          "lootNames": [
+            "Kompass",
+            "指南针"
+          ]
+        },
+        "acorn-3": {
+          "name": [
+            "Das Schloss",
+            "城堡"
+          ],
+          "body": [
+            "Hinter der Brücke findet Fiete die goldene Eichel. Die Eule hat ihm geholfen. Bedanke dich bei ihr!",
+            "菲特在桥后找到了金橡果。猫头鹰帮了他，快道谢吧。"
+          ],
+          "win": [
+            "Das Fundstück ist gesichert. Die Spur führt weiter.",
+            "做得好！你得到了金橡果。"
+          ],
+          "q": [
+            [
+              "请向猫头鹰道谢。",
+              "Bedanke dich.",
+              "非常感谢！",
+              "我困了。",
+              "现在几点？",
+              "Bedanke dich.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "谢谢",
+              "Danke"
+            ],
+            [
+              "橡果",
+              "Eichel"
+            ],
+            [
+              "金色的",
+              "golden"
+            ],
+            [
+              "高兴",
+              "glücklich"
+            ],
+            [
+              "宝藏",
+              "Schatz"
+            ]
+          ],
+          "phrase": "非常感谢。",
+          "lootNames": [
+            "Goldene Eichel",
+            "金橡果"
+          ]
+        }
+      }
+    },
+    "night": {
+      "title": [
+        "Die gestohlene Nacht",
+        "被偷走的夜晚"
+      ],
+      "desc": [
+        "Der Mond ist verschwunden. Folge einer Spur aus silbernen Federn.",
+        "跟着银色羽毛寻找月亮。"
+      ],
+      "bridge": [
+        "Am Observatorium findet Fiete eine Fahrkarte von gestern.",
+        "天文台里找到了昨天的车票。"
+      ],
+      "rooms": {
+        "night-0": {
+          "name": [
+            "Ein Brief um Mitternacht",
+            "午夜来信"
+          ],
+          "body": [
+            "Um Mitternacht verstummen alle Grillen. Eine silberne Feder fällt auf Fietes Bett. Daran hängt ein Zettel. Die Eule wartet am alten Brunnen. Sag ihr, dass du Hilfe brauchst.",
+            "午夜，银色羽毛落到菲特的床上。阿尔巴在古井边等着他。"
+          ],
+          "win": [
+            "Fiete erhält silberne Feder. Die Geschichte geht weiter.",
+            "做得好！你得到了银色羽毛。"
+          ],
+          "q": [
+            [
+              "你需要什么？",
+              "Was brauchst du?",
+              "我需要帮助。",
+              "我是一棵树。",
+              "面包是热的。",
+              "Ich brauche Hilfe.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "夜晚",
+              "Nacht"
+            ],
+            [
+              "羽毛",
+              "Feder"
+            ],
+            [
+              "月亮",
+              "Mond"
+            ],
+            [
+              "帮助",
+              "Hilfe"
+            ],
+            [
+              "井",
+              "Brunnen"
+            ]
+          ],
+          "phrase": "我需要一点帮助。",
+          "lootNames": [
+            "silberne Feder",
+            "银色羽毛"
+          ]
+        },
+        "night-1": {
+          "name": [
+            "Die Brücke ohne Schatten",
+            "没有影子的桥"
+          ],
+          "body": [
+            "Ein Frosch hält eine Laterne hoch. Im Nebel gibt es zwei Wege. Auf der Karte steht: links. Nur wenn Fiete die Richtung richtig nennt, lässt der Frosch ihn über die Brücke.",
+            "雾中有两条路，地图上写着左边。"
+          ],
+          "win": [
+            "Fiete erhält Laterne. Die Geschichte geht weiter.",
+            "做得好！你得到了灯笼。"
+          ],
+          "q": [
+            [
+              "你想往哪边走？",
+              "Wohin möchtest du gehen?",
+              "往左边。",
+              "往右边。",
+              "回家。",
+              "Nach links.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "桥",
+              "Brücke"
+            ],
+            [
+              "影子",
+              "Schatten"
+            ],
+            [
+              "雾",
+              "Nebel"
+            ],
+            [
+              "左边",
+              "links"
+            ],
+            [
+              "右边",
+              "rechts"
+            ]
+          ],
+          "phrase": "请向左转。",
+          "lootNames": [
+            "Laterne",
+            "灯笼"
+          ]
+        },
+        "night-2": {
+          "name": [
+            "Das Haus der tickenden Türen",
+            "滴答响的门"
+          ],
+          "body": [
+            "Hinter einer Tür sitzt ein mechanischer Rabe. Er hat Angst, dass jemand ihn für den Dieb hält. Er zeigt auf eine Kiste. Darin liegt ein goldenes Zahnrad und ein kleiner Schlüssel. Der Rabe gibt Fiete den Schlüssel. Frage, wem das Zahnrad gehört.",
+            "机械乌鸦指着一个盒子，里面有金色齿轮和一把小钥匙。"
+          ],
+          "win": [
+            "Fiete erhält Messingrad. Die Geschichte geht weiter.",
+            "做得好！你得到了黄铜齿轮。"
+          ],
+          "q": [
+            [
+              "看，一个金色齿轮！",
+              "Sieh mal, ein goldenes Zahnrad!",
+              "它是谁的？",
+              "我的床在哪里？",
+              "我在吃苹果。",
+              "Wem gehört es?",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "盒子",
+              "Kiste"
+            ],
+            [
+              "钥匙",
+              "Schlüssel"
+            ],
+            [
+              "门",
+              "Tür"
+            ],
+            [
+              "金色的",
+              "golden"
+            ],
+            [
+              "属于",
+              "gehören"
+            ]
+          ],
+          "phrase": "钥匙在盒子里。",
+          "lootNames": [
+            "Messingrad",
+            "黄铜齿轮"
+          ]
+        },
+        "night-3": {
+          "name": [
+            "Die Wahrheit im Observatorium",
+            "天文台的真相"
+          ],
+          "body": [
+            "Der Rabe führt Fiete zum Observatorium. Dort leuchtet der Mond in einer Glasflasche! Niemand hat ihn gestohlen: Die alte Himmelsmaschine ist kaputt. Um sie zu öffnen, muss Fiete dem Raben den Schlüssel geben.",
+            "月亮在玻璃瓶里发光。天空机器坏了，需要把钥匙交给乌鸦。"
+          ],
+          "win": [
+            "Fiete erhält Mondkristall. Die Geschichte geht weiter.",
+            "做得好！你得到了月亮水晶。"
+          ],
+          "q": [
+            [
+              "你有钥匙吗？",
+              "Hast du den Schlüssel?",
+              "有，钥匙给你。",
+              "没有，我累了。",
+              "今天下雨。",
+              "Ja, hier ist der Schlüssel.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "钥匙",
+              "Schlüssel"
+            ],
+            [
+              "光",
+              "Licht"
+            ],
+            [
+              "月亮",
+              "Mond"
+            ],
+            [
+              "天空",
+              "Himmel"
+            ],
+            [
+              "打开",
+              "öffnen"
+            ]
+          ],
+          "phrase": "钥匙给你。",
+          "lootNames": [
+            "Mondkristall",
+            "月亮水晶"
+          ]
+        }
+      }
+    },
+    "train": {
+      "title": [
+        "Der Zug von gestern",
+        "昨天的火车"
+      ],
+      "desc": [
+        "Der gerettete Mond zeigt einen Zug, der rückwärts durch die Zeit fährt.",
+        "火车在时间中倒着走。"
+      ],
+      "bridge": [
+        "Der Zug hält vor einem Berg. Ein Drache kann nur noch flüstern.",
+        "火车在山前停下。"
+      ],
+      "rooms": {
+        "train-0": {
+          "name": [
+            "Bahnsteig Null",
+            "零号站台"
+          ],
+          "body": [
+            "Der Mondkristall projiziert einen geheimen Bahnhof. Ein Zug fährt ein, seine Uhr läuft rückwärts. Fiete will mitfahren. Bitte um eine Fahrkarte.",
+            "月亮水晶显示一个秘密车站。一列火车进站，时钟倒着走。"
+          ],
+          "win": [
+            "Fiete erhält Fahrkarte. Die Geschichte geht weiter.",
+            "做得好！你得到了车票。"
+          ],
+          "q": [
+            [
+              "你想要什么？",
+              "Guten Abend! Was möchtest du?",
+              "请给我一张票。",
+              "请给我两个苹果。",
+              "我有一只狗。",
+              "Eine Fahrkarte, bitte.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "火车",
+              "Zug"
+            ],
+            [
+              "车票",
+              "Fahrkarte"
+            ],
+            [
+              "车站",
+              "Bahnhof"
+            ],
+            [
+              "晚上",
+              "Abend"
+            ],
+            [
+              "旅行",
+              "reisen"
+            ]
+          ],
+          "phrase": "我需要一张车票。",
+          "lootNames": [
+            "Fahrkarte",
+            "车票"
+          ]
+        },
+        "train-1": {
+          "name": [
+            "Das Abteil der verlorenen Minuten",
+            "丢失的分钟"
+          ],
+          "body": [
+            "Eine Maus bewacht ein Kissen voller Uhren. Sie hat vergessen, wann der Zug abfährt. Auf Fietes Fahrkarte steht acht Uhr. Sag ihr die Uhrzeit.",
+            "一只老鼠守着装满钟表的枕头。车票上写着八点。"
+          ],
+          "win": [
+            "Fiete erhält Taschenuhr. Die Geschichte geht weiter.",
+            "做得好！你得到了怀表。"
+          ],
+          "q": [
+            [
+              "现在几点？",
+              "Wie spät ist es?",
+              "现在八点。",
+              "现在两点。",
+              "今天星期一。",
+              "Es ist acht Uhr.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "钟表",
+              "Uhr"
+            ],
+            [
+              "分钟",
+              "Minute"
+            ],
+            [
+              "八",
+              "acht"
+            ],
+            [
+              "时间",
+              "Zeit"
+            ],
+            [
+              "小时",
+              "Stunde"
+            ]
+          ],
+          "phrase": "现在八点。",
+          "lootNames": [
+            "Taschenuhr",
+            "怀表"
+          ]
+        },
+        "train-2": {
+          "name": [
+            "Eine Stadt aus Erinnerungen",
+            "记忆之城"
+          ],
+          "body": [
+            "Der Zug hält in einem Dorf von gestern. Fiete sieht sich selbst als kleinen Fuchs. Ein Spiegel flüstert, er könne für immer hier bleiben. Fiete will aber nach Hause zurück. Sag es dem Spiegel.",
+            "火车停在昨天的村子里。镜子说菲特可以永远留在这里，可他想回家。"
+          ],
+          "win": [
+            "Fiete erhält Spiegelscherbe. Die Geschichte geht weiter.",
+            "做得好！你得到了镜子碎片。"
+          ],
+          "q": [
+            [
+              "你想做什么？",
+              "Was möchtest du tun?",
+              "我想回家。",
+              "我想在这里睡觉。",
+              "我想喝牛奶。",
+              "Ich möchte nach Hause gehen.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "城市",
+              "Stadt"
+            ],
+            [
+              "想起",
+              "sich erinnern"
+            ],
+            [
+              "家",
+              "Zuhause"
+            ],
+            [
+              "想",
+              "wollen"
+            ],
+            [
+              "街道",
+              "Straße"
+            ]
+          ],
+          "phrase": "我想回家。",
+          "lootNames": [
+            "Spiegelscherbe",
+            "镜子碎片"
+          ]
+        },
+        "train-3": {
+          "name": [
+            "Der Sprung ins Morgen",
+            "跳向明天"
+          ],
+          "body": [
+            "Die Maus enthüllt das Geheimnis: Der Zug stiehlt keine Zeit, er bewahrt verlorene Erinnerungen. Der Zeitkompass zeigt auf morgen. Bitte den Schaffner, den Zug anzuhalten.",
+            "老鼠解释火车保存着失落的记忆。指南针指向明天。请让列车员停车。"
+          ],
+          "win": [
+            "Fiete erhält Zeitkompass. Die Geschichte geht weiter.",
+            "做得好！你得到了时间指南针。"
+          ],
+          "q": [
+            [
+              "我能帮你吗？",
+              "Kann ich dir helfen?",
+              "请让火车停下来！",
+              "请打开书！",
+              "我喜欢奶酪。",
+              "Bitte halte den Zug an!",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "停下",
+              "anhalten"
+            ],
+            [
+              "明天",
+              "morgen"
+            ],
+            [
+              "火车",
+              "Zug"
+            ],
+            [
+              "快",
+              "schnell"
+            ],
+            [
+              "拉",
+              "ziehen"
+            ]
+          ],
+          "phrase": "请让火车停下来。",
+          "lootNames": [
+            "Zeitkompass",
+            "时间指南针"
+          ]
+        }
+      }
+    },
+    "word": {
+      "title": [
+        "Das letzte Wort der Welt",
+        "世界最后的词语"
+      ],
+      "desc": [
+        "Ein Drache bewacht das Herz des Waldes. Doch warum kann er nicht mehr sprechen?",
+        "龙守护森林之心，却失去了声音。"
+      ],
+      "bridge": [
+        "Die Wörter kehren zurück. Doch der Wecker beginnt erneut zu krähen: Montag!",
+        "词语回来了，却又是星期一！"
+      ],
+      "rooms": {
+        "word-0": {
+          "name": [
+            "Der Drache, der flüsterte",
+            "低语的龙"
+          ],
+          "body": [
+            "Der Zeitkompass führt Fiete in eine Höhle. Ein riesiger Drache zittert. Statt Feuer spuckt er nur Buchstaben. Er ist traurig. Frage ihn, was passiert ist.",
+            "洞穴里有一条伤心的龙。它喷出的不是火，而是文字。"
+          ],
+          "win": [
+            "Fiete erhält Drachenschuppe. Die Geschichte geht weiter.",
+            "做得好！你得到了龙鳞。"
+          ],
+          "q": [
+            [
+              "问问龙发生了什么事。",
+              "…",
+              "发生了什么事？",
+              "多少钱？",
+              "晚安！",
+              "Was ist passiert?",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "龙",
+              "Drache"
+            ],
+            [
+              "声音",
+              "Stimme"
+            ],
+            [
+              "低语",
+              "flüstern"
+            ],
+            [
+              "发生",
+              "geschehen"
+            ],
+            [
+              "害怕",
+              "ängstlich"
+            ]
+          ],
+          "phrase": "这里发生了什么事？",
+          "lootNames": [
+            "Drachenschuppe",
+            "龙鳞"
+          ]
+        },
+        "word-1": {
+          "name": [
+            "Die Bibliothek der verschwundenen Wörter",
+            "消失词语的图书馆"
+          ],
+          "body": [
+            "Der Drache hat seine Stimme verloren, weil die Himmelsmaschine alle Wörter sammelte. In einer Bibliothek sind sie in Büchern eingeschlossen. Die Eule fragt, welches Buch Fiete braucht: das blaue.",
+            "天空机器收走了词语，龙失去了声音。阿尔巴需要蓝色的书。"
+          ],
+          "win": [
+            "Fiete erhält Sternenbuch. Die Geschichte geht weiter.",
+            "做得好！你得到了星星之书。"
+          ],
+          "q": [
+            [
+              "你想要哪本书？",
+              "Welches Buch möchtest du?",
+              "蓝色的书。",
+              "红色的书。",
+              "绿色的书。",
+              "Das blaue Buch.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "书",
+              "Buch"
+            ],
+            [
+              "蓝色",
+              "blau"
+            ],
+            [
+              "图书馆",
+              "Bibliothek"
+            ],
+            [
+              "读",
+              "lesen"
+            ],
+            [
+              "选择",
+              "auswählen"
+            ]
+          ],
+          "phrase": "我想要蓝色的书。",
+          "lootNames": [
+            "Sternenbuch",
+            "星星之书"
+          ]
+        },
+        "word-2": {
+          "name": [
+            "Der Preis der Zauberei",
+            "魔法的代价"
+          ],
+          "body": [
+            "Das Buch öffnet eine Tür zum Herzen des Waldes. Eine Stimme bietet Fiete alle Schätze an, wenn er die Wörter für sich behält. Fiete entscheidet sich, sie mit allen zu teilen.",
+            "声音说只要独占词语就能得到宝藏，但菲特想分享。"
+          ],
+          "win": [
+            "Fiete erhält Herzschlüssel. Die Geschichte geht weiter.",
+            "做得好！你得到了心之钥匙。"
+          ],
+          "q": [
+            [
+              "词语是给谁的？",
+              "Für wen sind die Wörter?",
+              "给所有人。",
+              "只给我。",
+              "谁也不给。",
+              "Für alle.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "魔法",
+              "Magie"
+            ],
+            [
+              "所有人",
+              "alle"
+            ],
+            [
+              "词语",
+              "Wörter"
+            ],
+            [
+              "分享",
+              "teilen"
+            ],
+            [
+              "代价",
+              "Preis"
+            ]
+          ],
+          "phrase": "词语属于所有人。",
+          "lootNames": [
+            "Herzschlüssel",
+            "心之钥匙"
+          ]
+        },
+        "word-3": {
+          "name": [
+            "Das erste neue Wort",
+            "第一个新词"
+          ],
+          "body": [
+            "Tausende Wörter fliegen aus dem Baum. Der Drache lacht zum ersten Mal seit hundert Jahren. Der Rabe, die Maus und die Eule kommen zum Fest. Der Drache sagt: Jetzt sind wir Freunde. Antworte ihm.",
+            "成千上万的词从树上飞出，龙笑了。它说现在我们是朋友了。"
+          ],
+          "win": [
+            "Fiete erhält Weltenherz. Die Geschichte geht weiter.",
+            "做得好！你得到了世界之心。"
+          ],
+          "q": [
+            [
+              "现在我们是朋友了。",
+              "Jetzt sind wir Freunde.",
+              "对，永远是！",
+              "我有两把椅子。",
+              "公交车是红色的。",
+              "Ja, für immer!",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "朋友",
+              "Freund"
+            ],
+            [
+              "永远",
+              "für immer"
+            ],
+            [
+              "一起",
+              "zusammen"
+            ],
+            [
+              "新的",
+              "neu"
+            ],
+            [
+              "世界",
+              "Welt"
+            ]
+          ],
+          "phrase": "我们会永远是朋友。",
+          "lootNames": [
+            "Weltenherz",
+            "世界之心"
+          ]
+        }
+      }
+    },
+    "tomorrow0": {
+      "title": [
+        "Die Nacht ohne Morgen",
+        "没有明天的夜晚"
+      ],
+      "desc": [
+        "Es ist Montag. Schon wieder. Fietes Wecker kräht: „Good morning!“ — zum siebten Mal heute. Ein Brief fällt aus dem Himmel. Morgen wurde gestohlen! Drei Dinge können das Tor der Zeit öffnen.",
+        "明天被偷走了，三件物品能打开时间之门。"
+      ],
+      "bridge": [
+        "Hinter dem Zeittor liegt eine Stadt, in der alle Namen fehlen.",
+        "门后是一座没有名字的城市。"
+      ],
+      "rooms": {
+        "tomorrow0-0": {
+          "name": [
+            "Eulenpost",
+            "猫头鹰邮局"
+          ],
+          "body": [
+            "Alba sitzt auf einem Berg Briefe. Sie hat einen für morgen, aber ohne Licht kann sie die winzige Adresse nicht lesen.",
+            "阿尔巴有一封寄往明天的信，但太暗了，看不清地址。"
+          ],
+          "win": [
+            "Die Laterne leuchtet. Auf dem Brief steht: „Platform Zero“. Alba flüstert: „Das klingt nach einem Zug.“",
+            "做得好！你得到了灯笼。"
+          ],
+          "q": [
+            [
+              "我需要光。可以用什么？",
+              "Ich brauche Licht. Was kann ich benutzen?",
+              "灯",
+              "鞋",
+              "鱼",
+              "Eine Lampe spendet Licht.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "灯",
+              "Lampe"
+            ],
+            [
+              "信",
+              "Brief"
+            ],
+            [
+              "读",
+              "lesen"
+            ],
+            [
+              "光",
+              "Licht"
+            ],
+            [
+              "早晨",
+              "Morgen"
+            ]
+          ],
+          "phrase": "阿尔巴正在读一封信。",
+          "lootNames": [
+            "Laterne",
+            "灯笼"
+          ]
+        },
+        "tomorrow0-1": {
+          "name": [
+            "Flüsterbach",
+            "低语小溪"
+          ],
+          "body": [
+            "Ein Frosch trägt eine Kapitänsmütze. „Ich bin ein Pirat!“, behauptet er. Sein Schiff ist ein Blatt. Er hat den Kompass verloren und braucht deine Hilfe.",
+            "戴船长帽子的青蛙丢了指南针。"
+          ],
+          "win": [
+            "Der Frosch reicht dir den Kompass. „Arrr! Nimm ihn. Ich segle sowieso nur im Kreis.“ Die Nadel zeigt zum alten Bahnhof.",
+            "做得好！你得到了指南针。"
+          ],
+          "q": [
+            [
+              "左边的反义词是什么？",
+              "Das Gegenteil von links ist …",
+              "右边",
+              "小",
+              "冷",
+              "Rechts!",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "左边",
+              "links"
+            ],
+            [
+              "右边",
+              "rechts"
+            ],
+            [
+              "桥",
+              "Brücke"
+            ],
+            [
+              "关闭的",
+              "geschlossen"
+            ],
+            [
+              "旁边",
+              "neben"
+            ]
+          ],
+          "phrase": "桥关闭了。",
+          "lootNames": [
+            "Kompass",
+            "指南针"
+          ]
+        },
+        "tomorrow0-2": {
+          "name": [
+            "Pippas Bäckerei",
+            "皮帕的面包店"
+          ],
+          "body": [
+            "Pippa hat einen Kuchen gebacken, der „TICK“ sagt. Aus dem Ofen ragt eine Fahrkarte. Sie tauscht sie gegen eine höfliche Bestellung.",
+            "蛋糕滴答响，烤箱里露出车票。请礼貌地点餐。"
+          ],
+          "win": [
+            "Pippa lacht. „Eine Fahrkarte im Kuchen! Endlich ein Gebäck mit Anschluss.“ Sie gibt dir das Ticket.",
+            "做得好！你得到了车票。"
+          ],
+          "q": [
+            [
+              "这是什么？ 🍞",
+              "Welches Wort bedeutet Brot?",
+              "面包",
+              "牛奶",
+              "苹果",
+              "Es beginnt mit br.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "面包",
+              "Brot"
+            ],
+            [
+              "水",
+              "Wasser"
+            ],
+            [
+              "蛋糕",
+              "Kuchen"
+            ],
+            [
+              "苹果",
+              "Apfel"
+            ],
+            [
+              "牛奶",
+              "Milch"
+            ]
+          ],
+          "phrase": "我想要一个苹果。",
+          "lootNames": [
+            "Fahrkarte",
+            "车票"
+          ]
+        },
+        "tomorrow0-3": {
+          "name": [
+            "Bahnhof Null",
+            "零号车站"
+          ],
+          "body": [
+            "Auf Gleis Null steht ein Zug aus Mondlicht. Die Uhr läuft rückwärts. Nox, der Rabe, prüft dein Gepäck: Laterne, Kompass, Fahrkarte. Ein letzter Satz, dann fährt der Zug.",
+            "月光火车等着出发。诺克斯检查灯笼、指南针和车票。"
+          ],
+          "win": [
+            "Der Zug fährt los. Hinter dem Fenster verschwindet der Wald — und eine Stadt erscheint, deren Türen alle flüstern.",
+            "做得好！你得到了时间钟。"
+          ],
+          "q": [
+            [
+              "新的一天什么时候开始？",
+              "Wann beginnt ein neuer Tag?",
+              "早晨",
+              "晚上",
+              "午饭时间",
+              "morning = Morgen.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "车站",
+              "Bahnhof"
+            ],
+            [
+              "早晨",
+              "Morgen"
+            ],
+            [
+              "城市",
+              "Stadt"
+            ],
+            [
+              "昨天",
+              "gestern"
+            ],
+            [
+              "去",
+              "gehen"
+            ]
+          ],
+          "phrase": "我们去了车站。",
+          "lootNames": [
+            "Zeit-Uhr",
+            "时间钟"
+          ]
+        }
+      }
+    },
+    "tomorrow1": {
+      "title": [
+        "Die Stadt der vergessenen Wörter",
+        "被遗忘词语的城市"
+      ],
+      "desc": [
+        "Die Stadt hat alle Namen verloren. Häuser heißen „Ding“, der Brunnen heißt „Na du“, und ein Bürgermeister hält eine Rede an einen Toast. Finde die drei gestohlenen Wort-Siegel, bevor der Zug wieder abfährt.",
+        "城市丢失了名字。找到三枚印章。"
+      ],
+      "bridge": [
+        "Die Bewohner zeigen Fiete einen geheimen Bergpfad. Dort wartet ein Drache.",
+        "居民指向秘密山路。"
+      ],
+      "rooms": {
+        "tomorrow1-0": {
+          "name": [
+            "Namenmarkt",
+            "名字市场"
+          ],
+          "body": [
+            "Milo verkauft Dinge, die er nicht benennen kann. Ein Kunde möchte Obst und bekommt stattdessen einen Regenschirm. Hilf ihm!",
+            "米洛忘记了商品的名字。客人想要水果，却拿到了雨伞。"
+          ],
+          "win": [
+            "Die Äpfel erhalten ihren Namen zurück. Milo schenkt dir ein Siegel. Der Regenschirm ist sehr erleichtert.",
+            "做得好！你得到了食物印章。"
+          ],
+          "q": [
+            [
+              "哪个是水果？",
+              "Was ist eine Frucht?",
+              "苹果",
+              "椅子",
+              "铅笔",
+              "Apfel.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "苹果",
+              "Apfel"
+            ],
+            [
+              "二",
+              "zwei"
+            ],
+            [
+              "水果",
+              "Obst"
+            ],
+            [
+              "市场",
+              "Markt"
+            ],
+            [
+              "买",
+              "kaufen"
+            ]
+          ],
+          "phrase": "我有两个苹果。",
+          "lootNames": [
+            "Siegel des Essens",
+            "食物印章"
+          ]
+        },
+        "tomorrow1-1": {
+          "name": [
+            "Bibliothek ohne Bücher",
+            "没有书的图书馆"
+          ],
+          "body": [
+            "Alba öffnet ein leeres Buch. Die Wörter für gestern, heute und morgen tanzen als kleine Gespenster durch die Luft. Fange das richtige Wort.",
+            "空白的书里飞出了昨天、今天和明天这些词。"
+          ],
+          "win": [
+            "Ein Wort plumpst ins Buch. Auf einmal erscheinen ganze Geschichten. Das Siegel leuchtet blau.",
+            "做得好！你得到了时间印章。"
+          ],
+          "q": [
+            [
+              "今天之后是哪一天？",
+              "Wie heißt der Tag nach heute?",
+              "明天",
+              "昨天",
+              "星期一",
+              "Morgen.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "明天",
+              "morgen"
+            ],
+            [
+              "昨天",
+              "gestern"
+            ],
+            [
+              "玩",
+              "spielen"
+            ],
+            [
+              "书",
+              "Buch"
+            ],
+            [
+              "图书馆",
+              "Bibliothek"
+            ]
+          ],
+          "phrase": "我昨天玩了。",
+          "lootNames": [
+            "Siegel der Zeit",
+            "时间印章"
+          ]
+        },
+        "tomorrow1-2": {
+          "name": [
+            "Garten der Stimmen",
+            "声音花园"
+          ],
+          "body": [
+            "Eine kleine Motte sitzt unter einer riesigen Sonnenblume. Sie hat Angst, etwas Falsches zu sagen. Fiete setzt sich neben sie.",
+            "一只小飞蛾怕说错话。菲特坐到它旁边。"
+          ],
+          "win": [
+            "Die Motte lächelt und schenkt Fiete das letzte Siegel. „Pass auf den Drachen auf. Er hat auch Angst, Fehler zu machen.“",
+            "做得好！你得到了友谊印章。"
+          ],
+          "q": [
+            [
+              "朋友很伤心，你可以说什么？",
+              "Dein Freund ist traurig. Was kannst du sagen?",
+              "我可以帮助你。",
+              "走开。",
+              "我是钟表。",
+              "help = helfen.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "名字",
+              "Name"
+            ],
+            [
+              "花园",
+              "Garten"
+            ],
+            [
+              "声音",
+              "Stimme"
+            ],
+            [
+              "帮助",
+              "helfen"
+            ],
+            [
+              "问",
+              "fragen"
+            ]
+          ],
+          "phrase": "你叫什么名字？",
+          "lootNames": [
+            "Siegel der Freundschaft",
+            "友谊印章"
+          ]
+        },
+        "tomorrow1-3": {
+          "name": [
+            "Turm der tausend Türen",
+            "千门之塔"
+          ],
+          "body": [
+            "Drei Siegel passen in die Tür. Dahinter steht ein Schild: „ONLY WORDS CAN OPEN THIS DOOR.“ Die Stadt hält den Atem an.",
+            "三枚印章正好放进门上。牌子说只有词语能打开门。"
+          ],
+          "win": [
+            "Die Tür öffnet sich. Ein warmer Wind weht heraus. Die Karte zeigt einen Drachenberg. Am Himmel fehlt noch immer der nächste Morgen.",
+            "做得好！你得到了星星地图。"
+          ],
+          "q": [
+            [
+              "用什么打开锁着的门？",
+              "Womit öffnet man eine abgeschlossene Tür?",
+              "钥匙",
+              "蛋糕",
+              "云",
+              "Schlüssel.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "钥匙",
+              "Schlüssel"
+            ],
+            [
+              "门",
+              "Tür"
+            ],
+            [
+              "打开",
+              "öffnen"
+            ],
+            [
+              "进来",
+              "hereinkommen"
+            ],
+            [
+              "塔",
+              "Turm"
+            ]
+          ],
+          "phrase": "我可以进来吗？",
+          "lootNames": [
+            "Sternenkarte",
+            "星星地图"
+          ]
+        }
+      }
+    },
+    "tomorrow2": {
+      "title": [
+        "Der Drache, der morgen vergaß",
+        "忘记明天的龙"
+      ],
+      "desc": [
+        "Fiete erreicht den Berg. Aus einer Höhle kommt kein Feuer, sondern eine leise Stimme: „I am sorry.“ Der Drache hat Morgen versteckt, weil er sich vor seinem ersten Schultag fürchtet. Finde Mut, Freundschaft und Hoffnung.",
+        "龙害怕上学第一天，把明天藏了起来。"
+      ],
+      "bridge": [
+        "Der Drache erinnert sich an ein weißes Haus am Waldrand. Dort beginnt die letzte Spur.",
+        "龙想起森林边的白房子。"
+      ],
+      "rooms": {
+        "tomorrow2-0": {
+          "name": [
+            "Echohöhle",
+            "回声洞"
+          ],
+          "body": [
+            "Das Echo wiederholt jede falsche Silbe und kichert. Fiete lacht mit. Ein Stein glitzert, wenn jemand mutig Englisch spricht.",
+            "回声重复错误的音节。勇敢地说话会让石头发光。"
+          ],
+          "win": [
+            "Der Stein wird warm. Das Echo sagt diesmal: „Well done!“ und verbeugt sich.",
+            "做得好！你得到了勇气石。"
+          ],
+          "q": [
+            [
+              "虽然害怕，但还是尝试，你很……",
+              "Du hast Angst, versuchst es aber trotzdem. Du bist …",
+              "勇敢",
+              "绿",
+              "困",
+              "mutig.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "勇敢",
+              "mutig"
+            ],
+            [
+              "错误",
+              "Fehler"
+            ],
+            [
+              "洞穴",
+              "Höhle"
+            ],
+            [
+              "但是",
+              "aber"
+            ],
+            [
+              "害怕",
+              "ängstlich"
+            ]
+          ],
+          "phrase": "犯错没关系。",
+          "lootNames": [
+            "Mutstein",
+            "勇气石"
+          ]
+        },
+        "tomorrow2-1": {
+          "name": [
+            "See der leisen Wünsche",
+            "安静愿望湖"
+          ],
+          "body": [
+            "Im Wasser sieht Fiete den Drachen allein im Klassenzimmer. Auf einem Blatt steht: „Will you sit with me?“ Fiete kann ihm antworten.",
+            "湖中映出独自在教室里的龙。纸条上问：你愿意和我坐在一起吗？"
+          ],
+          "win": [
+            "Aus dem Wasser steigt ein goldenes Band. Die Spiegelung zeigt nun zwei Freunde statt eines einsamen Drachen.",
+            "做得好！你得到了友谊丝带。"
+          ],
+          "q": [
+            [
+              "你喜欢并信任的人是……",
+              "Ein Mensch, den du magst und dem du vertraust, ist ein …",
+              "朋友",
+              "窗户",
+              "河流",
+              "Freund.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "朋友",
+              "Freund"
+            ],
+            [
+              "湖",
+              "See"
+            ],
+            [
+              "愿望",
+              "Wunsch"
+            ],
+            [
+              "一起",
+              "zusammen"
+            ],
+            [
+              "安静",
+              "ruhig"
+            ]
+          ],
+          "phrase": "我们可以一起合作。",
+          "lootNames": [
+            "Freundschaftsband",
+            "友谊丝带"
+          ]
+        },
+        "tomorrow2-2": {
+          "name": [
+            "Sternenwerkstatt",
+            "星星工坊"
+          ],
+          "body": [
+            "Nox repariert Sterne mit einem winzigen Schraubenzieher. Einer ist dunkel. Er braucht einen Satz über die Zukunft, um wieder zu leuchten.",
+            "诺克斯正在修理星星，有一颗不亮了。"
+          ],
+          "win": [
+            "Der Stern leuchtet. Nox nickt. „Morgen muss nicht perfekt sein. Es muss nur kommen.“",
+            "做得好！你得到了希望之星。"
+          ],
+          "q": [
+            [
+              "夜空中什么在发光？",
+              "Was leuchtet nachts am Himmel?",
+              "星星",
+              "袜子",
+              "叉子",
+              "Stern.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "星星",
+              "Stern"
+            ],
+            [
+              "明天",
+              "morgen"
+            ],
+            [
+              "天",
+              "Tag"
+            ],
+            [
+              "能",
+              "können"
+            ],
+            [
+              "天空",
+              "Himmel"
+            ]
+          ],
+          "phrase": "明天是新的一天。",
+          "lootNames": [
+            "Hoffnungsstern",
+            "希望之星"
+          ]
+        },
+        "tomorrow2-3": {
+          "name": [
+            "Drachentor",
+            "龙之门"
+          ],
+          "body": [
+            "Der Drache hält eine kleine Sonne in seinen Pfoten. „What if I make a mistake?“ fragt er. Fiete legt die drei Geschenke vor ihn. Jetzt liegt es an dir.",
+            "龙拿着小太阳，担心自己犯错。菲特把三份礼物放在它面前。"
+          ],
+          "win": [
+            "Der Drache lässt die Sonne frei. Zum ersten Mal seit sieben Montagen wird es Dienstag. Im Schulbus sitzt ein kleiner Drache neben einem Fuchs. Fiete winkt dir zu: „See you tomorrow!“",
+            "做得好！你得到了明日之星。"
+          ],
+          "q": [
+            [
+              "龙说谢谢。你怎么回答？",
+              "Der Drache sagt Danke. Was antwortest du?",
+              "不客气。",
+              "我饿了。",
+              "晚安。",
+              "Gern geschehen.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "欢迎",
+              "willkommen"
+            ],
+            [
+              "尝试",
+              "versuchen"
+            ],
+            [
+              "龙",
+              "Drache"
+            ],
+            [
+              "一起",
+              "zusammen"
+            ],
+            [
+              "学校",
+              "Schule"
+            ]
+          ],
+          "phrase": "我们可以再试一次。",
+          "lootNames": [
+            "Morgen-Stern",
+            "明日之星"
+          ]
+        }
+      }
+    },
+    "house": {
+      "title": [
+        "Das Haus am Waldrand",
+        "森林边的房子"
+      ],
+      "desc": [
+        "Der gerettete Drache zeigt Fiete eine Karte. Unter einem verlassenen Haus liegt das Archiv des Wortwächters.",
+        "废弃房子下面有守护者的档案馆。"
+      ],
+      "bridge": [
+        "Das Licht der Laterne enthüllt einen Tunnel in ein unterirdisches Königreich.",
+        "灯笼照亮通向地下的隧道。"
+      ],
+      "rooms": {
+        "house-0": {
+          "name": [
+            "Das weiße Haus",
+            "白房子"
+          ],
+          "body": [
+            "Ein weißes Haus steht verlassen am Waldrand. Neben der Tür ist ein rostiger Briefkasten. Eine Inschrift sagt: The first clue is in the mailbox.",
+            "森林边有一栋废弃的白房子，门旁有生锈的信箱。第一条线索在信箱里。"
+          ],
+          "win": [
+            "Im Briefkasten liegt ein Zettel: Die Laterne ist im Schuppen. Das Fenster führt ins Haus.",
+            "做得好！你得到了房屋便条。"
+          ],
+          "q": [
+            [
+              "你应该打开什么？",
+              "Wo ist der erste Hinweis?",
+              "打开信箱",
+              "打开天空",
+              "吃掉门",
+              "Mailbox heißt Briefkasten.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "信箱",
+              "Briefkasten"
+            ],
+            [
+              "信",
+              "Brief"
+            ],
+            [
+              "白色",
+              "weiß"
+            ],
+            [
+              "窗户",
+              "Fenster"
+            ],
+            [
+              "后面",
+              "hinter"
+            ]
+          ],
+          "phrase": "请打开信箱。",
+          "lootNames": [
+            "Hausnotiz",
+            "房屋便条"
+          ]
+        },
+        "house-1": {
+          "name": [
+            "Der Schuppen",
+            "小棚屋"
+          ],
+          "body": [
+            "Im Schuppen liegt eine Laterne auf einer Werkbank. Du wirst sie unten brauchen.",
+            "工作台上有一盏灯笼。去地下时需要它。"
+          ],
+          "win": [
+            "Du nimmst die Laterne und eine Schachtel Streichhölzer.",
+            "做得好！你得到了灯笼和火柴。"
+          ],
+          "q": [
+            [
+              "你要拿什么？",
+              "Nimm die Laterne mit.",
+              "拿起灯笼",
+              "扔掉屋顶",
+              "吃掉火柴",
+              "Take heißt nehmen.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "棚屋",
+              "Schuppen"
+            ],
+            [
+              "灯笼",
+              "Laterne"
+            ],
+            [
+              "火柴",
+              "Streichholz"
+            ],
+            [
+              "拿",
+              "nehmen"
+            ],
+            [
+              "点燃",
+              "anzünden"
+            ]
+          ],
+          "phrase": "请拿起灯笼。",
+          "lootNames": [
+            "Laterne mit Streichhölzern",
+            "灯笼和火柴"
+          ]
+        },
+        "house-2": {
+          "name": [
+            "Das Wohnzimmer",
+            "客厅"
+          ],
+          "body": [
+            "Das Fenster ist offen. Im Wohnzimmer liegt ein Teppich. Auf dem Zettel steht: Look under the rug.",
+            "窗户开着，地上有地毯。便条说看看地毯下面。"
+          ],
+          "win": [
+            "Unter dem Teppich ist eine Falltür. Du öffnest sie.",
+            "做得好！你得到了打开的地板门。"
+          ],
+          "q": [
+            [
+              "你怎么处理地毯？",
+              "Was tust du mit dem Teppich?",
+              "移开地毯",
+              "关上天空",
+              "读椅子",
+              "Under bedeutet unter. Move heißt bewegen.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "地毯",
+              "Teppich"
+            ],
+            [
+              "地板",
+              "Fußboden"
+            ],
+            [
+              "下面",
+              "unter"
+            ],
+            [
+              "移动",
+              "bewegen"
+            ],
+            [
+              "地板门",
+              "Falltür"
+            ]
+          ],
+          "phrase": "地毯在地板上。",
+          "lootNames": [
+            "Offene Falltür",
+            "打开的地板门"
+          ]
+        },
+        "house-3": {
+          "name": [
+            "Der dunkle Keller",
+            "黑暗地下室"
+          ],
+          "body": [
+            "Eine Treppe führt tief hinunter. Es ist dunkel. Deine Laterne und die Streichhölzer sind im Rucksack.",
+            "楼梯通向地下。背包里有灯笼和火柴。"
+          ],
+          "win": [
+            "Die Laterne erhellt einen Tunnel. An der Wand steht: The words are not lost. They are locked away.",
+            "做得好！你得到了点亮的灯笼。"
+          ],
+          "q": [
+            [
+              "怎样才能在黑暗中看见？",
+              "Mach Licht.",
+              "点燃灯笼",
+              "关上灯笼",
+              "扔掉信",
+              "Light kann als Verb anzünden bedeuten.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "楼梯",
+              "Treppe"
+            ],
+            [
+              "黑暗",
+              "dunkel"
+            ],
+            [
+              "灯笼",
+              "Laterne"
+            ],
+            [
+              "光",
+              "Licht"
+            ],
+            [
+              "向下",
+              "hinunter"
+            ]
+          ],
+          "phrase": "请点燃灯笼。",
+          "lootNames": [
+            "Brennende Laterne",
+            "点亮的灯笼"
+          ]
+        }
+      }
+    },
+    "below": {
+      "title": [
+        "Das unterirdische Königreich",
+        "地下王国"
+      ],
+      "desc": [
+        "Die Tunnel verzweigen sich. Drei Mechanismen sichern das Tor zum Archiv.",
+        "三个机关守护档案馆的大门。"
+      ],
+      "bridge": [
+        "Das Archivtor steht offen. Jetzt wird Fiete den Wortwächter endlich treffen.",
+        "档案馆的门打开了。"
+      ],
+      "rooms": {
+        "below-0": {
+          "name": [
+            "Der unterirdische Fluss",
+            "地下河"
+          ],
+          "body": [
+            "Eine wacklige Brücke überspannt einen Fluss. Ein Seil liegt am Ufer. Die Warnung lautet: Tie the rope to the bridge before you cross.",
+            "摇晃的桥横跨河流，岸边有绳子。过桥前把绳子系在桥上。"
+          ],
+          "win": [
+            "Die Brücke ist sicher. Auf der anderen Seite findest du eine Kupfermünze.",
+            "做得好！你得到了铜币。"
+          ],
+          "q": [
+            [
+              "怎么让桥更安全？",
+              "Sichere die Brücke.",
+              "把绳子系在桥上",
+              "剪断绳子",
+              "跳进河里",
+              "Tie bedeutet festbinden.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "河流",
+              "Fluss"
+            ],
+            [
+              "绳子",
+              "Seil"
+            ],
+            [
+              "桥",
+              "Brücke"
+            ],
+            [
+              "系",
+              "festbinden"
+            ],
+            [
+              "穿过",
+              "überqueren"
+            ]
+          ],
+          "phrase": "请把绳子系在桥上。",
+          "lootNames": [
+            "Kupfermünze",
+            "铜币"
+          ]
+        },
+        "below-1": {
+          "name": [
+            "Die vergessene Bibliothek",
+            "被遗忘的图书馆"
+          ],
+          "body": [
+            "Ein silberner Spiegel hängt über einem Schreibtisch. Die Inschrift sagt: What you seek is behind your own reflection.",
+            "桌子上方挂着银色镜子。你找的东西在镜子后面。"
+          ],
+          "win": [
+            "Hinter dem Spiegel steckt ein silberner Schlüssel.",
+            "做得好！你得到了银钥匙。"
+          ],
+          "q": [
+            [
+              "你要查看哪里？",
+              "Wo ist der Schlüssel versteckt?",
+              "看镜子后面",
+              "看河下面",
+              "读地板",
+              "Reflection bedeutet Spiegelbild. Behind heißt hinter.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "镜子",
+              "Spiegel"
+            ],
+            [
+              "倒影",
+              "Spiegelbild"
+            ],
+            [
+              "后面",
+              "hinter"
+            ],
+            [
+              "银色的",
+              "silbern"
+            ],
+            [
+              "钥匙",
+              "Schlüssel"
+            ]
+          ],
+          "phrase": "请看镜子后面。",
+          "lootNames": [
+            "Silberschlüssel",
+            "银钥匙"
+          ]
+        },
+        "below-2": {
+          "name": [
+            "Die Wortmaschine",
+            "词语机器"
+          ],
+          "body": [
+            "Eine Maschine hat ein großes Rad. Auf dem Rad steht: Turn the wheel clockwise. Three little bells ring when it moves.",
+            "机器有一个大轮子，上面写着顺时针转动。"
+          ],
+          "win": [
+            "Die Maschine druckt einen Streifen mit einem Stern.",
+            "做得好！你得到了星星带。"
+          ],
+          "q": [
+            [
+              "应该怎样转动轮子？",
+              "Drehe das Rad richtig.",
+              "顺时针转动轮子",
+              "向左转动轮子",
+              "打坏轮子",
+              "Clockwise = im Uhrzeigersinn.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "轮子",
+              "Rad"
+            ],
+            [
+              "转动",
+              "drehen"
+            ],
+            [
+              "顺时针",
+              "im Uhrzeigersinn"
+            ],
+            [
+              "机器",
+              "Maschine"
+            ],
+            [
+              "三",
+              "drei"
+            ]
+          ],
+          "phrase": "请顺时针转动轮子。",
+          "lootNames": [
+            "Sternstreifen",
+            "星星带"
+          ]
+        },
+        "below-3": {
+          "name": [
+            "Das Archivtor",
+            "档案馆大门"
+          ],
+          "body": [
+            "Die Münze und der Sternstreifen passen in zwei Vertiefungen. Ein silbernes Schloss bleibt übrig.",
+            "铜币和星星带放进了两个凹槽，还剩下一把银锁。"
+          ],
+          "win": [
+            "Das Tor öffnet sich. Ein Chor aus vergessenen Wörtern flüstert Fietes Namen.",
+            "做得好！你得到了档案馆入口。"
+          ],
+          "q": [
+            [
+              "怎么打开门锁？",
+              "Öffne das Schloss mit dem Schlüssel.",
+              "把钥匙插进锁里",
+              "把铜币放进河里",
+              "吃掉钥匙",
+              "Put … in … bedeutet etwas hineinstecken.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "锁",
+              "Schloss"
+            ],
+            [
+              "钥匙",
+              "Schlüssel"
+            ],
+            [
+              "插入",
+              "hineinstecken"
+            ],
+            [
+              "大门",
+              "Tor"
+            ],
+            [
+              "打开",
+              "öffnen"
+            ]
+          ],
+          "phrase": "请把钥匙插进锁里。",
+          "lootNames": [
+            "Archivzugang",
+            "档案馆入口"
+          ]
+        }
+      }
+    },
+    "keeper": {
+      "title": [
+        "Das Geheimnis des Wortwächters",
+        "词语守护者的秘密"
+      ],
+      "desc": [
+        "Der Wortwächter will Streit verhindern. Doch ohne Sprache verschwinden auch Freundschaft und Erinnerungen.",
+        "守护者想阻止争吵，可没有语言，记忆也会消失。"
+      ],
+      "bridge": [
+        "Die Geschichte ist gerettet. Fiete kann jederzeit in den Wald zurückkehren.",
+        "故事得救了。菲特可以回森林。"
+      ],
+      "rooms": {
+        "keeper-0": {
+          "name": [
+            "Die Halle der Erinnerungen",
+            "记忆大厅"
+          ],
+          "body": [
+            "Schwebende Bücher flüstern. Das Schild sagt: Listen to the lost words. Fiete hört seine Freunde rufen.",
+            "漂浮的书在低语，牌子说要倾听丢失的词语。"
+          ],
+          "win": [
+            "Ein Buch zeigt, dass der Wortwächter früher selbst ausgelacht wurde.",
+            "做得好！你得到了记忆之书。"
+          ],
+          "q": [
+            [
+              "你应该做什么？",
+              "Höre den Wörtern zu.",
+              "倾听丢失的词语",
+              "烧掉书",
+              "闭上眼睛",
+              "Listen to = zuhören.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "图书馆",
+              "Bibliothek"
+            ],
+            [
+              "记忆",
+              "Erinnerung"
+            ],
+            [
+              "词语",
+              "Wort"
+            ],
+            [
+              "声音",
+              "Stimme"
+            ],
+            [
+              "倾听",
+              "zuhören"
+            ]
+          ],
+          "phrase": "请倾听丢失的词语。",
+          "lootNames": [
+            "Buch der Erinnerungen",
+            "记忆之书"
+          ]
+        },
+        "keeper-1": {
+          "name": [
+            "Die Glockenhalle",
+            "钟声大厅"
+          ],
+          "body": [
+            "Zwei Glocken stehen vor einer Tür. Die Anweisung lautet: Ring the bell twice, then wait.",
+            "门前有两口钟。指示写着敲钟两次，然后等待。"
+          ],
+          "win": [
+            "Zwei Töne erklingen. Die Tür zum Wortwächter öffnet sich.",
+            "做得好！你得到了记忆之声。"
+          ],
+          "q": [
+            [
+              "正确的命令是什么？",
+              "Wie oft sollst du läuten?",
+              "敲钟两次",
+              "敲钟一次",
+              "敲钟三次",
+              "Twice bedeutet zweimal.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "钟",
+              "Glocke"
+            ],
+            [
+              "敲钟",
+              "läuten"
+            ],
+            [
+              "安静",
+              "ruhig"
+            ],
+            [
+              "之前",
+              "vor"
+            ],
+            [
+              "之后",
+              "nach"
+            ]
+          ],
+          "phrase": "请敲钟两次。",
+          "lootNames": [
+            "Klang der Erinnerung",
+            "记忆之声"
+          ]
+        },
+        "keeper-2": {
+          "name": [
+            "Der Wortwächter",
+            "词语守护者"
+          ],
+          "body": [
+            "Eine kleine Gestalt sitzt zwischen Bergen von Wörtern. „People fight when they disagree“, sagt sie. Fiete kann ihr zeigen, dass man auch freundlich verschiedener Meinung sein kann.",
+            "守护者说人们意见不同时就会争吵。菲特想告诉它不同意见也可以友善表达。"
+          ],
+          "win": [
+            "Der Wortwächter lächelt zum ersten Mal. Er reicht Fiete einen Schlüssel aus Papier.",
+            "做得好！你得到了纸钥匙。"
+          ],
+          "q": [
+            [
+              "菲特可以怎么说？",
+              "Antworte freundlich.",
+              "意见不同也可以友善相处。",
+              "谁都不应该说话。",
+              "我要偷你的书。",
+              "Disagree = nicht einer Meinung sein. Kind = freundlich.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "承诺",
+              "Versprechen"
+            ],
+            [
+              "理解",
+              "verstehen"
+            ],
+            [
+              "不同",
+              "verschieden"
+            ],
+            [
+              "同意",
+              "zustimmen"
+            ],
+            [
+              "友善",
+              "freundlich"
+            ]
+          ],
+          "phrase": "意见不同也可以友善相处。",
+          "lootNames": [
+            "Papierschlüssel",
+            "纸钥匙"
+          ]
+        },
+        "keeper-3": {
+          "name": [
+            "Das Herz der Sprache",
+            "语言之心"
+          ],
+          "body": [
+            "Im Herzen des Archivs schlägt ein Kristall. Alle verlorenen Wörter warten auf Freiheit. Der Wortwächter nickt: „You decide.“",
+            "档案馆中心的水晶闪烁着。丢失的词语等待自由。"
+          ],
+          "win": [
+            "Die Wörter fliegen wie Glühwürmchen in den Wald. Die Bewohner erinnern sich wieder aneinander. Der Wortwächter erhält einen Platz in Albas Bibliothek. Und Fiete? Er bekommt endlich einen freien Dienstag.",
+            "做得好！你得到了语言之心。"
+          ],
+          "q": [
+            [
+              "你要怎么处理这些词语？",
+              "Gib die Wörter zurück.",
+              "归还词语",
+              "锁住词语",
+              "永远藏起词语",
+              "Give back bedeutet zurückgeben.",
+              "再读一遍场景，想想需要做什么。"
+            ]
+          ],
+          "words": [
+            [
+              "归还",
+              "zurückgeben"
+            ],
+            [
+              "想起",
+              "sich erinnern"
+            ],
+            [
+              "分享",
+              "teilen"
+            ],
+            [
+              "未来",
+              "Zukunft"
+            ],
+            [
+              "选择",
+              "wählen"
+            ]
+          ],
+          "phrase": "请归还词语。",
+          "lootNames": [
+            "Herz der Sprache",
+            "语言之心"
+          ]
+        }
+      }
+    }
+  }
 }
