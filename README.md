@@ -4,13 +4,13 @@ Wordwood ist ein offline spielbares Sprachlern-Textadventure für Kinder und Jug
 
 ## Spielen
 
-Eine der vier Editionen (`Wordwood-6.0-English.html`, `Wordwood-6.0-French.html`, `Wordwood-6.0-Spanish.html`, `Wordwood-6.0-Italian.html`) im Browser öffnen. Keine Installation, kein Server, keine Internetverbindung erforderlich. Die aktuelle Kampagne umfasst 44 Hauptorte, sechs Mini-Adventures mit 18 Räumen und 14 wiederholbare Nebenaufträge. Über Settings/Réglages lassen sich Spielmodus, automatische Hochstufung, GUI-Sprache und Kursniveau unabhängig einstellen.
+Eine der fünf Editionen (`Wordwood-6.0-English.html`, `Wordwood-6.0-French.html`, `Wordwood-6.0-Spanish.html`, `Wordwood-6.0-Italian.html`, `Wordwood-6.0-Turkish.html`) im Browser öffnen. Keine Installation, kein Server, keine Internetverbindung erforderlich. Die aktuelle Kampagne umfasst 44 Hauptorte, sechs Mini-Adventures mit 18 Räumen und 14 wiederholbare Nebenaufträge. Über Settings/Réglages lassen sich Spielmodus, automatische Hochstufung, GUI-Sprache und Kursniveau unabhängig einstellen.
 
 ## Online spielen (GitHub Pages)
 
-Nach Aktivierung von GitHub Pages: [Wordwood online](https://jamitzky.github.io/wordwood/). Die Startseite bietet alle vier Sprachen zum Spielen und zum Offline-Download an. Die Oberfläche der Startseite ist auf Deutsch, Englisch, Französisch, Italienisch und Spanisch verfügbar; die Kurse nutzen weiterhin Deutsch als Stützsprache.
+Nach Aktivierung von GitHub Pages: [Wordwood online](https://jamitzky.github.io/wordwood/). Die Startseite bietet alle fünf Sprachen zum Spielen und zum Offline-Download an. Die Oberfläche der Startseite ist auf Deutsch, Englisch, Französisch, Italienisch, Spanisch und Türkisch verfügbar; die Kurse nutzen weiterhin Deutsch als Stützsprache.
 
-Ein [GitHub-Actions-Workflow](.github/workflows/pages.yml) baut und testet alle vier Editionen bei Pushes auf `main` und Pull Requests. Nur erfolgreiche Builds von `main` werden auf Pages veröffentlicht. Im Repository unter **Settings → Pages → Build and deployment → Source → GitHub Actions** die Veröffentlichung aktivieren; danach unter Actions den Workflow bei Bedarf manuell starten. Der veröffentlichte Quellcode-ZIP entspricht dem gebauten Commit.
+Ein [GitHub-Actions-Workflow](.github/workflows/pages.yml) baut und testet alle fünf Editionen bei Pushes auf `main` und Pull Requests. Nur erfolgreiche Builds von `main` werden auf Pages veröffentlicht. Im Repository unter **Settings → Pages → Build and deployment → Source → GitHub Actions** die Veröffentlichung aktivieren; danach unter Actions den Workflow bei Bedarf manuell starten. Der veröffentlichte Quellcode-ZIP entspricht dem gebauten Commit.
 
 ## Entwickeln
 
@@ -29,7 +29,7 @@ Die Ergebnisse stehen unter `dist/`. Die Spiel-HTML benötigt Python **nicht**.
 ## Struktur
 
 - `world.json`: gemeinsamer Raumgraph, Voraussetzungen, Fundstück-IDs, Mini-Dungeon-Aktionen und Verbindungen. Interne kanonische Mini-Kommandos sind englisch benannte technische IDs; die sichtbaren Kommandos werden vom Provider bereitgestellt.
-- `en.json`, `fr.json`, `es.json`, `it.json`: Provider-Daten (Kurs, Dialoge, Rätsel, Wortlisten, Übersetzungen, lokalisierte Abenteuer, Kommandovokabular und Befehlsformen). Die Kampagnenlokalisierung benutzt stabile Raum-IDs. Keine duplizierte Weltlogik.
+- `en.json`, `fr.json`, `es.json`, `it.json`, `tr.json`: Provider-Daten (Kurs, Dialoge, Rätsel, Wortlisten, Übersetzungen, lokalisierte Abenteuer, Kommandovokabular und Befehlsformen). Die Kampagnenlokalisierung benutzt stabile Raum-IDs. Keine duplizierte Weltlogik.
 - `shell.html`: gemeinsames HTML/CSS-Layout, inklusive mobiler Adventure-Konsole.
 - `modules/`: gemeinsamer JavaScript-Kern in der Reihenfolge von `module-order.json`.
 - `build.py`: verbindet Weltgraph, Sprachdaten, UI und Module. Prüft IDs und Lückenanzahl.
@@ -39,7 +39,7 @@ Die Ergebnisse stehen unter `dist/`. Die Spiel-HTML benötigt Python **nicht**.
 ## GoF-Patterns
 
 - **Abstract Factory:** `LanguageFactory.create(code)` wählt Wortform-, Satz- und Distraktorstrategien.
-- **Strategy:** `EnglishLexicon`, `EnglishDistractors`, `FrenchStrategy`, `RomanceStrategy` (ES/IT), `MixedReviewStrategy`, `DoublingIntervalStrategy`, `PromotionPolicy`.
+- **Strategy:** `EnglishLexicon`, `EnglishDistractors`, `FrenchStrategy`, `RomanceStrategy` (ES/IT), `TurkishStrategy` (TR), `MixedReviewStrategy`, `DoublingIntervalStrategy`, `PromotionPolicy`.
 - **Adapter:** `JsonPackAdapter` konvertiert Kurs-JSON in die einheitliche Card-/Exercise-Struktur; die Command-Normalisierung übersetzt lokalisierte Kommandos in interne Aktionsformen.
 - **Facade:** `Vocabulary`, `Learning`, `Campaign`, `Mini`, `Living`, `WordTiles`.
 - **Memento:** `SaveMemento` kapselt den Spielstand; `SaveStore` kapselt den Browser-Speicher.
@@ -50,7 +50,7 @@ Der Quellcode enthält noch einige historische, nicht mehr über die Hauptnaviga
 
 Ein gleichsprachiger Kurs kann **ohne Neu-Build** über Settings → Language course → Import vocabulary pack bzw. Réglages → Cours de langue importiert werden. Alternativ ein bestehendes Paket als Vorlage exportieren und unter einer neuen `id` ändern. Das Format `wordwood-language-pack/1` enthält:
 
-- `id`, `name`, `target` (`en`, `fr`, `es` oder `it` passend zur Edition), `support` (`de`).
+- `id`, `name`, `target` (`en`, `fr`, `es`, `it` oder `tr` passend zur Edition), `support` (`de`).
 - `entries`: `topic`, `target`, `translation`, `level` (Pre-A1/A1/A2/B1/B2). Optional `context`, `targetContext`, `accepted`, `acceptedTranslations`.
 - `exercises`: `level`, `kind` (`sentence` oder `gap`), `prompt`, `translation`, `answer`, optional `distractors`. Bei Lücken eine `___` pro Antwortwort.
 
@@ -71,3 +71,11 @@ Die französische, italienische und spanische Edition verwenden bestehende Worts
 ## Lizenz
 
 Wordwood steht unter der GNU General Public License, Version 3 (GPL-3.0-only). Der vollständige Lizenztext befindet sich in [LICENSE](LICENSE). Nutzung, Änderung und Weitergabe sind nach Maßgabe dieser Lizenz erlaubt. Bei der Weitergabe geänderter Fassungen gelten insbesondere die GPLv3-Bedingungen zur Bereitstellung des entsprechenden Quellcodes und zur Beibehaltung der Lizenz.
+
+## Türkische Edition – Kelime Ormanı
+
+Türkisch ergänzt die gemeinsame Welt mit 44 Hauptorten und sechs Mini-Adventures. Der Kurs enthält 2.130 Lerneinträge (570 Grund- und Aufbaukarten sowie 1.560 Zeit-/Verb-Kombinationen) und 96 Satz- und Lückenübungen. Die eigene `TurkishStrategy` belässt Suffixe am Wort, unterscheidet Wortarten für Ablenkungswörter und nutzt türkische Groß-/Kleinschreibung. Befehle wie `feneri al` und `kuzeye git` werden auf dieselben internen Aktionen abgebildet. Die Levels sind didaktische Vorschläge; sprachliche Prüfung durch Muttersprachler steht aus, einige UI-Texte fallen auf Deutsch oder Englisch zurück.
+
+```sh
+python build.py --language tr
+```
