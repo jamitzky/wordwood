@@ -1,4 +1,4 @@
-"""Build two self-contained HTML editions using the same game core and world graph.
+"""Build self-contained HTML editions using the same game core and world graph.
 Python 3.9+ standard library only. Players need only a browser.
 """
 from pathlib import Path
@@ -38,7 +38,7 @@ if __name__=='__main__':
         p=make_pack(code)
         shell=(root/'shell.html').read_text(encoding='utf-8').replace('{{TITLE}}',title).replace('{{LANG}}',code)
         data=json.dumps(p,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-        output=shell+'<script id="ww-language-pack">const PACK='+data+';</script>\n'
+        output=shell+'\n<!-- SPDX-License-Identifier: GPL-3.0-only | Corresponding source: https://github.com/jamitzky/wordwood | License: https://www.gnu.org/licenses/gpl-3.0.html -->\n'+'<script id="ww-language-pack">const PACK='+data+';</script>\n'
         for module in order:output+='<script id="ww-'+module+'">\n'+(root/'modules'/f'{module}.js').read_text(encoding='utf-8')+'\n</script>\n'
         output+='</html>'
         (args.output/name).write_text(output,encoding='utf-8');print(args.output/name)
