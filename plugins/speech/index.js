@@ -27,7 +27,7 @@ PluginHost.register({id:'speech',apiVersion:1,install(api){
  function speak(text,{slow=false,rate}={}){
   text=String(text).trim();if(!text||!available())return Promise.resolve(false);
   stop();error='';const v=voice();if(!v||v.localService!==true)return Promise.resolve(false);
-  return new Promise(resolve=>{let u=new SpeechSynthesisUtterance(text);u.voice=v;u.lang=v.lang;u.rate=slow?.65:Math.max(.5,Math.min(1.5,Number(rate)||preferences().rate));
+  return new Promise(resolve=>{let u=new SpeechSynthesisUtterance(text);u.voice=v;u.lang=v.lang;u.rate=slow ? .65 :Math.max(.5,Math.min(1.5,Number(rate)||preferences().rate));
    let a={u,resolve,timer:null};active=a;
    function finish(ok,failed=false){if(active!==a)return;active=null;clearTimeout(a.timer);if(failed)error=t(13);resolve(ok);refresh()}
    u.onend=()=>finish(true);u.onerror=()=>finish(false,true);
@@ -36,7 +36,7 @@ PluginHost.register({id:'speech',apiVersion:1,install(api){
   })
  }
  function element(tag,text){let e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e}
- function button(text,{slow=false}={}){if(!String(text||'').trim())return null;let b=element('button',slow?'🐢':'🔊');b.type='button';b.className='ww-speech';b.dataset.wwSpeech=text;b.dataset.wwSlow=slow?'1':'0';b.setAttribute('aria-label',slow?t(1):t(0));b.title=available()?(slow?t(1):t(0)):status();b.disabled=!available();return b}
+ function button(text,{slow=false,storyKey}={}){if(!String(text||'').trim())return null;let b=element('button',slow?'🐢':'🔊');b.type='button';b.className='ww-speech';b.dataset.wwSpeech=text;b.dataset.wwSlow=slow?'1':'0';if(storyKey){b.dataset.wwStory=text;b.dataset.wwStoryKey=storyKey}b.setAttribute('aria-label',slow?t(1):t(0));b.title=available()?(slow?t(1):t(0)):status();b.disabled=!available();return b}
  document.addEventListener('click',e=>{let b=e.target.closest?.('[data-ww-speech]');if(b){e.preventDefault();speak(b.dataset.wwSpeech,{slow:b.dataset.wwSlow==='1'})}else if(e.target.closest?.('[data-ww-stop]'))stop()});
  engine()?.addEventListener?.('voiceschanged',refresh);
  window.addEventListener('pagehide',stop);document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
