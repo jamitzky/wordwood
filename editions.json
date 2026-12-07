@@ -101,6 +101,20 @@
         "speech",
         "listening"
       ]
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "brand": "Vokabelwald",
+      "title": "Vokabelwald 7.1 – Deutsch als Fremdsprache",
+      "profile": "campaign",
+      "provider": "de.json",
+      "file": "Wordwood-7.1-German.html",
+      "plugins": [
+        "speech",
+        "listening"
+      ],
+      "version": "7.1"
     }
   ],
   "plugins": {
