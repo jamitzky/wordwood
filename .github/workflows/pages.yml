@@ -38,6 +38,7 @@ jobs:
           python tests/mobile-test.py
           python tests/offline-plugin-test.py
           python tests/speech-test.py
+          python tests/german-test.py
       - name: Assemble public site and matching GPL source
         run: |
           cp site/index.html dist/index.html

@@ -37,7 +37,7 @@ with sync_playwright() as pw:
             assert settings.count()==1
             demo=settings.locator('[data-ww-speech]').first
             assert demo.is_disabled()
-            locale={'en':'en-GB','fr':'fr-FR','es':'es-ES','it':'it-IT','tr':'tr-TR','ja':'ja-JP','zh':'zh-CN'}[e['code']]
+            locale={'de':'de-DE','en':'en-GB','fr':'fr-FR','es':'es-ES','it':'it-IT','tr':'tr-TR','ja':'ja-JP','zh':'zh-CN'}[e['code']]
             remote={'name':'Remote','lang':locale,'localService':False,'voiceURI':'remote','default':True}
             wrong={'name':'Wrong','lang':'ru-RU','localService':True,'voiceURI':'wrong','default':True}
             if e['code']=='zh':wrong={'name':'Cantonese','lang':'zh-HK','localService':True,'voiceURI':'wrong','default':True}

@@ -2,7 +2,7 @@
 
 **[Deutsch](README.md) · [English](readme_en.md) · [Français](readme_fr.md) · [Español](readme_es.md) · [Italiano](readme_it.md) · [Türkçe](readme_tr.md) · [日本語](readme_ja.md) · [中文](readme_zh.md)**
 
-Wordwood ist ein offline spielbares Sprachlern-Textadventure für Kinder und Jugendliche. Die Distribution besteht pro Zielsprache aus **einer HTML-Datei**. Die Entwicklungsversion ist dagegen modular aufgebaut. Deutsch ist die Stützsprache.
+Wordwood ist ein offline spielbares Sprachlern-Textadventure für Kinder und Jugendliche. Die Distribution besteht pro Zielsprache aus **einer HTML-Datei**. Die Entwicklungsversion ist dagegen modular aufgebaut. Deutsch ist die Stützsprache für sieben Fremdsprachen; die neue Deutsch-Edition verwendet Englisch als Stützsprache.
 
 ## Architekturvertrag
 
@@ -16,13 +16,13 @@ Die Entwicklungsversion 7.0 wird vor Freigabe über die Regressionstests geprüf
 
 ## Spielen
 
-Eine der sieben Editionen (`Wordwood-7.1-English.html`, `Wordwood-7.1-French.html`, `Wordwood-7.1-Spanish.html`, `Wordwood-7.1-Italian.html`, `Wordwood-7.1-Turkish.html`, `Wordwood-7.1-Japanese.html`, `Wordwood-7.1-Chinese.html`) im Browser öffnen. Keine Installation, kein Server, keine Internetverbindung erforderlich. Die aktuelle Kampagne umfasst 44 Hauptorte, sechs Mini-Adventures mit 18 Räumen und 14 wiederholbare Nebenaufträge. Über Settings/Réglages lassen sich Spielmodus, automatische Hochstufung, GUI-Sprache und Kursniveau unabhängig einstellen.
+Eine der acht Editionen (`Wordwood-7.1-English.html`, `Wordwood-7.1-French.html`, `Wordwood-7.1-Spanish.html`, `Wordwood-7.1-Italian.html`, `Wordwood-7.1-Turkish.html`, `Wordwood-7.1-Japanese.html`, `Wordwood-7.1-Chinese.html`, `Wordwood-7.1-German.html`) im Browser öffnen. Keine Installation, kein Server, keine Internetverbindung erforderlich. Die aktuelle Kampagne umfasst 44 Hauptorte, sechs Mini-Adventures mit 18 Räumen und 14 wiederholbare Nebenaufträge. Über Settings/Réglages lassen sich Spielmodus, automatische Hochstufung, GUI-Sprache und Kursniveau unabhängig einstellen.
 
 ## Online spielen (GitHub Pages)
 
-Nach Aktivierung von GitHub Pages: [Wordwood online](https://jamitzky.github.io/wordwood/). Die Startseite bietet alle sieben Sprachen zum Spielen und zum Offline-Download an. Die Oberfläche der Startseite ist auf Deutsch, Englisch, Französisch, Italienisch, Spanisch, Türkisch, Japanisch und Chinesisch verfügbar; die Kurse nutzen weiterhin Deutsch als Stützsprache.
+Nach Aktivierung von GitHub Pages: [Wordwood online](https://jamitzky.github.io/wordwood/). Die Startseite bietet alle acht Sprachen zum Spielen und zum Offline-Download an. Die Oberfläche der Startseite ist auf Deutsch, Englisch, Französisch, Italienisch, Spanisch, Türkisch, Japanisch und Chinesisch verfügbar; die Kurse nutzen weiterhin Deutsch als Stützsprache.
 
-Ein [GitHub-Actions-Workflow](.github/workflows/pages.yml) baut und testet alle sieben Editionen bei Pushes auf `main` und Pull Requests. Nur erfolgreiche Builds von `main` werden auf Pages veröffentlicht. Im Repository unter **Settings → Pages → Build and deployment → Source → GitHub Actions** die Veröffentlichung aktivieren; danach unter Actions den Workflow bei Bedarf manuell starten. Der veröffentlichte Quellcode-ZIP entspricht dem gebauten Commit.
+Ein [GitHub-Actions-Workflow](.github/workflows/pages.yml) baut und testet alle acht Editionen bei Pushes auf `main` und Pull Requests. Nur erfolgreiche Builds von `main` werden auf Pages veröffentlicht. Im Repository unter **Settings → Pages → Build and deployment → Source → GitHub Actions** die Veröffentlichung aktivieren; danach unter Actions den Workflow bei Bedarf manuell starten. Der veröffentlichte Quellcode-ZIP entspricht dem gebauten Commit.
 
 ## Entwickeln
 
@@ -102,7 +102,11 @@ python build.py --language tr
 
 ## The Speaking Forest (7.1)
 
-Alle sieben Editionen enthalten die optionalen Plugins `speech` und `listening`. Lautsprecher und Langsam-Modus lesen sichtbare Szenentexte, ausgewählte Wortbausteine, Lösungen, bestätigte Antworten und Schriftkarten vor. Im Hörwald wird ein Wort vorgelesen, danach wählt man die deutsche Bedeutung. Hörverständnis (`listening`) wird als separater Skill der Kurskarte gespeichert. Einstellungen: lokale Stimme, Geschwindigkeit, automatische richtige Antworten und Adventure-Texte (beide standardmäßig aus). Es werden nur passende, vom Browser als lokal gemeldete Stimmen verwendet. Keine Cloud-TTS, kein Mikrofon, keine Spracherkennung und kein Download im Spiel. Ohne passende Stimme sind Audiofunktionen deaktiviert; der restliche Wald funktioniert offline unverändert. Die Audioqualität hängt vom Betriebssystem ab; bei Kanji nutzt der Schrifttrainer die hinterlegte Kana-Lesung. Die tatsächliche Aussprache von Hanzi und einzelnen Zeichen ist kontextabhängig.
+Alle acht Editionen enthalten die optionalen Plugins `speech` und `listening`. Lautsprecher und Langsam-Modus lesen sichtbare Szenentexte, ausgewählte Wortbausteine, Lösungen, bestätigte Antworten und Schriftkarten vor. Im Hörwald wird ein Wort vorgelesen, danach wählt man die deutsche Bedeutung. Hörverständnis (`listening`) wird als separater Skill der Kurskarte gespeichert. Einstellungen: lokale Stimme, Geschwindigkeit, automatische richtige Antworten und Adventure-Texte (beide standardmäßig aus). Es werden nur passende, vom Browser als lokal gemeldete Stimmen verwendet. Keine Cloud-TTS, kein Mikrofon, keine Spracherkennung und kein Download im Spiel. Ohne passende Stimme sind Audiofunktionen deaktiviert; der restliche Wald funktioniert offline unverändert. Die Audioqualität hängt vom Betriebssystem ab; bei Kanji nutzt der Schrifttrainer die hinterlegte Kana-Lesung. Die tatsächliche Aussprache von Hanzi und einzelnen Zeichen ist kontextabhängig.
 
 - [Speech-Plugin](plugins/speech/README.md)
 - `python tests/speech-test.py`: simulierte Browserstimmen für lokale/falsche/remote Stimmen, fehlende Stimmen, Synthesefehler, Hörquiz und Speicherung. Keine akustische Qualitätsprüfung.
+
+## Deutsch als Fremdsprache (DaF)
+
+[Deutsch-Edition](languages/de/README.md) · [Online spielen / Offline-Download](https://jamitzky.github.io/wordwood/Wordwood-7.1-German.html). Die achte Edition verwendet Englisch als Stützsprache und bietet eine Deutsch/Englisch umschaltbare Oberfläche. Die gemeinsame Kampagne, Mini-Abenteuer, Nebenaufträge und Audio-Plugins bleiben erhalten. Der Kurs basiert auf den umgekehrten EN–DE-Paaren mit ergänzten Artikeln, deutschen Satzbau- und Kasusübungen; eine muttersprachliche didaktische Prüfung steht aus. `Card.de` bezeichnet historisch das Stützsprachenfeld; für DaF enthält es Englisch. Importpakete benötigen `target: "de"`, `support: "en"`.

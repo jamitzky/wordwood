@@ -1,7 +1,7 @@
 /* SPDX-License-Identifier: GPL-3.0-only
  * Local-only Web Speech adapter. No network fallback, no speech recognition. */
 PluginHost.register({id:'speech',apiVersion:1,install(api){
- const locale={en:'en-GB',fr:'fr-FR',es:'es-ES',it:'it-IT',tr:'tr-TR',ja:'ja-JP',zh:'zh-CN'}[api.language];
+ const locale={de:'de-DE',en:'en-GB',fr:'fr-FR',es:'es-ES',it:'it-IT',tr:'tr-TR',ja:'ja-JP',zh:'zh-CN'}[api.language];
  const labels={
  de:['Vorlesen','Langsam','Stopp','Sprachausgabe','Aktivieren','Richtige Antworten automatisch vorlesen','Adventure-Texte automatisch vorlesen','Lokale Stimme','Automatisch','Geschwindigkeit','Keine passende lokale Stimme verfügbar. Installiere eine Offline-Stimme in den Systemeinstellungen oder versuche einen anderen Browser.','Stimme testen','Letzte Antwort','Sprachausgabe fehlgeschlagen. Prüfe die lokale Stimme.','Nur lokale Stimmen · kein Netzwerk-Fallback','Sprachausgabe ist ausgeschaltet.'],
  en:['Read aloud','Slow','Stop','Speech','Enable speech','Read correct answers automatically','Read adventure texts automatically','Local voice','Automatic','Speed','No matching local voice. Install an offline voice in your system settings or try another browser.','Test voice','Last answer','Speech failed. Check the local voice.','Local voices only · no network fallback','Speech is disabled.'],
@@ -12,7 +12,7 @@ PluginHost.register({id:'speech',apiVersion:1,install(api){
  ja:['読み上げ','ゆっくり','停止','読み上げ設定','有効にする','正解を自動で読み上げる','冒険の文章を自動で読む','端末の音声','自動','速度','対応する端末の音声がありません。オフライン音声を追加するか別のブラウザーを試してください。','音声を試す','前の答え','読み上げに失敗しました。音声を確認してください。','端末の音声のみ・通信なし','読み上げは無効です。'],
  zh:['朗读','慢速','停止','语音设置','启用','自动朗读正确答案','自动朗读冒险故事','本地语音','自动','速度','没有合适的本地语音。请安装离线语音或尝试其他浏览器。','测试语音','上一题答案','朗读失败，请检查本地语音。','仅限本地语音 · 不联网','朗读已关闭。']};
  const t=i=>(labels[api.locale()]||labels.en)[i];
- const sample={en:'Welcome to Wordwood!',fr:'Bienvenue dans la forêt des mots !',es:'¡Bienvenido al bosque de palabras!',it:'Benvenuto nella foresta delle parole!',tr:'Kelime ormanına hoş geldin!',ja:'ことばの森へようこそ！',zh:'欢迎来到词语森林！'}[api.language];
+ const sample={de:'Willkommen im Vokabelwald!',en:'Welcome to Wordwood!',fr:'Bienvenue dans la forêt des mots !',es:'¡Bienvenido al bosque de palabras!',it:'Benvenuto nella foresta delle parole!',tr:'Kelime ormanına hoş geldin!',ja:'ことばの森へようこそ！',zh:'欢迎来到词语森林！'}[api.language];
  const engine=()=>window.speechSynthesis;
  let active=null,lastStory=null,error='',listeners=new Set();
  const preferences=()=>{const p=api.storage.get();return {enabled:p.enabled!==false,auto:p.auto===true,story:p.story===true,rate:Math.max(.5,Math.min(1.5,Number(p.rate)||.9)),voice:typeof p.voice==='string'?p.voice:''}};
